@@ -155,6 +155,8 @@ Per arribar amb plaça, pis i papers resolts.
 
 **Sense promeses impossibles:** L'admissió i l'allotjament depenen d'universitats i propietaris. Nosaltres hi posem tot de la nostra part perquè arribis preparat.
 
+**Ja vius als Països Baixos?** També t'ajudem amb la zorgtoeslag i la huurtoeslag. [Veure el servei](https://studexconsulting.eu/ca-ajuts-paisos-baixos.html)
+
 ## Un procés clar, en quatre passos.
 
 1. ### Consulta gratuïta

@@ -170,7 +170,7 @@ def llms_txt(pages):
 
 
 def main():
-    order = {"FAQPage": 0, "ItemList": 1, "Blog": 2}
+    order = {"WebSite": -1, "FAQPage": 0, "ItemList": 1, "Blog": 2}
     pages = [p for p in map(load, sorted(ROOT.glob("*.html"))) if p]
     pages.sort(key=lambda p: (list(LANGS).index(p["lang"]), min(order.get(t, 3) for t in p["types"]), p["path"].name))
     files = {p["path"].with_suffix(".md"): page_markdown(p) for p in pages}

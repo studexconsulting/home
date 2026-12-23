@@ -1018,3 +1018,24 @@ strong { font-weight: 600; color: var(--navy-ink); }
 @media (max-width: 640px) {
   .guide-cards { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* --- Ayudas para quien ya vive allí (2026-12-24) --------------------------- */
+.hero-note { margin-top: 20px; padding-left: 18px; border-left: 2px solid var(--sky); max-width: 36em; }
+.types-note { margin-top: 24px; max-width: 46em; }
+.types-note + .types-note { margin-top: 10px; font-size: .92rem; }
+.price-table { min-width: 0; font-size: 1.0625rem; }
+.price-table th, .price-table td { padding: 16px 14px; }
+.price-table :is(th, td):last-child { text-align: right; }
+.price-table .is-best td { background: var(--navy); color: var(--white); font-weight: 600; }
+
+/* Menú con seis enlaces: más compacto en portátiles y hamburguesa hasta 1020px */
+.nav a { white-space: nowrap; }
+@media (max-width: 1180px) {
+  .header-inner { gap: 18px; }
+  .nav { gap: 14px; }
+  .nav a { font-size: .9rem; }
+}
+@media (max-width: 1020px) {
+  .nav, .header-inner > .lang, .header-cta { display: none; }
+  .menu-toggle { display: inline-flex; }
+}

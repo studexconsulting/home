@@ -155,6 +155,8 @@ To arrive with a place, a room and your paperwork sorted.
 
 **No impossible promises:** Admission and housing are decided by universities and landlords. We do everything on our side so you arrive prepared.
 
+**Already living in the Netherlands?** We also help with zorgtoeslag and huurtoeslag. [See the service](https://studexconsulting.eu/en-already-in-the-netherlands.html)
+
 ## A clear process, in four steps.
 
 1. ### Free consultation
