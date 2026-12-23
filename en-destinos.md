@@ -53,6 +53,7 @@ One of Europe's most renowned universities, with a wide range of English-taught 
 
 **The city** A busy social life all year round, festivals and a huge international community. Ideal if you want to be at the centre of it all; rents are among the highest in the country.
 
+[See the studies at UvA](https://studexconsulting.eu/en-study-finder.html#uva)
 [Ask us about the UvA](https://studexconsulting.eu/en.html#contact)
 
 Amsterdam · Research
@@ -89,6 +90,7 @@ An international reference in economics and business: the Erasmus School of Econ
 
 **The city** Skyscrapers, bold architecture and a bar and club scene to rival Amsterdam's, with somewhat more affordable rents.
 
+[See the studies at Erasmus](https://studexconsulting.eu/en-study-finder.html#erasmus)
 [Ask us about Erasmus](https://studexconsulting.eu/en.html#contact)
 
 Leiden · The Hague · Research
@@ -101,6 +103,7 @@ The oldest university in the Netherlands, founded in 1575. Renowned for Law, Hum
 
 **The city** Canals, 17th-century houses and faculties spread across the centre. Quiet during the week and lively thanks to its student associations.
 
+[See the studies at Leiden](https://studexconsulting.eu/en-study-finder.html#leiden)
 [Ask us about Leiden](https://studexconsulting.eu/en.html#contact)
 
 Utrecht · Research

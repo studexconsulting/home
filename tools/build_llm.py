@@ -23,7 +23,7 @@ LANGS = {"es": "Español (default)", "ca": "Català", "en": "English"}
 DROP = (
     "svg, script, style, noscript, form, button, figure:not(:has(blockquote)), img, aside, .breadcrumb, "
     '[aria-hidden="true"], .map, .tag-next, .deadline, .hero-actions, .btn, .sh-index, .uni-strip-label, '
-    ".service-n, .plan-flag, .band-credit, .filters, [hidden]"
+    ".service-n, .plan-flag, .band-credit, .filters, .study-ask, [hidden]"
 )
 LABELS = {
     "es": ("Fuente", "Idioma", "Actualizado"),
@@ -53,8 +53,15 @@ def load(path):
     }
 
 
-def body(page):
+def body(page, whole=True):
     main = BeautifulSoup(str(page["soup"].main), "html.parser")
+    # The study finder lists hundreds of studies: only its own copy has them all
+    studies = main.select_one(".study-list")
+    if studies and not whole:
+        link = main.new_tag("a", href=md_url(page))
+        link.string = md_url(page)
+        studies.replace_with(link)
+        link.wrap(main.new_tag("p"))
     for node in main.find_all(string=lambda s: isinstance(s, Comment)):
         node.extract()
     # Forms cannot be filled in from plain text: point to the page that has them
@@ -111,12 +118,12 @@ def body(page):
     return re.sub(r"\n{3,}", "\n\n", text).strip()
 
 
-def page_markdown(page):
+def page_markdown(page, whole=True):
     source, language, updated = LABELS[page["lang"]]
     head = [f"> {page['description']}", "", f"- {source}: {page['url']}", f"- {language}: {page['lang']}"]
     if page["modified"]:
         head.append(f"- {updated}: {page['modified']}")
-    text = body(page)
+    text = body(page, whole)
     title, _, rest = text[text.index("# "):].partition("\n")
     return f"{title}\n\n" + "\n".join(head) + f"\n\n{rest.strip()}\n"
 
@@ -174,7 +181,7 @@ def main():
     pages = [p for p in map(load, sorted(ROOT.glob("*.html"))) if p]
     pages.sort(key=lambda p: (list(LANGS).index(p["lang"]), min(order.get(t, 3) for t in p["types"]), p["path"].name))
     files = {p["path"].with_suffix(".md"): page_markdown(p) for p in pages}
-    files[ROOT / "llms-full.txt"] = "\n\n---\n\n".join(t.strip() for t in files.values()) + "\n"
+    files[ROOT / "llms-full.txt"] = "\n\n---\n\n".join(page_markdown(p, whole=False).strip() for p in pages) + "\n"
     files[ROOT / "llms.txt"] = llms_txt(pages)
     stale = [f for f, t in files.items() if not f.exists() or f.read_text(encoding="utf-8") != t]
     orphans = [f for f in ROOT.glob("*.md") if f not in files and f.name != "README.md"]

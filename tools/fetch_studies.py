@@ -31,7 +31,7 @@ CACHE = None
 # --- fields ---------------------------------------------------------------------------------------------------------
 # A study gets every field whose pattern is in its name (or in its name in the other language).
 FIELDS = {
-    "law": r"\blaw\b|recht|legal|\bcrimin|jurid|human rights|children.s rights|aansprakelijk|arbitration",
+    "law": r"\blaw\b|\bllm\b|recht|legal|\bcrimin|jurid|human rights|children.s rights|aansprakelijk|arbitration",
     "economics": r"econom|econ\b|business|financ|account|marketing|global markets|management|bedrijf|entrepren|actuar"
                  r"|fisca|\btax|supply|logisti|econometri|operations research|strateg|\bmba|human resource|arbeid,"
                  r"|organi[sz]ational|people, organi|commerc|innovation",
@@ -39,7 +39,7 @@ FIELDS = {
                 r"|development stud|(?<!cyber)(?<!cyber )security (stud|man|pol)|national security|cybersecurity gov"
                 r"|diplomac|europe(an|se) (stud|pol|union)|conflict|crisis|democra|peace|war and|migration|terroris",
     "psychology": r"psycholog|psychob|cognit|behaviou?r|\bbrein|\bbrain",
-    "society": r"sociol|society|samenleving|maatschappij|social|sociale|anthropol|antropol|ethnogra|geogra|planolog|urban"
+    "society": r"sociol|society|samenleving|maatschappij(?!wetenschappen\))|social|sociale|anthropol|antropol|ethnogra|geogra|planolog|urban"
                r"|city|gender|communicat(?!ie in)|journalis|media|inequal|population",
     "languages": r"langu|\btaal|taalwet|linguis|literat|literary|letterk|translat|neerland|nederlandkunde|nederlands\b"
                  r"|\bdutch(?!-)|english(?!-)|french|german|italian|spanish|russi|slavi|scandinav|arab|hebr|persian"
@@ -77,6 +77,7 @@ OVERRIDES = {
     "/bachelorsprogrammes/politics-psychology-law-and-economics": ["politics", "psychology", "law", "economics"],
     "/bachelorsprogrammes/science-technology-and-innovation": ["science", "economics", "interdisciplinary"],
     "/complex-systems-and-policy": ["computing", "politics"],
+    "/masters-programmes/communication-and-information": ["society", "languages"],
     # Erasmus
     "/master/dubbele-master-toga-aan-de-maas": ["law"],
     "/master/power-publics-and-engagement": ["society", "politics"],
@@ -364,7 +365,7 @@ def uva():
         plain = clean(re.sub(r"\((?:research|MSc|LLM)\)", "", name, flags=re.I))
         out.append(study(
             plain, href if href.startswith("http") else UVA + href, level, degree=degree.group(2) if degree else "", kind=kind,
-            alt="" if dutch[0] in ("", name) else dutch[0], languages=both, english="en" in cards["en"].get(href, ("", "", []))[2],
+            alt="" if dutch[0] == name else dutch[0].removesuffix(f" ({plain})"), languages=both, english="en" in cards["en"].get(href, ("", "", []))[2],
             cities=["amsterdam"], years=years(length.group(1)) if length else [], fixus=FIXUS["uva"].get(href.rsplit("/", 1)[1], False)))
     return out
 

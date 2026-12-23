@@ -238,6 +238,8 @@ Academic, research-oriented education. A bachelor's degree usually takes 3 years
 
 Practical, career-focused education with work placements. A bachelor's degree usually takes 4 years.
 
+[Search every study at Leiden, UvA and Erasmus](https://studexconsulting.eu/en-study-finder.html)
+
 [See all 14 universities in detail](https://studexconsulting.eu/en-destinos.html)
 
 ## In the words of students who are already there.

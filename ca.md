@@ -238,6 +238,8 @@ Formació acadèmica i orientada a la recerca. El grau (bachelor) dura normalmen
 
 Formació pràctica i professional, amb pràctiques en empresa. El grau dura normalment 4 anys.
 
+[Cercar entre tots els estudis de Leiden, la UvA i Erasmus](https://studexconsulting.eu/ca-cercador-estudis.html)
+
 [Veure les 14 universitats en detall](https://studexconsulting.eu/ca-destinos.html)
 
 ## El que expliquen els qui ja hi són.

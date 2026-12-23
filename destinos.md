@@ -53,6 +53,7 @@ Una de las universidades más reconocidas de Europa, con una amplia oferta de gr
 
 **La ciudad** Vida social todo el año, festivales y una comunidad internacional enorme. Ideal si quieres estar en el centro de todo; el alquiler es de los más caros del país.
 
+[Ver los estudios de la UvA](https://studexconsulting.eu/buscador-estudios.html#uva)
 [Consultar sobre la UvA](https://studexconsulting.eu/#contacto)
 
 Ámsterdam · Investigación
@@ -89,6 +90,7 @@ Referente internacional en economía y empresa: la Erasmus School of Economics y
 
 **La ciudad** Rascacielos, arquitectura atrevida y una escena de bares y clubes que no envidia a Ámsterdam, con alquileres algo más asequibles.
 
+[Ver los estudios de Erasmus](https://studexconsulting.eu/buscador-estudios.html#erasmus)
 [Consultar sobre Erasmus](https://studexconsulting.eu/#contacto)
 
 Leiden · La Haya · Investigación
@@ -101,6 +103,7 @@ La universidad más antigua de los Países Bajos, fundada en 1575. Reconocida en
 
 **La ciudad** Canales, casas del siglo XVII y facultades repartidas por el centro. Tranquila entre semana y muy viva gracias a las asociaciones de estudiantes.
 
+[Ver los estudios de Leiden](https://studexconsulting.eu/buscador-estudios.html#leiden)
 [Consultar sobre Leiden](https://studexconsulting.eu/#contacto)
 
 Utrecht · Investigación

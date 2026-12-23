@@ -53,6 +53,7 @@ Una de les universitats més reconegudes d'Europa, amb una àmplia oferta de gra
 
 **La ciutat** Vida social tot l'any, festivals i una comunitat internacional enorme. Ideal si vols ser al centre de tot; el lloguer és dels més cars del país.
 
+[Veure els estudis de la UvA](https://studexconsulting.eu/ca-cercador-estudis.html#uva)
 [Consulta sobre la UvA](https://studexconsulting.eu/ca.html#contacte)
 
 Amsterdam · Recerca
@@ -89,6 +90,7 @@ Referent internacional en economia i empresa: l'Erasmus School of Economics i la
 
 **La ciutat** Gratacels, arquitectura atrevida i una escena de bars i clubs que no té res a envejar a Amsterdam, amb lloguers una mica més assequibles.
 
+[Veure els estudis d'Erasmus](https://studexconsulting.eu/ca-cercador-estudis.html#erasmus)
 [Consulta sobre Erasmus](https://studexconsulting.eu/ca.html#contacte)
 
 Leiden · La Haia · Recerca
@@ -101,6 +103,7 @@ La universitat més antiga dels Països Baixos, fundada el 1575. Reconeguda en D
 
 **La ciutat** Canals, cases del segle XVII i facultats repartides pel centre. Tranquil·la entre setmana i molt viva gràcies a les associacions d'estudiants.
 
+[Veure els estudis de Leiden](https://studexconsulting.eu/ca-cercador-estudis.html#leiden)
 [Consulta sobre Leiden](https://studexconsulting.eu/ca.html#contacte)
 
 Utrecht · Recerca

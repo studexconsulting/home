@@ -376,6 +376,25 @@
     });
   });
 
+  /* Buscador de estudios: el estudio elegido llega en la dirección y se envía con la consulta */
+  var message = document.getElementById('f-message');
+  var study = message && window.URLSearchParams && new URLSearchParams(window.location.search).get('study');
+  if (study) {
+    var contact = message.form;
+    var note = document.createElement('p');
+    var chosen = document.createElement('input');
+    chosen.type = 'hidden';
+    chosen.name = 'study';
+    chosen.value = study.slice(0, 300);
+    note.className = 'form-study';
+    note.appendChild(document.createElement('strong')).textContent = contact.getAttribute('data-study');
+    note.appendChild(document.createTextNode(' ' + chosen.value));
+    note.appendChild(chosen);
+    contact.insertBefore(note, contact.firstChild);
+    contact.addEventListener('reset', function () { note.remove(); });
+    window.history.replaceState(null, '', window.location.pathname + window.location.hash);
+  }
+
   /* Año actual en el pie */
   slice(document.querySelectorAll('[data-year]')).forEach(function (el) { el.textContent = new Date().getFullYear(); });
 
