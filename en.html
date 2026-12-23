@@ -30,11 +30,9 @@
 <meta property="og:locale:alternate" content="ca_ES">
 <meta name="twitter:card" content="summary_large_image">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://images.unsplash.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">
-<link rel="stylesheet" href="assets/css/studex.css?v=20261031b">
+<link rel="preload" href="assets/fonts/hanken-grotesk-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/newsreader-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/studex.css?v=20261223">
 <script>document.documentElement.classList.add('js');setTimeout(function(){var d=document.documentElement;if(!d.classList.contains('js-ready'))d.classList.add('js-fallback')},2500)</script>
 
 <script type="application/ld+json">
@@ -202,10 +200,10 @@
       <div class="hero-media">
         <div class="hero-frame">
           <div class="hero-parallax" data-parallax="0.06">
-            <img src="https://images.unsplash.com/photo-1776179342972-875cbbcdd32f?auto=format&amp;fit=crop&amp;w=900&amp;h=1125&amp;q=75"
-                 srcset="https://images.unsplash.com/photo-1776179342972-875cbbcdd32f?auto=format&amp;fit=crop&amp;w=600&amp;h=750&amp;q=75 600w,
-                         https://images.unsplash.com/photo-1776179342972-875cbbcdd32f?auto=format&amp;fit=crop&amp;w=900&amp;h=1125&amp;q=75 900w,
-                         https://images.unsplash.com/photo-1776179342972-875cbbcdd32f?auto=format&amp;fit=crop&amp;w=1200&amp;h=1500&amp;q=75 1200w"
+            <img src="assets/img/photos/amsterdam-bici-900x1125.webp"
+                 srcset="assets/img/photos/amsterdam-bici-600x750.webp 600w,
+                         assets/img/photos/amsterdam-bici-900x1125.webp 900w,
+                         assets/img/photos/amsterdam-bici-1200x1500.webp 1200w"
                  sizes="(max-width: 960px) 100vw, 40vw"
                  width="900" height="1125" fetchpriority="high"
                  alt="An Amsterdam canal with a bicycle leaning against a bridge railing">
@@ -265,10 +263,10 @@
       </header>
       <div class="why-grid">
         <figure class="why-media" data-reveal="img">
-          <img src="https://images.unsplash.com/photo-1744233291331-60d717f651f0?auto=format&amp;fit=crop&amp;w=800&amp;h=1000&amp;q=75"
-               srcset="https://images.unsplash.com/photo-1744233291331-60d717f651f0?auto=format&amp;fit=crop&amp;w=560&amp;h=700&amp;q=75 560w,
-                       https://images.unsplash.com/photo-1744233291331-60d717f651f0?auto=format&amp;fit=crop&amp;w=800&amp;h=1000&amp;q=75 800w,
-                       https://images.unsplash.com/photo-1744233291331-60d717f651f0?auto=format&amp;fit=crop&amp;w=1100&amp;h=1375&amp;q=75 1100w"
+          <img src="assets/img/photos/utrecht-800x1000.webp"
+               srcset="assets/img/photos/utrecht-560x700.webp 560w,
+                       assets/img/photos/utrecht-800x1000.webp 800w,
+                       assets/img/photos/utrecht-1100x1375.webp 1100w"
                sizes="(max-width: 960px) 100vw, 38vw"
                width="800" height="1000" loading="lazy"
                alt="A canal in Utrecht at dusk, with the Dom Tower in the background">
@@ -300,8 +298,8 @@
   <section class="band" id="about" aria-labelledby="band-title">
     <div class="band-media" aria-hidden="true">
       <div class="band-parallax" data-parallax="0.14">
-        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Street_and_canal_at_dusk%2C_Oudezijds_Voorburgwal_%27blue_hour%27%2C_7_januari_2011_%285821465439%29.jpg/1280px-Street_and_canal_at_dusk%2C_Oudezijds_Voorburgwal_%27blue_hour%27%2C_7_januari_2011_%285821465439%29.jpg"
-             srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Street_and_canal_at_dusk%2C_Oudezijds_Voorburgwal_%27blue_hour%27%2C_7_januari_2011_%285821465439%29.jpg/960px-Street_and_canal_at_dusk%2C_Oudezijds_Voorburgwal_%27blue_hour%27%2C_7_januari_2011_%285821465439%29.jpg 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Street_and_canal_at_dusk%2C_Oudezijds_Voorburgwal_%27blue_hour%27%2C_7_januari_2011_%285821465439%29.jpg/1280px-Street_and_canal_at_dusk%2C_Oudezijds_Voorburgwal_%27blue_hour%27%2C_7_januari_2011_%285821465439%29.jpg 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Street_and_canal_at_dusk%2C_Oudezijds_Voorburgwal_%27blue_hour%27%2C_7_januari_2011_%285821465439%29.jpg/1920px-Street_and_canal_at_dusk%2C_Oudezijds_Voorburgwal_%27blue_hour%27%2C_7_januari_2011_%285821465439%29.jpg 1920w"
+        <img src="assets/img/photos/amsterdam-noche-1280x850.webp"
+             srcset="assets/img/photos/amsterdam-noche-960x638.webp 960w, assets/img/photos/amsterdam-noche-1280x850.webp 1280w, assets/img/photos/amsterdam-noche-1920x1275.webp 1920w"
              sizes="100vw" width="1920" height="1275" loading="lazy" alt="Amsterdam canal at dusk, lined with lit-up canal houses">
       </div>
     </div>
@@ -657,6 +655,24 @@
         <h2 class="sh-title" id="guides-title">Guides to prepare your application.</h2>
       </header>
       <ul class="guide-list" data-stagger>
+        <li><a href="en-numerus-fixus-netherlands-2027.html">
+          <span class="guide-cat">Application</span>
+          <span class="guide-title">Numerus fixus 2027: places, selection and deadlines</span>
+          <span class="guide-desc">Which English-taught degrees have limited places, and what to do before 15 January.</span>
+          <svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a></li>
+        <li><a href="en-spanish-bachillerato-dutch-university-requirements.html">
+          <span class="guide-cat">Requirements</span>
+          <span class="guide-title">Studying in the Netherlands with a Spanish Bachillerato</span>
+          <span class="guide-desc">PAU, average grade, maths and English: what each type of university asks for.</span>
+          <svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a></li>
+        <li><a href="en-dutch-degree-recognition-spain.html">
+          <span class="guide-cat">After your degree</span>
+          <span class="guide-title">Is a Dutch degree valid in Spain?</span>
+          <span class="guide-desc">Homologación, equivalence, master's and public-sector exams, under the rules starting in 2027.</span>
+          <svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a></li>
         <li><a href="en-student-housing-netherlands.html">
           <span class="guide-cat">Housing</span>
           <span class="guide-title">How to find a room in the Netherlands (and avoid scams)</span>
@@ -683,7 +699,7 @@
         </a></li>
         <li><a href="en-studielink-deadlines-2027.html">
           <span class="guide-cat">Deadlines</span>
-          <span class="guide-title">Application timeline for September 2027</span>
+          <span class="guide-title">Studielink deadlines for September 2027</span>
           <span class="guide-desc">Every key Studielink date, from 1 October to your first day of class.</span>
           <svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
         </a></li>
@@ -705,7 +721,8 @@
           <label class="visually-hidden" for="ck-email-en">Your email address</label>
           <input id="ck-email-en" type="email" name="email" autocomplete="email" placeholder="Your email address" required>
           <button class="btn btn--light" type="submit">Get the checklist</button>
-          <label class="consent-mini"><input type="checkbox" name="privacy" required><span>I accept the <a href="en-privacy.html">privacy policy</a> and the occasional deadline reminder.</span></label>
+          <label class="consent-mini"><input type="checkbox" name="reminders" value="Yes"><span>I'd also like reminders before the deadlines (optional). I can unsubscribe at any time.</span></label>
+          <p class="consent-mini"><span>We use your email to give you the checklist. More in our <a href="en-privacy.html">privacy policy</a>.</span></p>
           <p class="form-status" role="status" aria-live="polite"></p>
           <noscript><p class="mini-direct"><a href="en-studielink-checklist-2027.html">Open the checklist</a></p></noscript>
         </form>
@@ -870,10 +887,9 @@
             <label for="f-message">Your situation <span class="opt">(optional)</span></label>
             <textarea id="f-message" name="message" rows="5" placeholder="What you study now, what you'd like to study, which city you have in mind, when you want to start…"></textarea>
           </div>
-          <label class="consent">
-            <input type="checkbox" name="privacy" required>
-            <span>I have read and accept the <a class="text-link" href="en-privacy.html">privacy policy</a>.</span>
-          </label>
+          <p class="consent">
+            <span>We use your details to answer your enquiry. See our <a class="text-link" href="en-privacy.html">privacy policy</a>. If you are under 16, please ask a parent or guardian to write to us.</span>
+          </p>
           <button class="btn btn--block" type="submit">Send enquiry <svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></button>
           <p class="form-status" role="status" aria-live="polite"></p>
         </form>
@@ -916,6 +932,9 @@
           <li><a href="en-student-housing-netherlands.html">Housing</a></li>
           <li><a href="en-duo-student-finance-netherlands.html">DUO student finance</a></li>
           <li><a href="en-studielink-checklist-2027.html">Studielink checklist</a></li>
+          <li><a href="en-numerus-fixus-netherlands-2027.html">Numerus fixus</a></li>
+          <li><a href="en-spanish-bachillerato-dutch-university-requirements.html">Entry requirements</a></li>
+          <li><a href="en-dutch-degree-recognition-spain.html">Degree recognition</a></li>
         </ul>
       </div>
       <div class="footer-col">

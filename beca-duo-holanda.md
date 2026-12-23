@@ -1,14 +1,14 @@
-# La beca DUO, paso a paso
+# La beca DUO en Holanda, paso a paso
 
 > Beca DUO en Holanda: quién puede pedirla siendo español, cuánto se cobra en 2026, la regla de las 32 horas de trabajo y los pasos para solicitarla.
 
 - Fuente: https://studexconsulting.eu/beca-duo-holanda.html
 - Idioma: es
-- Actualizado: 2026-10-31
+- Actualizado: 2026-12-23
 
 Como estudiante de la UE puedes recibir la misma financiación pública que un estudiante neerlandés. La condición clave es trabajar en los Países Bajos. Te explicamos cómo funciona y cuánto se cobra.
 
-Ayudas · Actualizado en octubre de 2026 · 6 min de lectura
+Ayudas · Actualizado en diciembre de 2026 · 3 min de lectura
 
 ## Qué es DUO
 
@@ -50,6 +50,8 @@ Si trabajas una media de 32 horas, puedes no trabajar un mes por año natural si
 Tienes que empezar a recibir la financiación antes de los 30 años, y no puedes cobrar a la vez financiación de estudios de otro gobierno para estudiar en una universidad o *hogeschool*.
 
 Fuentes: DUO, [condiciones para ciudadanos de la UE](https://duo.nl/particulier/studiefinanciering-burgers-eu-eer-zwitserland-of-vk/voorwaarden.jsp) e [importes de 2026](https://duo.nl/particulier/studiefinanciering/bedragen.jsp). Los importes cambian cada año; compruébalos antes de solicitar.
+
+Para saber cuánto cubre de tus gastos, compárala con lo que [cuesta estudiar en Holanda](https://studexconsulting.eu/cuanto-cuesta-estudiar-en-holanda.html). Y recuerda que para empadronarte necesitas antes [una habitación](https://studexconsulting.eu/alojamiento-estudiantes-holanda.html).
 
 **¿Te corresponde la DUO?**
 

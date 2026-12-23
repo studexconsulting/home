@@ -273,6 +273,15 @@ Enviar a un hijo a estudiar fuera es una decisión de toda la familia. Te explic
 
 ## Guías para preparar tu solicitud.
 
+- [Solicitud
+  Numerus fixus 2027: plazas, selección y plazos
+  Qué grados en inglés tienen plazas limitadas y qué hacer antes del 15 de enero.](https://studexconsulting.eu/numerus-fixus-holanda-2027.html)
+- [Requisitos
+  Estudiar en Holanda con el Bachillerato español
+  PAU, nota media, matemáticas e inglés: qué pide cada tipo de universidad.](https://studexconsulting.eu/requisitos-bachillerato-universidad-holanda.html)
+- [Después del grado
+  ¿Vale en España un título holandés?
+  Homologación, equivalencia, másteres y oposiciones, con la norma que entra en vigor en 2027.](https://studexconsulting.eu/homologar-titulo-holandes-espana.html)
 - [Alojamiento
   Cómo encontrar habitación en los Países Bajos (y evitar estafas)
   Cuándo empezar, dónde buscar y las señales de alarma de un anuncio falso.](https://studexconsulting.eu/alojamiento-estudiantes-holanda.html)
@@ -283,10 +292,10 @@ Enviar a un hijo a estudiar fuera es una decisión de toda la familia. Te explic
   Cómo escribir una carta de motivación que funcione
   Estructura, errores que cuestan la plaza y el proceso que recomendamos.](https://studexconsulting.eu/carta-motivacion-holanda.html)
 - [Costes
-  Cuánto cuesta estudiar en los Países Bajos en 2026
+  Cuánto cuesta estudiar en Holanda en 2026
   Matrícula, alquiler, seguro médico y ayudas, con números reales.](https://studexconsulting.eu/cuanto-cuesta-estudiar-en-holanda.html)
 - [Plazos
-  Calendario de solicitudes para septiembre de 2027
+  Plazos de Studielink para septiembre de 2027
   Las fechas clave de Studielink, del 1 de octubre al primer día de clase.](https://studexconsulting.eu/calendario-studielink-2027.html)
 
 [Ver todas las guías](https://studexconsulting.eu/blog.html)

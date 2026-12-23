@@ -4,11 +4,11 @@
 
 - Source: https://studexconsulting.eu/en-motivation-letter-netherlands.html
 - Language: en
-- Updated: 2026-10-31
+- Updated: 2026-12-23
 
 For many programmes, the motivation letter is the most important part of your application after your grades, especially for degrees with limited places. Here's how to write one that really stands out.
 
-Application · Updated October 2026 · 8 min read
+Application · Updated December 2026 · 2 min read
 
 ## Why does it matter so much?
 
@@ -40,6 +40,10 @@ The weakest letters start with “I have always dreamed of…” or “My name i
 3. Cut it down to the word limit.
 4. Ask for feedback from someone who doesn't know you too well.
 5. Leave it for 48 hours and review it with fresh eyes.
+
+## First, check whether you need one
+
+Not every programme wants a letter. Some [numerus fixus](https://studexconsulting.eu/en-numerus-fixus-netherlands-2027.html) degrees select only on a test or on grades, and others replace the letter with short questions. Read the degree's page, choose carefully among the [universities](https://studexconsulting.eu/en-destinos.html) and note the date in your [timeline](https://studexconsulting.eu/en-studielink-deadlines-2027.html) before you start writing.
 
 **Would you like us to review your letter?**
 

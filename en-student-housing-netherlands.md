@@ -8,7 +8,7 @@
 
 Finding a room is the hardest part of moving to the Netherlands to study. With the right timeline and a bit of method, it can be done. This is how we approach it with our students.
 
-Housing · Updated October 2026 · 7 min read
+Housing · Updated October 2026 · 3 min read
 
 ## Why it's so hard
 

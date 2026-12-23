@@ -273,6 +273,15 @@ Enviar un fill a estudiar fora és una decisió de tota la família. T’expliqu
 
 ## Guies per preparar la teva sol·licitud.
 
+- [Sol·licitud
+  Numerus fixus 2027: places, selecció i terminis
+  Quins graus en anglès tenen places limitades i què fer abans del 15 de gener.](https://studexconsulting.eu/ca-numerus-fixus-holanda-2027.html)
+- [Requisits
+  Estudiar a Holanda amb el Batxillerat
+  PAU, nota mitjana, matemàtiques i anglès: què demana cada tipus d'universitat.](https://studexconsulting.eu/ca-requisits-batxillerat-universitat-holanda.html)
+- [Després del grau
+  Val a Espanya un títol holandès?
+  Homologació, equivalència, màsters i oposicions, amb la norma que entra en vigor el 2027.](https://studexconsulting.eu/ca-homologar-titol-neerlandes-espanya.html)
 - [Allotjament
   Com trobar habitació als Països Baixos (i evitar estafes)
   Quan començar, on buscar i els senyals d'alarma d'un anunci fals.](https://studexconsulting.eu/ca-allotjament-estudiants-holanda.html)
@@ -283,10 +292,10 @@ Enviar un fill a estudiar fora és una decisió de tota la família. T’expliqu
   Com escriure una carta de motivació que funcioni
   Estructura, errors que costen la plaça i el procés que recomanem.](https://studexconsulting.eu/ca-carta-motivacio-holanda.html)
 - [Costos
-  Quant costa estudiar als Països Baixos el 2026
+  Quant costa estudiar a Holanda el 2026
   Matrícula, lloguer, assegurança mèdica i ajudes, amb números reals.](https://studexconsulting.eu/ca-quant-costa-estudiar-a-holanda.html)
 - [Terminis
-  Calendari de sol·licituds per al setembre de 2027
+  Terminis de Studielink per al setembre de 2027
   Les dates clau de Studielink, de l'1 d'octubre al primer dia de classe.](https://studexconsulting.eu/ca-calendari-studielink-2027.html)
 
 [Veure totes les guies](https://studexconsulting.eu/ca-blog.html)

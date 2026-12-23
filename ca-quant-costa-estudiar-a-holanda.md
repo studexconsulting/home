@@ -1,14 +1,14 @@
-# Quant costa estudiar als Països Baixos el 2026
+# Quant costa estudiar a Holanda el 2026
 
 > Quant costa estudiar a Holanda el 2026: matrícula de 2.694 €, cost de vida mensual i ajudes DUO, zorgtoeslag i huurtoeslag.
 
 - Font: https://studexconsulting.eu/ca-quant-costa-estudiar-a-holanda.html
 - Idioma: ca
-- Actualitzat: 2026-10-31
+- Actualitzat: 2026-12-23
 
 Ni tan car com et penses ni tan barat com t'expliquen. Aquests són els números reals de viure i estudiar als Països Baixos, i les ajudes que els poden reduir.
 
-Costos · Actualitzat l'octubre de 2026 · 6 min de lectura
+Costos · Actualitzat el desembre de 2026 · 2 min de lectura
 
 ## Matrícula universitària
 
@@ -40,6 +40,8 @@ Com a estudiant de la UE pots sol·licitar a DUO un préstec per pagar la matrí
 
 **El requisit que gairebé ningú coneix**
 Per rebre el finançament DUO com a estudiant de la UE has de treballar als Països Baixos una mitjana d'almenys 32 hores al mes. Molts estudiants ho compleixen amb una feina de cap de setmana.
+
+Continua amb la [guia de la beca DUO](https://studexconsulting.eu/ca-beca-duo-holanda.html) per veure si et correspon i amb la d'[allotjament](https://studexconsulting.eu/ca-allotjament-estudiants-holanda.html), que és la despesa que més varia.
 
 Fonts: [DUO, imports del finançament 2026](https://duo.nl/particulier/bedragen-studiefinanciering-en-tegemoetkoming.jsp); [DUO, requisits per a estudiants de la UE](https://duo.nl/particulier/studiefinanciering-burgers-eu-eer-zwitserland-of-vk/voorwaarden.jsp); [Staatscourant, taxes oficials 2026-27 i 2027-28](https://zoek.officielebekendmakingen.nl/stcrt-2026-21984.pdf). Els imports de la zorgtoeslag són els del 2026 publicats per Dienst Toeslagen.
 

@@ -4,11 +4,11 @@
 
 - Fuente: https://studexconsulting.eu/carta-motivacion-holanda.html
 - Idioma: es
-- Actualizado: 2026-10-31
+- Actualizado: 2026-12-23
 
 En muchos programas, la carta de motivación es lo que más pesa después de tus notas, sobre todo en los grados con plazas limitadas. Así se escribe una que de verdad destaque.
 
-Solicitud · Actualizado en octubre de 2026 · 8 min de lectura
+Solicitud · Actualizado en diciembre de 2026 · 2 min de lectura
 
 ## ¿Por qué importa tanto?
 
@@ -40,6 +40,10 @@ Las cartas más flojas empiezan con «Siempre he soñado con…» o «Me llamo X
 3. Recorta hasta llegar al límite de palabras.
 4. Pide opinión a alguien que no te conozca demasiado.
 5. Déjala reposar 48 horas y revísala con ojos frescos.
+
+## Comprueba primero si te la piden
+
+No todos los programas quieren carta. Algunos grados con [numerus fixus](https://studexconsulting.eu/numerus-fixus-holanda-2027.html) seleccionan solo con una prueba o con las notas, y otros sustituyen la carta por preguntas cortas. Mira la página del grado, elige bien entre las [universidades](https://studexconsulting.eu/destinos.html) y apunta su fecha en el [calendario](https://studexconsulting.eu/calendario-studielink-2027.html) antes de ponerte a escribir.
 
 **¿Quieres que revisemos tu carta?**
 

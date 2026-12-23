@@ -4,6 +4,14 @@
    Colores de marca: azul marino #172E50 · azul cielo #5EB4CA · papel #F7F5F0
    ========================================================================== */
 
+/* --- fuentes, alojadas en la propia web: el navegador no contacta con Google ---- */
+@font-face { font-family: "Hanken Grotesk"; font-style: normal; font-weight: 400 600; font-display: swap; src: url("../fonts/hanken-grotesk-normal-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Hanken Grotesk"; font-style: normal; font-weight: 400 600; font-display: swap; src: url("../fonts/hanken-grotesk-normal-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Newsreader"; font-style: normal; font-weight: 400 500; font-display: swap; src: url("../fonts/newsreader-normal-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Newsreader"; font-style: normal; font-weight: 400 500; font-display: swap; src: url("../fonts/newsreader-normal-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Newsreader"; font-style: italic; font-weight: 400; font-display: swap; src: url("../fonts/newsreader-italic-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Newsreader"; font-style: italic; font-weight: 400; font-display: swap; src: url("../fonts/newsreader-italic-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
 :root {
   --navy: #172E50;
   --navy-ink: #12223D;
@@ -15,7 +23,7 @@
   --paper-2: #EFEBE2;
   --white: #FFFFFF;
   --text: #34415A;
-  --muted: #687389;
+  --muted: #5C667A;
   --line: rgba(23, 46, 80, .13);
   --line-strong: rgba(23, 46, 80, .26);
   --on-dark: rgba(255, 255, 255, .74);
@@ -787,20 +795,17 @@ strong { font-weight: 600; color: var(--navy-ink); }
 
 @keyframes rise { from { opacity: 0; transform: translateY(18px); } }
 @keyframes word-up { to { transform: none; } }
-@keyframes curtain { from { clip-path: inset(100% 0 0 0); } to { clip-path: inset(0 0 0 0); } }
 @keyframes settle { from { transform: scale(1.16); } }
 @keyframes pin-in { from { transform: scale(0); } }
 @keyframes ping { from { transform: scale(1); opacity: .9; } to { transform: scale(2.8); opacity: 0; } }
 
 /* entrada del hero */
-.js [data-intro] { animation: rise 1s var(--ease) backwards; animation-delay: var(--d, 0s); }
-.js .hero-frame { animation: curtain 1.4s var(--ease) .1s backwards; }
+.js [data-intro]:not(.lead, .page-hero-media) { animation: rise .6s var(--ease) backwards; animation-delay: calc(var(--d, 0s) * .4); }
 .js .hero-frame img { animation: settle 2.4s var(--ease) .1s backwards; }
 
 /* titular palabra a palabra */
-.js [data-split]:not(.is-split) { visibility: hidden; }
 .is-split .w { display: inline-block; overflow: hidden; vertical-align: top; padding: .08em .08em .18em 0; margin: -.08em -.08em -.18em 0; }
-.is-split .w-i { display: inline-block; transform: translateY(110%); animation: word-up 1.05s var(--ease) forwards; animation-delay: calc(.12s + var(--i, 0) * .055s); }
+.is-split .w-i { display: inline-block; transform: translateY(110%); animation: word-up .5s var(--ease) forwards; animation-delay: calc(var(--i, 0) * .02s); }
 
 /* bloques y listas */
 .js [data-reveal] { opacity: 0; transform: translateY(16px); transition: opacity .9s var(--ease), transform .9s var(--ease); }
@@ -883,11 +888,9 @@ strong { font-weight: 600; color: var(--navy-ink); }
 
 /* con "reducir movimiento": nada se desplaza, solo fundidos suaves */
 @keyframes fade { from { opacity: 0; } }
-@keyframes word-fade { to { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .js [data-intro] { animation-name: fade; }
-  .is-split .w-i { transform: none; opacity: 0; animation-name: word-fade; animation-duration: .8s; }
+  .js [data-intro], .is-split .w-i { animation: none; opacity: 1; transform: none; }
   .js [data-reveal], .js [data-stagger] > * { transform: none; }
   .js .hero-frame img, .js [data-reveal="img"] img { animation: none; transform: none; }
   .js [data-reveal="map"].is-in .pin::before { animation-name: fade; }
@@ -896,7 +899,8 @@ strong { font-weight: 600; color: var(--navy-ink); }
   .mobile-nav > * { transform: none; }
   .marquee { -webkit-mask-image: none; mask-image: none; }
   .marquee { overflow: visible; }
-  .marquee-track { flex: 1 1 auto; animation: none; flex-wrap: wrap; row-gap: 8px; }
+  .marquee-track { flex: 1 1 auto; min-width: 0; animation: none; flex-wrap: wrap; row-gap: 8px; }
+  .marquee-track li { white-space: normal; }
   .marquee-track[aria-hidden="true"] { display: none; }
   .btn .icon-arrow, .link-arrow .icon-arrow { transition: none; }
 }

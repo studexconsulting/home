@@ -4,11 +4,11 @@
 
 - Source: https://studexconsulting.eu/en-cost-of-studying-in-netherlands.html
 - Language: en
-- Updated: 2026-10-31
+- Updated: 2026-12-23
 
 Not as expensive as you think, and not as cheap as people say. These are the real numbers for living and studying in the Netherlands, and the support that can bring them down.
 
-Costs · Updated October 2026 · 6 min read
+Costs · Updated December 2026 · 2 min read
 
 ## Tuition fees
 
@@ -40,6 +40,8 @@ As an EU student you can apply to DUO for a loan to cover your tuition fee (*col
 
 **The requirement few people know about**
 To receive DUO student finance as an EU student, you need to work in the Netherlands for an average of at least 32 hours a month. Many students meet it with a weekend job.
+
+Next, read the [DUO guide](https://studexconsulting.eu/en-duo-student-finance-netherlands.html) to see whether you qualify, and the [housing guide](https://studexconsulting.eu/en-student-housing-netherlands.html), since rent is the cost that varies most.
 
 Sources: [DUO, 2026 student finance amounts](https://duo.nl/particulier/bedragen-studiefinanciering-en-tegemoetkoming.jsp); [DUO, requirements for EU students](https://duo.nl/particulier/studiefinanciering-burgers-eu-eer-zwitserland-of-vk/voorwaarden.jsp); [Staatscourant, statutory fees for 2026-27 and 2027-28](https://zoek.officielebekendmakingen.nl/stcrt-2026-21984.pdf). Zorgtoeslag amounts are the 2026 figures published by Dienst Toeslagen.
 

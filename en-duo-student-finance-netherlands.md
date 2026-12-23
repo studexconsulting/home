@@ -1,14 +1,14 @@
-# DUO student finance, step by step
+# DUO student finance in the Netherlands, step by step
 
 > DUO student finance in the Netherlands: who qualifies as a Spanish or EU student, how much you get in 2026, the 32-hour work rule and how to apply.
 
 - Source: https://studexconsulting.eu/en-duo-student-finance-netherlands.html
 - Language: en
-- Updated: 2026-10-31
+- Updated: 2026-12-23
 
 As an EU student you can receive the same public student finance as a Dutch student. The key condition is working in the Netherlands. Here's how it works and how much you get.
 
-Funding · Updated October 2026 · 6 min read
+Funding · Updated December 2026 · 3 min read
 
 ## What DUO is
 
@@ -50,6 +50,8 @@ If you average 32 hours, you can skip one month per calendar year without losing
 You must start receiving student finance before you turn 30, and you can't receive student finance from another government at the same time for study at a university or *hogeschool*.
 
 Sources: DUO, [conditions for EU citizens](https://duo.nl/particulier/studiefinanciering-burgers-eu-eer-zwitserland-of-vk/voorwaarden.jsp) and [2026 amounts](https://duo.nl/particulier/studiefinanciering/bedragen.jsp). Amounts change every year; check them before you apply.
+
+To see how much of your budget it covers, compare it with [what it costs to study in the Netherlands](https://studexconsulting.eu/en-cost-of-studying-in-netherlands.html). And remember that to register with the municipality you first need [a room](https://studexconsulting.eu/en-student-housing-netherlands.html).
 
 **Do you qualify for DUO?**
 

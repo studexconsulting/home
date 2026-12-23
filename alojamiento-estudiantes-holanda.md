@@ -8,7 +8,7 @@
 
 Encontrar piso es la parte más difícil de irse a estudiar a los Países Bajos. Con un buen calendario y algo de método, se consigue. Esto es lo que hacemos con nuestros estudiantes.
 
-Alojamiento · Actualizado en octubre de 2026 · 7 min de lectura
+Alojamiento · Actualizado en octubre de 2026 · 3 min de lectura
 
 ## Por qué es tan difícil
 

@@ -4,11 +4,11 @@
 
 - Font: https://studexconsulting.eu/ca-carta-motivacio-holanda.html
 - Idioma: ca
-- Actualitzat: 2026-10-31
+- Actualitzat: 2026-12-23
 
 En molts programes, la carta de motivació és el que més pesa després de les notes, sobretot als graus amb places limitades. Així se n'escriu una que destaqui de debò.
 
-Sol·licitud · Actualitzat l'octubre de 2026 · 8 min de lectura
+Sol·licitud · Actualitzat el desembre de 2026 · 2 min de lectura
 
 ## Per què és tan important?
 
@@ -40,6 +40,10 @@ Les cartes més fluixes comencen amb «Sempre he somiat…» o «Em dic X i vull
 3. Retalla fins a arribar al límit de paraules.
 4. Demana l'opinió d'algú que no et conegui gaire.
 5. Deixa-la reposar 48 hores i revisa-la amb ulls frescos.
+
+## Comprova primer si te la demanen
+
+No tots els programes volen carta. Alguns graus amb [numerus fixus](https://studexconsulting.eu/ca-numerus-fixus-holanda-2027.html) seleccionen només amb una prova o amb les notes, i d'altres substitueixen la carta per preguntes curtes. Mira la pàgina del grau, tria bé entre les [universitats](https://studexconsulting.eu/ca-destinos.html) i apunta la data al [calendari](https://studexconsulting.eu/ca-calendari-studielink-2027.html) abans de posar-te a escriure.
 
 **Vols que revisem la teva carta?**
 

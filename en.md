@@ -273,6 +273,15 @@ Sending your child to study abroad is a family decision. We explain the process 
 
 ## Guides to prepare your application.
 
+- [Application
+  Numerus fixus 2027: places, selection and deadlines
+  Which English-taught degrees have limited places, and what to do before 15 January.](https://studexconsulting.eu/en-numerus-fixus-netherlands-2027.html)
+- [Requirements
+  Studying in the Netherlands with a Spanish Bachillerato
+  PAU, average grade, maths and English: what each type of university asks for.](https://studexconsulting.eu/en-spanish-bachillerato-dutch-university-requirements.html)
+- [After your degree
+  Is a Dutch degree valid in Spain?
+  Homologación, equivalence, master's and public-sector exams, under the rules starting in 2027.](https://studexconsulting.eu/en-dutch-degree-recognition-spain.html)
 - [Housing
   How to find a room in the Netherlands (and avoid scams)
   When to start, where to look and the warning signs of a fake listing.](https://studexconsulting.eu/en-student-housing-netherlands.html)
@@ -286,7 +295,7 @@ Sending your child to study abroad is a family decision. We explain the process 
   How much it costs to study in the Netherlands in 2026
   Tuition, rent, health insurance and funding, with real numbers.](https://studexconsulting.eu/en-cost-of-studying-in-netherlands.html)
 - [Deadlines
-  Application timeline for September 2027
+  Studielink deadlines for September 2027
   Every key Studielink date, from 1 October to your first day of class.](https://studexconsulting.eu/en-studielink-deadlines-2027.html)
 
 [See all guides](https://studexconsulting.eu/en-blog.html)

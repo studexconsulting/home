@@ -8,7 +8,7 @@
 
 Trobar pis és la part més difícil d'anar a estudiar als Països Baixos. Amb un bon calendari i una mica de mètode, s'aconsegueix. Això és el que fem amb els nostres estudiants.
 
-Allotjament · Actualitzat l'octubre de 2026 · 7 min de lectura
+Allotjament · Actualitzat l'octubre de 2026 · 3 min de lectura
 
 ## Per què és tan difícil
 

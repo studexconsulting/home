@@ -30,11 +30,9 @@
 <meta property="og:locale:alternate" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://images.unsplash.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">
-<link rel="stylesheet" href="assets/css/studex.css?v=20261031b">
+<link rel="preload" href="assets/fonts/hanken-grotesk-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/newsreader-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/studex.css?v=20261223">
 <script>document.documentElement.classList.add('js');setTimeout(function(){var d=document.documentElement;if(!d.classList.contains('js-ready'))d.classList.add('js-fallback')},2500)</script>
 
 <script type="application/ld+json">
@@ -202,10 +200,10 @@
       <div class="hero-media">
         <div class="hero-frame">
           <div class="hero-parallax" data-parallax="0.06">
-            <img src="https://images.unsplash.com/photo-1776179342972-875cbbcdd32f?auto=format&amp;fit=crop&amp;w=900&amp;h=1125&amp;q=75"
-                 srcset="https://images.unsplash.com/photo-1776179342972-875cbbcdd32f?auto=format&amp;fit=crop&amp;w=600&amp;h=750&amp;q=75 600w,
-                         https://images.unsplash.com/photo-1776179342972-875cbbcdd32f?auto=format&amp;fit=crop&amp;w=900&amp;h=1125&amp;q=75 900w,
-                         https://images.unsplash.com/photo-1776179342972-875cbbcdd32f?auto=format&amp;fit=crop&amp;w=1200&amp;h=1500&amp;q=75 1200w"
+            <img src="assets/img/photos/amsterdam-bici-900x1125.webp"
+                 srcset="assets/img/photos/amsterdam-bici-600x750.webp 600w,
+                         assets/img/photos/amsterdam-bici-900x1125.webp 900w,
+                         assets/img/photos/amsterdam-bici-1200x1500.webp 1200w"
                  sizes="(max-width: 960px) 100vw, 40vw"
                  width="900" height="1125" fetchpriority="high"
                  alt="Canal d'Amsterdam amb una bicicleta recolzada a la barana d'un pont">
@@ -265,10 +263,10 @@
       </header>
       <div class="why-grid">
         <figure class="why-media" data-reveal="img">
-          <img src="https://images.unsplash.com/photo-1744233291331-60d717f651f0?auto=format&amp;fit=crop&amp;w=800&amp;h=1000&amp;q=75"
-               srcset="https://images.unsplash.com/photo-1744233291331-60d717f651f0?auto=format&amp;fit=crop&amp;w=560&amp;h=700&amp;q=75 560w,
-                       https://images.unsplash.com/photo-1744233291331-60d717f651f0?auto=format&amp;fit=crop&amp;w=800&amp;h=1000&amp;q=75 800w,
-                       https://images.unsplash.com/photo-1744233291331-60d717f651f0?auto=format&amp;fit=crop&amp;w=1100&amp;h=1375&amp;q=75 1100w"
+          <img src="assets/img/photos/utrecht-800x1000.webp"
+               srcset="assets/img/photos/utrecht-560x700.webp 560w,
+                       assets/img/photos/utrecht-800x1000.webp 800w,
+                       assets/img/photos/utrecht-1100x1375.webp 1100w"
                sizes="(max-width: 960px) 100vw, 38vw"
                width="800" height="1000" loading="lazy"
                alt="Canal d'Utrecht al vespre, amb la torre Dom al fons">
@@ -300,8 +298,8 @@
   <section class="band" id="qui-som" aria-labelledby="band-title">
     <div class="band-media" aria-hidden="true">
       <div class="band-parallax" data-parallax="0.14">
-        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Street_and_canal_at_dusk%2C_Oudezijds_Voorburgwal_%27blue_hour%27%2C_7_januari_2011_%285821465439%29.jpg/1280px-Street_and_canal_at_dusk%2C_Oudezijds_Voorburgwal_%27blue_hour%27%2C_7_januari_2011_%285821465439%29.jpg"
-             srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Street_and_canal_at_dusk%2C_Oudezijds_Voorburgwal_%27blue_hour%27%2C_7_januari_2011_%285821465439%29.jpg/960px-Street_and_canal_at_dusk%2C_Oudezijds_Voorburgwal_%27blue_hour%27%2C_7_januari_2011_%285821465439%29.jpg 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Street_and_canal_at_dusk%2C_Oudezijds_Voorburgwal_%27blue_hour%27%2C_7_januari_2011_%285821465439%29.jpg/1280px-Street_and_canal_at_dusk%2C_Oudezijds_Voorburgwal_%27blue_hour%27%2C_7_januari_2011_%285821465439%29.jpg 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Street_and_canal_at_dusk%2C_Oudezijds_Voorburgwal_%27blue_hour%27%2C_7_januari_2011_%285821465439%29.jpg/1920px-Street_and_canal_at_dusk%2C_Oudezijds_Voorburgwal_%27blue_hour%27%2C_7_januari_2011_%285821465439%29.jpg 1920w"
+        <img src="assets/img/photos/amsterdam-noche-1280x850.webp"
+             srcset="assets/img/photos/amsterdam-noche-960x638.webp 960w, assets/img/photos/amsterdam-noche-1280x850.webp 1280w, assets/img/photos/amsterdam-noche-1920x1275.webp 1920w"
              sizes="100vw" width="1920" height="1275" loading="lazy" alt="Canal d'Amsterdam al capvespre, amb cases il·luminades a banda i banda">
       </div>
     </div>
@@ -657,6 +655,24 @@
         <h2 class="sh-title" id="guides-title">Guies per preparar la teva sol·licitud.</h2>
       </header>
       <ul class="guide-list" data-stagger>
+        <li><a href="ca-numerus-fixus-holanda-2027.html">
+          <span class="guide-cat">Sol·licitud</span>
+          <span class="guide-title">Numerus fixus 2027: places, selecció i terminis</span>
+          <span class="guide-desc">Quins graus en anglès tenen places limitades i què fer abans del 15 de gener.</span>
+          <svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a></li>
+        <li><a href="ca-requisits-batxillerat-universitat-holanda.html">
+          <span class="guide-cat">Requisits</span>
+          <span class="guide-title">Estudiar a Holanda amb el Batxillerat</span>
+          <span class="guide-desc">PAU, nota mitjana, matemàtiques i anglès: què demana cada tipus d'universitat.</span>
+          <svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a></li>
+        <li><a href="ca-homologar-titol-neerlandes-espanya.html">
+          <span class="guide-cat">Després del grau</span>
+          <span class="guide-title">Val a Espanya un títol holandès?</span>
+          <span class="guide-desc">Homologació, equivalència, màsters i oposicions, amb la norma que entra en vigor el 2027.</span>
+          <svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a></li>
         <li><a href="ca-allotjament-estudiants-holanda.html">
           <span class="guide-cat">Allotjament</span>
           <span class="guide-title">Com trobar habitació als Països Baixos (i evitar estafes)</span>
@@ -677,13 +693,13 @@
         </a></li>
         <li><a href="ca-quant-costa-estudiar-a-holanda.html">
           <span class="guide-cat">Costos</span>
-          <span class="guide-title">Quant costa estudiar als Països Baixos el 2026</span>
+          <span class="guide-title">Quant costa estudiar a Holanda el 2026</span>
           <span class="guide-desc">Matrícula, lloguer, assegurança mèdica i ajudes, amb números reals.</span>
           <svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
         </a></li>
         <li><a href="ca-calendari-studielink-2027.html">
           <span class="guide-cat">Terminis</span>
-          <span class="guide-title">Calendari de sol·licituds per al setembre de 2027</span>
+          <span class="guide-title">Terminis de Studielink per al setembre de 2027</span>
           <span class="guide-desc">Les dates clau de Studielink, de l'1 d'octubre al primer dia de classe.</span>
           <svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
         </a></li>
@@ -705,7 +721,8 @@
           <label class="visually-hidden" for="ck-email-ca">El teu correu electrònic</label>
           <input id="ck-email-ca" type="email" name="email" autocomplete="email" placeholder="El teu correu electrònic" required>
           <button class="btn btn--light" type="submit">Vull la checklist</button>
-          <label class="consent-mini"><input type="checkbox" name="privacy" required><span>Accepto la <a href="ca-privacitat.html">política de privacitat</a> i rebre de tant en tant avisos de terminis.</span></label>
+          <label class="consent-mini"><input type="checkbox" name="reminders" value="Sí"><span>Vull rebre també avisos abans dels terminis (opcional). Em puc donar de baixa quan vulgui.</span></label>
+          <p class="consent-mini"><span>Fem servir el teu correu per donar-te la checklist. Més a la <a href="ca-privacitat.html">política de privacitat</a>.</span></p>
           <p class="form-status" role="status" aria-live="polite"></p>
           <noscript><p class="mini-direct"><a href="ca-checklist-studielink-2027.html">Obrir la checklist</a></p></noscript>
         </form>
@@ -870,10 +887,9 @@
             <label for="f-message">La teva situació <span class="opt">(opcional)</span></label>
             <textarea id="f-message" name="message" rows="5" placeholder="Què estudies ara, què t'agradaria estudiar, en quina ciutat penses, quan vols començar…"></textarea>
           </div>
-          <label class="consent">
-            <input type="checkbox" name="privacy" required>
-            <span>He llegit i accepto la <a class="text-link" href="ca-privacitat.html">política de privacitat</a>.</span>
-          </label>
+          <p class="consent">
+            <span>Fem servir les teves dades per respondre la teva consulta. Ho expliquem a la <a class="text-link" href="ca-privacitat.html">política de privacitat</a>. Si tens menys de 16 anys, demana a la teva mare, pare o tutor que ens escrigui.</span>
+          </p>
           <button class="btn btn--block" type="submit">Envia la consulta <svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></button>
           <p class="form-status" role="status" aria-live="polite"></p>
         </form>
@@ -916,6 +932,9 @@
           <li><a href="ca-allotjament-estudiants-holanda.html">Allotjament</a></li>
           <li><a href="ca-beca-duo-holanda.html">Beca DUO</a></li>
           <li><a href="ca-checklist-studielink-2027.html">Checklist Studielink</a></li>
+          <li><a href="ca-numerus-fixus-holanda-2027.html">Numerus fixus</a></li>
+          <li><a href="ca-requisits-batxillerat-universitat-holanda.html">Requisits d'accés</a></li>
+          <li><a href="ca-homologar-titol-neerlandes-espanya.html">Validesa del títol</a></li>
         </ul>
       </div>
       <div class="footer-col">
