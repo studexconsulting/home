@@ -19,7 +19,7 @@ Un grado con **numerus fixus** tiene un número máximo de plazas. Si hay más c
 - **Plazo:** 15 de enero de 2027 a las 23:59, hora de los Países Bajos, en Studielink.
 - **Máximo dos:** puedes tener cuatro solicitudes activas en Studielink y, como norma, solo dos de numerus fixus.
 - **Medicina y otras carreras sanitarias:** en Medicina, Odontología, Fisioterapia, Higiene Bucodental y Obstetricia solo puedes elegir una universidad por carrera y año.
-- **Intentos limitados:** lo habitual es un máximo de tres por grado a lo largo de los años, aunque algunas universidades permiten menos.
+- **Intentos limitados:** lo habitual es un máximo de tres por grado a lo largo de los años, aunque algunas universidades permiten menos: en Psicología de la UvA solo tienes uno.
 - **Una sola plaza:** aunque te ofrezcan dos plazas de numerus fixus, solo puedes aceptar una.
 
 **Si cambias de idea, cancela antes del 15 de enero**

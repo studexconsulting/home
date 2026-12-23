@@ -19,7 +19,7 @@ A **numerus fixus** degree has a maximum number of places. If there are more app
 - **Deadline:** 15 January 2027 at 23:59 Dutch time, in Studielink.
 - **Two at most:** you can have four active applications in Studielink and, as a rule, only two for numerus fixus degrees.
 - **Medicine and other health degrees:** for Medicine, Dentistry, Physiotherapy, Oral Hygiene and Midwifery you can choose only one university per degree per year.
-- **Limited attempts:** usually a maximum of three per degree over the years, though some universities allow fewer.
+- **Limited attempts:** usually a maximum of three per degree over the years, though some universities allow fewer: Psychology at the UvA gives you just one.
 - **One place only:** even if you are offered two numerus fixus places, you can accept just one.
 
 **Changed your mind? Cancel before 15 January**

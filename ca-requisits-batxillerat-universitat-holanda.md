@@ -22,7 +22,7 @@ La raó és com es comparen els títols. Nuffic, l'organisme neerlandès que els
 
 | Universitat | Requisit general amb Batxillerat |
 | --- | --- |
-| Erasmus Rotterdam | Batxillerat i PAU amb una mitjana de 6,0 o més. Matemàtiques, obligatòries. |
+| Erasmus Rotterdam | Batxillerat i PAU amb una mitjana de 6,0 o més i almenys un 6,0 en cada examen de les PAU. Matemàtiques, obligatòries. |
 | Groningen | Batxillerat i PAU amb 6,0 o més. |
 | Leiden | Mitjana de 7,0 o més al Batxillerat i almenys un 6,0 en cada examen comú de la PAU. |
 | Maastricht | Mitjana de 7,0 o més a l'últim curs i PAU apta. |

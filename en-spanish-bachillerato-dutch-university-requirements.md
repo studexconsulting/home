@@ -22,7 +22,7 @@ It comes down to how the diplomas compare. Nuffic, the Dutch body that evaluates
 
 | University | General requirement with a Bachillerato |
 | --- | --- |
-| Erasmus Rotterdam | Bachillerato and PAU with an average of 6.0 or higher. Maths is compulsory. |
+| Erasmus Rotterdam | Bachillerato and PAU with an average of 6.0 or higher and at least 6.0 in each PAU exam. Maths is compulsory. |
 | Groningen | Bachillerato and PAU with 6.0 or higher. |
 | Leiden | Bachillerato average of 7.0 or higher and at least 6.0 in each common PAU exam. |
 | Maastricht | Final-year average of 7.0 or higher and a pass in the PAU. |

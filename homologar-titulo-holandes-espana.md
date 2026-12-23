@@ -46,6 +46,7 @@ Las universidades españolas pueden admitirte con un título del Espacio Europeo
 ## Cómo es el trámite
 
 - **Dónde:** se solicita al Ministerio de Ciencia, Innovación y Universidades.
+- **Ahora mismo, en pausa:** en diciembre de 2026 el Ministerio tiene suspendida la presentación de solicitudes nuevas de homologación y equivalencia, sin fecha de reapertura. Los expedientes ya presentados siguen su curso. Mira su sede electrónica antes de preparar los papeles.
 - **Tasa:** 166,50 € por solicitud en 2026.
 - **Plazo:** máximo legal de 6 meses. Si no responden, puedes entenderlo como denegado.
 - **Documentos:** identidad, título, certificado de notas con los ECTS y suplemento al título (*diploma supplement*). Prevé una traducción oficial al español; los títulos de la UE no necesitan apostilla.
@@ -56,7 +57,7 @@ Si piensas en oposiciones, pídelo mucho antes: las convocatorias recientes exig
 
 Que el grado esté acreditado por la **NVAO**, el organismo que garantiza que el título es oficial. En las universidades públicas de nuestra [selección](https://studexconsulting.eu/destinos.html) es lo normal; en centros privados, compruébalo siempre. Y si aún estás decidiendo, mira los [requisitos de acceso con Bachillerato](https://studexconsulting.eu/requisitos-bachillerato-universidad-holanda.html).
 
-Fuentes: [Real Decreto 1074/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25029) y [Real Decreto 822/2021](https://www.boe.es/buscar/act.php?id=BOE-A-2021-15781) (BOE); Ministerio de Ciencia, Innovación y Universidades, [nuevo decreto](https://www.ciencia.gob.es/Universidades/validate/nuevo_rd.html), [qué trámite necesitas](https://www.ciencia.gob.es/Universidades/validate/como_reconocer.html), [equivalencia](https://www.ciencia.gob.es/Universidades/validate/equivalencia.html) y [tasa](https://www.ciencia.gob.es/Universidades/validate/tasa.html); [máster en Psicología General Sanitaria](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-25414) (BOE). Consultado en diciembre de 2026. Es información general, no asesoramiento jurídico.
+Fuentes: [Real Decreto 1074/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25029) y [Real Decreto 822/2021](https://www.boe.es/buscar/act.php?id=BOE-A-2021-15781) (BOE); Ministerio de Ciencia, Innovación y Universidades, [nuevo decreto](https://www.ciencia.gob.es/Universidades/validate/nuevo_rd.html), [qué trámite necesitas](https://www.ciencia.gob.es/Universidades/validate/como_reconocer.html), [equivalencia](https://www.ciencia.gob.es/Universidades/validate/equivalencia.html) y [tasa](https://www.ciencia.gob.es/Universidades/validate/tasa.html); [suspensión de solicitudes nuevas](https://infomigrante.es/2026/12/11/homologacion-titulos-extranjeros-suspendida-diciembre-2026/) (Infomigrante); [máster en Psicología General Sanitaria](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-25414) (BOE). Consultado en diciembre de 2026. Es información general, no asesoramiento jurídico.
 
 Foto: [Kleon3](https://commons.wikimedia.org/wiki/File:Maastricht,_Maas,_Sint-Servaasbrug.jpg) ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.es)).
 

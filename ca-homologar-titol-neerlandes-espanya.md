@@ -46,6 +46,7 @@ Les universitats espanyoles et poden admetre amb un títol de l'Espai Europeu d'
 ## Com és el tràmit
 
 - **On:** se sol·licita al Ministeri de Ciència, Innovació i Universitats.
+- **Ara mateix, en pausa:** el desembre de 2026 el Ministeri té suspesa la presentació de sol·licituds noves d'homologació i equivalència, sense data de reobertura. Els expedients ja presentats segueixen el seu curs. Mira la seva seu electrònica abans de preparar els papers.
 - **Taxa:** 166,50 € per sol·licitud el 2026.
 - **Termini:** màxim legal de 6 mesos. Si no responen, ho pots entendre com a denegat.
 - **Documents:** identitat, títol, certificat de notes amb els ECTS i suplement al títol (*diploma supplement*). Preveu una traducció oficial al castellà; els títols de la UE no necessiten postil·la.
@@ -56,7 +57,7 @@ Si penses en oposicions, demana-ho molt abans: les convocatòries recents exigei
 
 Que el grau estigui acreditat per la **NVAO**, l'organisme que garanteix que el títol és oficial. A les universitats públiques de la nostra [selecció](https://studexconsulting.eu/ca-destinos.html) és el més normal; en centres privats, comprova-ho sempre. I si encara estàs decidint, mira els [requisits d'accés amb Batxillerat](https://studexconsulting.eu/ca-requisits-batxillerat-universitat-holanda.html).
 
-Fonts: [Reial decret 1074/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25029) i [Reial decret 822/2021](https://www.boe.es/buscar/act.php?id=BOE-A-2021-15781) (BOE); Ministeri de Ciència, Innovació i Universitats, [nou decret](https://www.ciencia.gob.es/Universidades/validate/nuevo_rd.html), [quin tràmit necessites](https://www.ciencia.gob.es/Universidades/validate/como_reconocer.html), [equivalència](https://www.ciencia.gob.es/Universidades/validate/equivalencia.html) i [taxa](https://www.ciencia.gob.es/Universidades/validate/tasa.html); [màster en Psicologia General Sanitària](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-25414) (BOE). Consultat el desembre de 2026. És informació general, no assessorament jurídic.
+Fonts: [Reial decret 1074/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25029) i [Reial decret 822/2021](https://www.boe.es/buscar/act.php?id=BOE-A-2021-15781) (BOE); Ministeri de Ciència, Innovació i Universitats, [nou decret](https://www.ciencia.gob.es/Universidades/validate/nuevo_rd.html), [quin tràmit necessites](https://www.ciencia.gob.es/Universidades/validate/como_reconocer.html), [equivalència](https://www.ciencia.gob.es/Universidades/validate/equivalencia.html) i [taxa](https://www.ciencia.gob.es/Universidades/validate/tasa.html); [suspensió de sol·licituds noves](https://infomigrante.es/2026/12/11/homologacion-titulos-extranjeros-suspendida-diciembre-2026/) (Infomigrante); [màster en Psicologia General Sanitària](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-25414) (BOE). Consultat el desembre de 2026. És informació general, no assessorament jurídic.
 
 Foto: [Kleon3](https://commons.wikimedia.org/wiki/File:Maastricht,_Maas,_Sint-Servaasbrug.jpg) ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.ca)).
 

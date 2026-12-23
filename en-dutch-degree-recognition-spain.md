@@ -46,6 +46,7 @@ Spanish universities can admit you with a degree from the European Higher Educat
 ## How the procedure works
 
 - **Where:** you apply to Spain's Ministry of Science, Innovation and Universities.
+- **Currently paused:** as of December 2026 the Ministry has suspended new applications for homologación and equivalence, with no reopening date. Applications already submitted are still being processed. Check its online office before you prepare your documents.
 - **Fee:** €166.50 per application in 2026.
 - **Time limit:** a legal maximum of 6 months. If you get no reply, you can treat it as refused.
 - **Documents:** ID, degree certificate, transcript showing the ECTS, and diploma supplement. Allow for an official translation into Spanish; EU degrees don't need an apostille.
@@ -56,7 +57,7 @@ If you're considering public-sector exams, apply well in advance: recent calls r
 
 That the degree is accredited by **NVAO**, the body that guarantees it's officially recognised. At the public universities in our [selection](https://studexconsulting.eu/en-destinos.html) that's the norm; at private institutions, always check. And if you're still deciding, see the [entry requirements with a Bachillerato](https://studexconsulting.eu/en-spanish-bachillerato-dutch-university-requirements.html).
 
-Sources: [Royal Decree 1074/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25029) and [Royal Decree 822/2021](https://www.boe.es/buscar/act.php?id=BOE-A-2021-15781) (BOE); Spanish Ministry of Science, Innovation and Universities, [new decree](https://www.ciencia.gob.es/Universidades/validate/nuevo_rd.html), [which procedure you need](https://www.ciencia.gob.es/Universidades/validate/como_reconocer.html), [equivalence](https://www.ciencia.gob.es/Universidades/validate/equivalencia.html) and [fee](https://www.ciencia.gob.es/Universidades/validate/tasa.html); [master's in General Health Psychology](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-25414) (BOE). Checked in December 2026. This is general information, not legal advice.
+Sources: [Royal Decree 1074/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25029) and [Royal Decree 822/2021](https://www.boe.es/buscar/act.php?id=BOE-A-2021-15781) (BOE); Spanish Ministry of Science, Innovation and Universities, [new decree](https://www.ciencia.gob.es/Universidades/validate/nuevo_rd.html), [which procedure you need](https://www.ciencia.gob.es/Universidades/validate/como_reconocer.html), [equivalence](https://www.ciencia.gob.es/Universidades/validate/equivalencia.html) and [fee](https://www.ciencia.gob.es/Universidades/validate/tasa.html); [suspension of new applications](https://infomigrante.es/2026/12/11/homologacion-titulos-extranjeros-suspendida-diciembre-2026/) (Infomigrante, in Spanish); [master's in General Health Psychology](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-25414) (BOE). Checked in December 2026. This is general information, not legal advice.
 
 Photo: [Kleon3](https://commons.wikimedia.org/wiki/File:Maastricht,_Maas,_Sint-Servaasbrug.jpg) ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)).
 

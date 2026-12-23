@@ -22,7 +22,7 @@ La razón está en cómo se comparan los títulos. Nuffic, el organismo neerland
 
 | Universidad | Requisito general con Bachillerato |
 | --- | --- |
-| Erasmus Rotterdam | Bachillerato y PAU con una media de 6,0 o más. Matemáticas, obligatorias. |
+| Erasmus Rotterdam | Bachillerato y PAU con una media de 6,0 o más y al menos un 6,0 en cada examen de la PAU. Matemáticas, obligatorias. |
 | Groningen | Bachillerato y PAU con 6,0 o más. |
 | Leiden | Media de 7,0 o más en Bachillerato y al menos un 6,0 en cada examen común de la PAU. |
 | Maastricht | Media de 7,0 o más en el último curso y PAU apta. |

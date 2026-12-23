@@ -19,7 +19,7 @@ Un grau amb **numerus fixus** té un nombre màxim de places. Si hi ha més cand
 - **Termini:** 15 de gener de 2027 a les 23:59, hora dels Països Baixos, a Studielink.
 - **Màxim dos:** pots tenir quatre sol·licituds actives a Studielink i, com a norma, només dues de numerus fixus.
 - **Medicina i altres carreres sanitàries:** a Medicina, Odontologia, Fisioteràpia, Higiene Bucodental i Obstetrícia només pots triar una universitat per carrera i any.
-- **Intents limitats:** el més habitual és un màxim de tres per grau al llarg dels anys, tot i que algunes universitats en permeten menys.
+- **Intents limitats:** el més habitual és un màxim de tres per grau al llarg dels anys, tot i que algunes universitats en permeten menys: a Psicologia de la UvA només en tens un.
 - **Una sola plaça:** encara que t'ofereixin dues places de numerus fixus, només en pots acceptar una.
 
 **Si canvies d'idea, cancel·la abans del 15 de gener**

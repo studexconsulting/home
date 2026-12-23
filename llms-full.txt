@@ -1010,6 +1010,7 @@ Las universidades españolas pueden admitirte con un título del Espacio Europeo
 ## Cómo es el trámite
 
 - **Dónde:** se solicita al Ministerio de Ciencia, Innovación y Universidades.
+- **Ahora mismo, en pausa:** en diciembre de 2026 el Ministerio tiene suspendida la presentación de solicitudes nuevas de homologación y equivalencia, sin fecha de reapertura. Los expedientes ya presentados siguen su curso. Mira su sede electrónica antes de preparar los papeles.
 - **Tasa:** 166,50 € por solicitud en 2026.
 - **Plazo:** máximo legal de 6 meses. Si no responden, puedes entenderlo como denegado.
 - **Documentos:** identidad, título, certificado de notas con los ECTS y suplemento al título (*diploma supplement*). Prevé una traducción oficial al español; los títulos de la UE no necesitan apostilla.
@@ -1020,7 +1021,7 @@ Si piensas en oposiciones, pídelo mucho antes: las convocatorias recientes exig
 
 Que el grado esté acreditado por la **NVAO**, el organismo que garantiza que el título es oficial. En las universidades públicas de nuestra [selección](https://studexconsulting.eu/destinos.html) es lo normal; en centros privados, compruébalo siempre. Y si aún estás decidiendo, mira los [requisitos de acceso con Bachillerato](https://studexconsulting.eu/requisitos-bachillerato-universidad-holanda.html).
 
-Fuentes: [Real Decreto 1074/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25029) y [Real Decreto 822/2021](https://www.boe.es/buscar/act.php?id=BOE-A-2021-15781) (BOE); Ministerio de Ciencia, Innovación y Universidades, [nuevo decreto](https://www.ciencia.gob.es/Universidades/validate/nuevo_rd.html), [qué trámite necesitas](https://www.ciencia.gob.es/Universidades/validate/como_reconocer.html), [equivalencia](https://www.ciencia.gob.es/Universidades/validate/equivalencia.html) y [tasa](https://www.ciencia.gob.es/Universidades/validate/tasa.html); [máster en Psicología General Sanitaria](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-25414) (BOE). Consultado en diciembre de 2026. Es información general, no asesoramiento jurídico.
+Fuentes: [Real Decreto 1074/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25029) y [Real Decreto 822/2021](https://www.boe.es/buscar/act.php?id=BOE-A-2021-15781) (BOE); Ministerio de Ciencia, Innovación y Universidades, [nuevo decreto](https://www.ciencia.gob.es/Universidades/validate/nuevo_rd.html), [qué trámite necesitas](https://www.ciencia.gob.es/Universidades/validate/como_reconocer.html), [equivalencia](https://www.ciencia.gob.es/Universidades/validate/equivalencia.html) y [tasa](https://www.ciencia.gob.es/Universidades/validate/tasa.html); [suspensión de solicitudes nuevas](https://infomigrante.es/2026/12/11/homologacion-titulos-extranjeros-suspendida-diciembre-2026/) (Infomigrante); [máster en Psicología General Sanitaria](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-25414) (BOE). Consultado en diciembre de 2026. Es información general, no asesoramiento jurídico.
 
 Foto: [Kleon3](https://commons.wikimedia.org/wiki/File:Maastricht,_Maas,_Sint-Servaasbrug.jpg) ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.es)).
 
@@ -1051,7 +1052,7 @@ Un grado con **numerus fixus** tiene un número máximo de plazas. Si hay más c
 - **Plazo:** 15 de enero de 2027 a las 23:59, hora de los Países Bajos, en Studielink.
 - **Máximo dos:** puedes tener cuatro solicitudes activas en Studielink y, como norma, solo dos de numerus fixus.
 - **Medicina y otras carreras sanitarias:** en Medicina, Odontología, Fisioterapia, Higiene Bucodental y Obstetricia solo puedes elegir una universidad por carrera y año.
-- **Intentos limitados:** lo habitual es un máximo de tres por grado a lo largo de los años, aunque algunas universidades permiten menos.
+- **Intentos limitados:** lo habitual es un máximo de tres por grado a lo largo de los años, aunque algunas universidades permiten menos: en Psicología de la UvA solo tienes uno.
 - **Una sola plaza:** aunque te ofrezcan dos plazas de numerus fixus, solo puedes aceptar una.
 
 **Si cambias de idea, cancela antes del 15 de enero**
@@ -1129,7 +1130,7 @@ La razón está en cómo se comparan los títulos. Nuffic, el organismo neerland
 
 | Universidad | Requisito general con Bachillerato |
 | --- | --- |
-| Erasmus Rotterdam | Bachillerato y PAU con una media de 6,0 o más. Matemáticas, obligatorias. |
+| Erasmus Rotterdam | Bachillerato y PAU con una media de 6,0 o más y al menos un 6,0 en cada examen de la PAU. Matemáticas, obligatorias. |
 | Groningen | Bachillerato y PAU con 6,0 o más. |
 | Leiden | Media de 7,0 o más en Bachillerato y al menos un 6,0 en cada examen común de la PAU. |
 | Maastricht | Media de 7,0 o más en el último curso y PAU apta. |
@@ -2128,6 +2129,7 @@ Les universitats espanyoles et poden admetre amb un títol de l'Espai Europeu d'
 ## Com és el tràmit
 
 - **On:** se sol·licita al Ministeri de Ciència, Innovació i Universitats.
+- **Ara mateix, en pausa:** el desembre de 2026 el Ministeri té suspesa la presentació de sol·licituds noves d'homologació i equivalència, sense data de reobertura. Els expedients ja presentats segueixen el seu curs. Mira la seva seu electrònica abans de preparar els papers.
 - **Taxa:** 166,50 € per sol·licitud el 2026.
 - **Termini:** màxim legal de 6 mesos. Si no responen, ho pots entendre com a denegat.
 - **Documents:** identitat, títol, certificat de notes amb els ECTS i suplement al títol (*diploma supplement*). Preveu una traducció oficial al castellà; els títols de la UE no necessiten postil·la.
@@ -2138,7 +2140,7 @@ Si penses en oposicions, demana-ho molt abans: les convocatòries recents exigei
 
 Que el grau estigui acreditat per la **NVAO**, l'organisme que garanteix que el títol és oficial. A les universitats públiques de la nostra [selecció](https://studexconsulting.eu/ca-destinos.html) és el més normal; en centres privats, comprova-ho sempre. I si encara estàs decidint, mira els [requisits d'accés amb Batxillerat](https://studexconsulting.eu/ca-requisits-batxillerat-universitat-holanda.html).
 
-Fonts: [Reial decret 1074/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25029) i [Reial decret 822/2021](https://www.boe.es/buscar/act.php?id=BOE-A-2021-15781) (BOE); Ministeri de Ciència, Innovació i Universitats, [nou decret](https://www.ciencia.gob.es/Universidades/validate/nuevo_rd.html), [quin tràmit necessites](https://www.ciencia.gob.es/Universidades/validate/como_reconocer.html), [equivalència](https://www.ciencia.gob.es/Universidades/validate/equivalencia.html) i [taxa](https://www.ciencia.gob.es/Universidades/validate/tasa.html); [màster en Psicologia General Sanitària](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-25414) (BOE). Consultat el desembre de 2026. És informació general, no assessorament jurídic.
+Fonts: [Reial decret 1074/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25029) i [Reial decret 822/2021](https://www.boe.es/buscar/act.php?id=BOE-A-2021-15781) (BOE); Ministeri de Ciència, Innovació i Universitats, [nou decret](https://www.ciencia.gob.es/Universidades/validate/nuevo_rd.html), [quin tràmit necessites](https://www.ciencia.gob.es/Universidades/validate/como_reconocer.html), [equivalència](https://www.ciencia.gob.es/Universidades/validate/equivalencia.html) i [taxa](https://www.ciencia.gob.es/Universidades/validate/tasa.html); [suspensió de sol·licituds noves](https://infomigrante.es/2026/12/11/homologacion-titulos-extranjeros-suspendida-diciembre-2026/) (Infomigrante); [màster en Psicologia General Sanitària](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-25414) (BOE). Consultat el desembre de 2026. És informació general, no assessorament jurídic.
 
 Foto: [Kleon3](https://commons.wikimedia.org/wiki/File:Maastricht,_Maas,_Sint-Servaasbrug.jpg) ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.ca)).
 
@@ -2169,7 +2171,7 @@ Un grau amb **numerus fixus** té un nombre màxim de places. Si hi ha més cand
 - **Termini:** 15 de gener de 2027 a les 23:59, hora dels Països Baixos, a Studielink.
 - **Màxim dos:** pots tenir quatre sol·licituds actives a Studielink i, com a norma, només dues de numerus fixus.
 - **Medicina i altres carreres sanitàries:** a Medicina, Odontologia, Fisioteràpia, Higiene Bucodental i Obstetrícia només pots triar una universitat per carrera i any.
-- **Intents limitats:** el més habitual és un màxim de tres per grau al llarg dels anys, tot i que algunes universitats en permeten menys.
+- **Intents limitats:** el més habitual és un màxim de tres per grau al llarg dels anys, tot i que algunes universitats en permeten menys: a Psicologia de la UvA només en tens un.
 - **Una sola plaça:** encara que t'ofereixin dues places de numerus fixus, només en pots acceptar una.
 
 **Si canvies d'idea, cancel·la abans del 15 de gener**
@@ -2300,7 +2302,7 @@ La raó és com es comparen els títols. Nuffic, l'organisme neerlandès que els
 
 | Universitat | Requisit general amb Batxillerat |
 | --- | --- |
-| Erasmus Rotterdam | Batxillerat i PAU amb una mitjana de 6,0 o més. Matemàtiques, obligatòries. |
+| Erasmus Rotterdam | Batxillerat i PAU amb una mitjana de 6,0 o més i almenys un 6,0 en cada examen de les PAU. Matemàtiques, obligatòries. |
 | Groningen | Batxillerat i PAU amb 6,0 o més. |
 | Leiden | Mitjana de 7,0 o més al Batxillerat i almenys un 6,0 en cada examen comú de la PAU. |
 | Maastricht | Mitjana de 7,0 o més a l'últim curs i PAU apta. |
@@ -3147,6 +3149,7 @@ Spanish universities can admit you with a degree from the European Higher Educat
 ## How the procedure works
 
 - **Where:** you apply to Spain's Ministry of Science, Innovation and Universities.
+- **Currently paused:** as of December 2026 the Ministry has suspended new applications for homologación and equivalence, with no reopening date. Applications already submitted are still being processed. Check its online office before you prepare your documents.
 - **Fee:** €166.50 per application in 2026.
 - **Time limit:** a legal maximum of 6 months. If you get no reply, you can treat it as refused.
 - **Documents:** ID, degree certificate, transcript showing the ECTS, and diploma supplement. Allow for an official translation into Spanish; EU degrees don't need an apostille.
@@ -3157,7 +3160,7 @@ If you're considering public-sector exams, apply well in advance: recent calls r
 
 That the degree is accredited by **NVAO**, the body that guarantees it's officially recognised. At the public universities in our [selection](https://studexconsulting.eu/en-destinos.html) that's the norm; at private institutions, always check. And if you're still deciding, see the [entry requirements with a Bachillerato](https://studexconsulting.eu/en-spanish-bachillerato-dutch-university-requirements.html).
 
-Sources: [Royal Decree 1074/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25029) and [Royal Decree 822/2021](https://www.boe.es/buscar/act.php?id=BOE-A-2021-15781) (BOE); Spanish Ministry of Science, Innovation and Universities, [new decree](https://www.ciencia.gob.es/Universidades/validate/nuevo_rd.html), [which procedure you need](https://www.ciencia.gob.es/Universidades/validate/como_reconocer.html), [equivalence](https://www.ciencia.gob.es/Universidades/validate/equivalencia.html) and [fee](https://www.ciencia.gob.es/Universidades/validate/tasa.html); [master's in General Health Psychology](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-25414) (BOE). Checked in December 2026. This is general information, not legal advice.
+Sources: [Royal Decree 1074/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25029) and [Royal Decree 822/2021](https://www.boe.es/buscar/act.php?id=BOE-A-2021-15781) (BOE); Spanish Ministry of Science, Innovation and Universities, [new decree](https://www.ciencia.gob.es/Universidades/validate/nuevo_rd.html), [which procedure you need](https://www.ciencia.gob.es/Universidades/validate/como_reconocer.html), [equivalence](https://www.ciencia.gob.es/Universidades/validate/equivalencia.html) and [fee](https://www.ciencia.gob.es/Universidades/validate/tasa.html); [suspension of new applications](https://infomigrante.es/2026/12/11/homologacion-titulos-extranjeros-suspendida-diciembre-2026/) (Infomigrante, in Spanish); [master's in General Health Psychology](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-25414) (BOE). Checked in December 2026. This is general information, not legal advice.
 
 Photo: [Kleon3](https://commons.wikimedia.org/wiki/File:Maastricht,_Maas,_Sint-Servaasbrug.jpg) ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)).
 
@@ -3241,7 +3244,7 @@ A **numerus fixus** degree has a maximum number of places. If there are more app
 - **Deadline:** 15 January 2027 at 23:59 Dutch time, in Studielink.
 - **Two at most:** you can have four active applications in Studielink and, as a rule, only two for numerus fixus degrees.
 - **Medicine and other health degrees:** for Medicine, Dentistry, Physiotherapy, Oral Hygiene and Midwifery you can choose only one university per degree per year.
-- **Limited attempts:** usually a maximum of three per degree over the years, though some universities allow fewer.
+- **Limited attempts:** usually a maximum of three per degree over the years, though some universities allow fewer: Psychology at the UvA gives you just one.
 - **One place only:** even if you are offered two numerus fixus places, you can accept just one.
 
 **Changed your mind? Cancel before 15 January**
@@ -3319,7 +3322,7 @@ It comes down to how the diplomas compare. Nuffic, the Dutch body that evaluates
 
 | University | General requirement with a Bachillerato |
 | --- | --- |
-| Erasmus Rotterdam | Bachillerato and PAU with an average of 6.0 or higher. Maths is compulsory. |
+| Erasmus Rotterdam | Bachillerato and PAU with an average of 6.0 or higher and at least 6.0 in each PAU exam. Maths is compulsory. |
 | Groningen | Bachillerato and PAU with 6.0 or higher. |
 | Leiden | Bachillerato average of 7.0 or higher and at least 6.0 in each common PAU exam. |
 | Maastricht | Final-year average of 7.0 or higher and a pass in the PAU. |
