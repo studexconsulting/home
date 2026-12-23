@@ -1,11 +1,33 @@
 # robots.txt — studexconsulting.eu
-# Permet rastreig complet a tots els motors de cerca (Google, Bing, DuckDuckGo, etc.)
+# Rastreig obert a tots els cercadors i assistents d'IA.
+# Un sol grup: un bot amb grup propi ignoraria les regles de "*".
+# Les URL amb utm_ o fbclid no es bloquegen: ChatGPT i les xarxes socials les
+# afegeixen als enllaços, i les etiquetes canonical ja eviten els duplicats.
 
 User-agent: *
+# OpenAI: entrenament, cerca i visites en nom d'un usuari
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+# Anthropic
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+# Perplexity
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+# Google (Gemini) i Apple Intelligence
+User-agent: Google-Extended
+User-agent: Applebot
+User-agent: Applebot-Extended
+# Microsoft Copilot
+User-agent: Bingbot
+# Meta AI, Amazon, Mistral, DuckDuckGo, Common Crawl
+User-agent: meta-externalagent
+User-agent: Amazonbot
+User-agent: MistralAI-User
+User-agent: DuckAssistBot
+User-agent: CCBot
 Allow: /
-
-# Evita indexar paràmetres de tracking (utm_, fbclid, etc.) com a URLs duplicades
-Disallow: /*?utm_
-Disallow: /*?fbclid
 
 Sitemap: https://studexconsulting.eu/sitemap.xml
