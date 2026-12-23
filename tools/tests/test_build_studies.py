@@ -16,11 +16,11 @@ class Row(unittest.TestCase):
     def test_every_language(self):
         expected = {
             "es": ("Bachelor (BSc) · Universiteit Leiden · Leiden · 3 años · Neerlandés o inglés",
-                   "Plazas limitadas: solicitud hasta el 15 de enero", "Quiero estudiar esto", 'href="/#contacto"'),
+                   "Plazas limitadas: solicitud hasta el 15 de enero", "Quiero estudiar esto", 'href="/#formulario"'),
             "ca": ("Bachelor (BSc) · Universiteit Leiden · Leiden · 3 anys · Neerlandès o anglès",
-                   "Places limitades: sol·licitud fins al 15 de gener", "Vull estudiar això", 'href="ca.html#contacte"'),
+                   "Places limitades: sol·licitud fins al 15 de gener", "Vull estudiar això", 'href="ca.html#formulari"'),
             "en": ("Bachelor's (BSc) · Universiteit Leiden · Leiden · 3 years · Dutch or English",
-                   "Limited places: apply by 15 January", "I want to study this", 'href="en.html#contact"'),
+                   "Limited places: apply by 15 January", "I want to study this", 'href="en.html#form"'),
         }
         for lang, texts in expected.items():
             row = bs.row(PSYCHOLOGY, "leiden", lang)

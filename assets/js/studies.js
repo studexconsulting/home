@@ -13,35 +13,35 @@
      Cada grupo son comienzos de palabra que valen lo mismo; con $ tiene que ser la palabra entera. */
   var SAME = [
     'medicin medic geneesk metge', 'enfermer infermer nurs verpleeg', 'odontolog dentist tandheel',
-    'farmac pharm bio-farma', 'salud salut health gezond', 'sanita sanidad health zorg', 'biomedic biomed',
+    'farmac pharm biofarm', 'salud salut health gezond', 'sanita sanidad health zorg', 'biomedic biomed',
     'neuro', 'psicolog psycholog', 'psiquiatr psychiatr', 'clinic klinisch', 'infant child kinder',
     'derecho dret law$ recht juri', 'leyes lleis law$ recht', 'abogad abogacia advoca law$ recht', 'penal criminal straf',
     'criminolog crimin', 'laboral labour arbeid', 'trabajo treball work labour arbeid', 'fiscal fisca tax', 'impuesto impost tax$ belasting fisca',
     'notari notar', 'derechos drets rights', 'humano human', 'forense forens',
-    'empresa business bedrijf', 'ade$ business bedrijfsk', 'negoci business', 'administraci administrat bestuur management business',
+    'empres business bedrijf', 'ade$ business bedrijfsk', 'negoci business', 'administraci administrat bestuur management business',
     'direccio management business administration leadership', 'gestio management', 'econom', 'finanza finance financ',
     'contabil comptabil account', 'marqueting marketing', 'publicidad publicitat marketing persuasive', 'emprend emprenedor entrepren',
     'comercio comerc trade commerc business', 'recursos resource hr$', 'logistic logisti supply', 'estrateg strateg', 'innovaci innovat',
-    'estadistic statisti stochast', 'matematic mathemat wiskund', 'actuari', 'econometri',
+    'estadistic statisti stochast', 'matemati mathemat wiskund', 'actuari', 'econometri',
     'politic politi', 'politolog politi', 'relacion relation betrekking', 'internacional internationa', 'diplomac diplomat', 'gobierno govern governance bestuur', 'public publiek',
     'europe europa', 'paz$ pau$ peace', 'guerra war$ conflict militair', 'seguridad seguretat security veiligheid', 'desarrollo desenvolupament development',
     'migraci migrat', 'terroris', 'periodis journalis', 'comunicac communicat', 'medios mitjans media$', 'sociolog', 'antropolog anthropolog antropolog',
     'social sociaal societ samenleving', 'sociedad societat society samenleving', 'geograf geograph', 'urbanis urban planning planolog', 'genero genere gender',
     'histori history geschied', 'arqueolog archaeolog archeolog', 'filosof philosoph', 'teolog theolog religi', 'religio religi', 'antigu antic ancient oud',
-    'egipt egypt', 'clasic classic', 'patrimoni heritage erfgoed', 'humanidad humanitat humanit',
+    'egipt egypt', 'clasi classi', 'patrimoni heritage erfgoed', 'humanidad humanitat humanit',
     'art$ arte$ artes$ arts$ kunst$ kunstg kunsthist', 'bellas arts$ art$', 'music muziek', 'cine$ cinema film', 'teatr theat', 'muse', 'cultura cultur',
     'idioma languag taal$ linguist', 'lengua llengu languag taal$ linguist', 'filolog languag taal$ linguist literat', 'linguist linguis taalwet',
     'literatur literar literat letterk', 'traducci translat', 'ingles angles english engels', 'frances french frans', 'aleman alemany german duits',
     'italian italia', 'espanol espanyol spanish spaans', 'portugues portug', 'chino$ xines chinese china', 'japon japan', 'corean korea', 'arabe arab', 'ruso rus$ russi',
     'griego grec greek griek', 'latin llati latijn', 'hebre hebr', 'turco turc turk', 'persa persian perzi', 'neerland holand dutch nederland neerland', 'africa', 'asia', 'oriente orient east oost', 'judi jueu jewish',
-    'informatic computer comput', 'programaci programacio software comput', 'ordenador comput', 'ia$ ai$ artificial', 'inteligencia intelligen', 'intelligencia intelligen', 'datos dades data$', 'ciberseguridad ciberseguretat cyber', 'videojuego videojoc game',
+    'informati computer comput', 'programaci programacio software comput', 'ordenador comput', 'ia$ ai$ artificial', 'inteligencia intelligen', 'intelligencia intelligen', 'datos dades data$', 'ciberseguridad ciberseguretat cyber', 'videojuego videojoc game',
     'ingenier enginyer engineer technolog technical technisch', 'tecnolog technolog', 'arquitect architect', 'diseno disseny design',
-    'fisica physic natuurk', 'quimic chemi scheik', 'biolog', 'astronom sterrenk', 'astrofisic astrophys astronom', 'nanobiolog nanobio', 'molecular molecul', 'genetic genom', 'cuantic quantic quantum',
-    'ciencia science scienti wetenschap', 'ambient environment ecolog sustainab', 'sostenib sustainab', 'clima climat', 'energia energy', 'tierra$ terra$ earth', 'agua$ aigua$ water', 'marin',
-    'educaci educat onderwijs pedagog', 'magisteri teach pabo leraar', 'maestr mestre teach pabo leraar', 'profesor professor teach leraar', 'docen teach leraar', 'pedagog', 'deport esport sport',
+    'fisic fisiq physic natuurk', 'quimi chemi scheik', 'biolog', 'astronom sterrenk', 'astrofisic astrophys astronom', 'nanobiolog nanobio', 'molecular molecul', 'genetic genom', 'cuantic quantic quantum',
+    'cienci science scienti wetenschap', 'ambient environment ecolog sustainab', 'sostenib sustainab', 'clima climat', 'energia energy', 'tierra$ terra$ earth', 'agua$ aigua$ water', 'marin',
+    'educaci educat onderwijs pedagog', 'magisteri teach pabo leraar', 'maestr mestr teach pabo leraar', 'profesor professor teach leraar', 'docen teach leraar', 'pedagog', 'deport esport sport',
     'grado$ bachelor', 'grau$ bachelor', 'maestria master', 'haia haya hague'
   ].map(function (group) { return group.split(' '); });
-  var IGNORE = ' a al amb and carrera carreras carreres course de degree del dels el els en estudi estudiar estudio estudios estudis for i in l la las les los of para per quiero study studies the to un una universidad universitat university vull with y ';
+  var IGNORE = ' a al amb and d carrera carreras carreres course de degree del dels el els en estudi estudiar estudio estudios estudis for i in l la las les los of para per quiero study studies the to un una universidad universitat university vull with y ';
 
   /* ¿Empieza así alguna palabra? 2 = es lo primero del nombre, 1 = está, 0 = no */
   function starts(list, start) {
@@ -55,8 +55,10 @@
 
   /* Todo lo que puede significar una palabra de la búsqueda */
   function meanings(word) {
-    var out = [word.length < 3 ? word + '$' : word];
+    var whole = word.length < 3;
+    var out = [];
     SAME.forEach(function (group) {
+      if (group.indexOf(word + '$') > -1) whole = true;      /* «art» no es «artificial» */
       var hit = group.some(function (start) {
         if (start.slice(-1) === '$') return word === start.slice(0, -1);
         return word.indexOf(start) === 0 || (word.length > 3 && start.indexOf(word) === 0);
@@ -64,7 +66,7 @@
       if (hit) out = out.concat(group);
     });
     if (word.length > 6) out.push(word.slice(0, -2));   /* economia → econom */
-    return out;
+    return [whole ? word + '$' : word].concat(out);
   }
 
   var list = root.querySelector('.study-list');
@@ -140,7 +142,7 @@
   /* El formulario de contacto lee el estudio de la dirección (se pone al pulsar para no crear enlaces de más) */
   function point(ask) {
     var li = ask.parentNode;
-    var text = li.querySelector('a').textContent + ' (' + li.querySelector('p').textContent + ')';
+    var text = li.querySelector('a').textContent + ' · ' + li.querySelector('p').textContent;
     ask.setAttribute('href', ask.getAttribute('href').split(/[?#]/)[0] + '?study=' + encodeURIComponent(text) + ask.hash);
   }
 
@@ -178,11 +180,21 @@
     var ask = s.li.querySelector('.study-ask');
     ask.setAttribute('aria-label', ask.textContent + ': ' + s.name);
   });
+  /* Al salir se apunta la búsqueda en el historial (no en el dispositivo) para encontrarla igual al volver */
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('a')) window.history.replaceState({ q: search.value, field: field.value, picked: picked, limit: limit }, '');
+  });
+  window.addEventListener('pageshow', function () { window.history.replaceState(null, ''); });
+  var before = window.history.state;
   /* Desde la página de universidades se llega con #leiden, #uva o #erasmus */
   var from = window.location.hash.slice(1);
   if (root.querySelector('[data-filter-group="university"] [data-pick="' + (/^[a-z]+$/.test(from) ? from : '-') + '"]')) pick('university', from);
+  if (before && before.picked) {
+    search.value = before.q;
+    field.value = before.field;
+    Object.keys(picked).forEach(function (group) { pick(group, before.picked[group]); });
+  }
   list.classList.add('is-ready');
   apply();
-  /* Al volver atrás, el navegador puede devolver el texto de la búsqueda después de cargar */
-  window.addEventListener('pageshow', function (e) { if (!e.persisted && search.value) apply(); });
+  if (before && before.limit) { limit = before.limit; draw(); }
 })();

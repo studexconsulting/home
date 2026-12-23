@@ -676,9 +676,16 @@ strong { font-weight: 600; color: var(--navy-ink); }
 
 
 /* --- responsive ------------------------------------------------------------ */
-@media (max-width: 1100px) {
+@media (max-width: 1180px) {
   .nav { gap: 20px; }
   .nav a { font-size: .92rem; }
+}
+/* Seis enlaces de menú no caben por debajo de aquí */
+@media (max-width: 1100px) {
+  .nav, .header-inner > .lang, .header-cta { display: none; }
+  .menu-toggle { display: inline-flex; }
+}
+@media (max-width: 1100px) {
   .figures { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .figure:nth-child(3) { padding-left: 0; border-left: 0; }
   .figure:nth-child(n+3) { border-top: 1px solid var(--line-dark); margin-top: 8px; }
@@ -689,8 +696,6 @@ strong { font-weight: 600; color: var(--navy-ink); }
 
 @media (max-width: 960px) {
   :root { --header-h: 68px; }
-  .nav, .header-inner > .lang, .header-cta { display: none; }
-  .menu-toggle { display: inline-flex; }
   .brand img { height: 34px; }
 
   .hero-grid, .why-grid, .services, .unis, .quotes, .faq, .contact, .page-hero-grid, .blog-layout { grid-template-columns: minmax(0, 1fr); }
@@ -1060,11 +1065,13 @@ html:not(.js) .finder-form, html:not(.js) .study-ask { display: none; }
   .study-notes ul { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 640px) {
-  .finder-form .filter-row > span { min-width: 0; margin-right: 4px; }
+  .finder-form .filter-row { flex-wrap: wrap; overflow: visible; margin-inline: 0; padding: 0; }
+  .finder-form .filter-row > span { flex-basis: 100%; }
   .finder-field { grid-template-columns: minmax(0, 1fr); }
   .study-list > li { flex-direction: column; align-items: stretch; }
   .study-list small { display: block; margin: 3px 0 0; }
 }
+.form { scroll-margin-top: calc(var(--header-h) + 24px); }
 .form-study { grid-column: 1 / -1; padding: 14px 18px; border-left: 2px solid var(--sky); background: var(--sky-50); border-radius: 0 var(--radius) var(--radius) 0; font-size: .98rem; color: var(--navy-ink); }
 .uni-links { margin-top: auto; display: flex; flex-wrap: wrap; gap: 10px 24px; }
 .unis-cta + .unis-cta { margin-top: 14px; }

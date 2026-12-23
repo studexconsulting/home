@@ -20,7 +20,7 @@ UNIVERSITIES = {"leiden": "Universiteit Leiden", "uva": "Universiteit van Amster
 
 TEXT = {
     "es": {
-        "contact": "/#contacto", "ask": "Quiero estudiar esto", "or": "o", "year": ("año", "años"), "decimal": ",",
+        "contact": "/#formulario", "ask": "Quiero estudiar esto", "or": "o", "year": ("año", "años"), "decimal": ",",
         "bachelor": "Bachelor", "master": "Máster", "research": "Máster de investigación", "advanced": "Máster avanzado",
         "fixus": "Plazas limitadas: solicitud hasta el 15 de enero",
         "fixus-en": "Plazas limitadas en la vía en inglés: solicitud hasta el 15 de enero",
@@ -37,7 +37,7 @@ TEXT = {
             "health": "Medicina y salud", "education": "Educación y pedagogía", "interdisciplinary": "Interdisciplinar"},
     },
     "ca": {
-        "contact": "ca.html#contacte", "ask": "Vull estudiar això", "or": "o", "year": ("any", "anys"), "decimal": ",",
+        "contact": "ca.html#formulari", "ask": "Vull estudiar això", "or": "o", "year": ("any", "anys"), "decimal": ",",
         "bachelor": "Bachelor", "master": "Màster", "research": "Màster de recerca", "advanced": "Màster avançat",
         "fixus": "Places limitades: sol·licitud fins al 15 de gener",
         "fixus-en": "Places limitades en la via en anglès: sol·licitud fins al 15 de gener",
@@ -54,7 +54,7 @@ TEXT = {
             "health": "Medicina i salut", "education": "Educació i pedagogia", "interdisciplinary": "Interdisciplinari"},
     },
     "en": {
-        "contact": "en.html#contact", "ask": "I want to study this", "or": "or", "year": ("year", "years"), "decimal": ".",
+        "contact": "en.html#form", "ask": "I want to study this", "or": "or", "year": ("year", "years"), "decimal": ".",
         "bachelor": "Bachelor's", "master": "Master's", "research": "Research master's", "advanced": "Advanced master's",
         "fixus": "Limited places: apply by 15 January",
         "fixus-en": "Limited places in the English track: apply by 15 January",
