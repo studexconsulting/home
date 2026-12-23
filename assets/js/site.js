@@ -112,7 +112,7 @@
       if (e.key === 'Escape' && body.classList.contains('menu-open')) { setMenu(false); toggle.focus(); }
     });
     window.addEventListener('resize', function () {
-      if (window.innerWidth > 960 && body.classList.contains('menu-open')) setMenu(false);
+      if (window.innerWidth > 1100 && body.classList.contains('menu-open')) setMenu(false);
     });
   }
 

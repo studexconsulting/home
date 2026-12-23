@@ -403,4 +403,36 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://studexconsulting.eu/homologar-titulo-holandes-espana.html" />
   </url>
 
+  <!-- AJUTS / AYUDAS / ALLOWANCES -->
+  <url>
+    <loc>https://studexconsulting.eu/en-already-in-the-netherlands.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studexconsulting.eu/ayudas-paises-bajos.html" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://studexconsulting.eu/ca-ajuts-paisos-baixos.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://studexconsulting.eu/en-already-in-the-netherlands.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studexconsulting.eu/en-already-in-the-netherlands.html" />
+  </url>
+  <url>
+    <loc>https://studexconsulting.eu/ayudas-paises-bajos.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studexconsulting.eu/ayudas-paises-bajos.html" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://studexconsulting.eu/ca-ajuts-paisos-baixos.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://studexconsulting.eu/en-already-in-the-netherlands.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studexconsulting.eu/en-already-in-the-netherlands.html" />
+  </url>
+  <url>
+    <loc>https://studexconsulting.eu/ca-ajuts-paisos-baixos.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studexconsulting.eu/ayudas-paises-bajos.html" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://studexconsulting.eu/ca-ajuts-paisos-baixos.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://studexconsulting.eu/en-already-in-the-netherlands.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studexconsulting.eu/en-already-in-the-netherlands.html" />
+  </url>
+
 </urlset>

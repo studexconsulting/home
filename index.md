@@ -155,6 +155,8 @@ Para llegar con plaza, piso y papeles resueltos.
 
 **Sin promesas imposibles:** La admisión y el alojamiento dependen de universidades y caseros. Nosotros ponemos todo de nuestra parte para que llegues preparado.
 
+**¿Ya vives en los Países Bajos?** También te ayudamos con la zorgtoeslag y la huurtoeslag. [Ver el servicio](https://studexconsulting.eu/ayudas-paises-bajos.html)
+
 ## Un proceso claro, en cuatro pasos.
 
 1. ### Consulta gratuita

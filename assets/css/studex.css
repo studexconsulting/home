@@ -167,6 +167,7 @@ strong { font-weight: 600; color: var(--navy-ink); }
 .brand img { height: 40px; width: auto; }
 .nav { display: flex; align-items: center; gap: 26px; margin-left: auto; }
 .nav a {
+  white-space: nowrap;
   font-size: .95rem; font-weight: 500; color: var(--navy-ink); text-decoration: none;
   padding-block: 6px;
   background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat;
@@ -676,11 +677,12 @@ strong { font-weight: 600; color: var(--navy-ink); }
 
 
 /* --- responsive ------------------------------------------------------------ */
-@media (max-width: 1180px) {
-  .nav { gap: 20px; }
-  .nav a { font-size: .92rem; }
+/* Menú con siete enlaces: más compacto en portátiles; por debajo de 1100px, botón de menú (el mismo ancho está en site.js) */
+@media (max-width: 1240px) {
+  .header-inner { gap: 18px; }
+  .nav { gap: 14px; }
+  .nav a { font-size: .9rem; }
 }
-/* Seis enlaces de menú no caben por debajo de aquí */
 @media (max-width: 1100px) {
   .nav, .header-inner > .lang, .header-cta { display: none; }
   .menu-toggle { display: inline-flex; }
@@ -1075,3 +1077,12 @@ html:not(.js) .finder-form, html:not(.js) .study-ask { display: none; }
 .form-study { grid-column: 1 / -1; padding: 14px 18px; border-left: 2px solid var(--sky); background: var(--sky-50); border-radius: 0 var(--radius) var(--radius) 0; font-size: .98rem; color: var(--navy-ink); }
 .uni-links { margin-top: auto; display: flex; flex-wrap: wrap; gap: 10px 24px; }
 .unis-cta + .unis-cta { margin-top: 14px; }
+
+/* --- Ayudas para quien ya vive allí (2026-12-24) --------------------------- */
+.hero-note { margin-top: 20px; padding-left: 18px; border-left: 2px solid var(--sky); max-width: 36em; }
+.types-note { margin-top: 24px; max-width: 46em; }
+.types-note + .types-note { margin-top: 10px; font-size: .92rem; }
+.price-table { min-width: 0; font-size: 1.0625rem; }
+.price-table th, .price-table td { padding: 16px 14px; }
+.price-table :is(th, td):last-child { text-align: right; }
+.price-table .is-best td { background: var(--navy); color: var(--white); font-weight: 600; }
