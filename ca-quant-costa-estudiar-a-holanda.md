@@ -1,0 +1,48 @@
+# Quant costa estudiar als Països Baixos el 2026
+
+> Quant costa estudiar a Holanda el 2026: matrícula de 2.694 €, cost de vida mensual i ajudes DUO, zorgtoeslag i huurtoeslag.
+
+- Font: https://studexconsulting.eu/ca-quant-costa-estudiar-a-holanda.html
+- Idioma: ca
+- Actualitzat: 2026-10-31
+
+Ni tan car com et penses ni tan barat com t'expliquen. Aquests són els números reals de viure i estudiar als Països Baixos, i les ajudes que els poden reduir.
+
+Costos · Actualitzat l'octubre de 2026 · 6 min de lectura
+
+## Matrícula universitària
+
+Si ets ciutadà de la UE, pagues la taxa oficial (*wettelijk collegegeld*), la mateixa que un estudiant neerlandès: **2.694 € el curs 2026-27** a les universitats i hogescholen públiques. Per al curs 2027-28 la taxa ja està fixada en **2.771 €**. Els estudiants de fora de la UE paguen una taxa institucional molt més alta, que fixa cada universitat.
+
+**Pots demanar un préstec per a la matrícula**
+Com a estudiant de la UE pots sol·licitar a DUO un préstec per pagar la matrícula (*collegegeldkrediet*), encara que no treballis als Països Baixos.
+
+## Cost de vida mensual estimat
+
+| Concepte | Ajustat | Còmode |
+| --- | --- | --- |
+| Lloguer (habitació individual) | 500 € | 700 € |
+| Menjar | 150 € | 200 € |
+| Assegurança mèdica neerlandesa* | 150 € | 150 € |
+| Transport | 20 € | 40 € |
+| Oci i altres despeses | 80 € | 130 € |
+| Total aproximat | ≈ 900 € | ≈ 1.200 € |
+
+* L'assegurança mèdica neerlandesa és obligatòria si treballes als Països Baixos (per exemple, per rebre el finançament DUO) i costa a partir d'uns 150 € al mes; la zorgtoeslag te'n pot retornar fins a 129 €. Si només estudies, normalment n'hi ha prou amb la Targeta Sanitària Europea. El lloguer varia molt segons la ciutat: Amsterdam i Utrecht són les més cares.
+
+## Les ajudes que poden reduir la despesa
+
+- **Beca bàsica DUO (basisbeurs):** uns 325 € al mes el 2026 si vius fora de casa dels teus pares. Es converteix en donació si acabes els estudis en un termini de 10 anys.
+- **Beca complementària DUO (aanvullende beurs):** fins a 491 € al mes, segons els ingressos dels teus pares, amb les mateixes condicions.
+- **Préstec DUO:** a més, pots demanar un préstec amb condicions favorables per cobrir la resta de despeses.
+- **Zorgtoeslag:** fins a 129 € al mes el 2026 per pagar l'assegurança mèdica.
+- **Huurtoeslag:** sobretot en habitatges independents, amb cuina, bany i entrada propis. Les habitacions en pisos compartits normalment no hi donen dret, llevat d'algunes habitacions de residències d'estudiants que hi estan designades.
+
+**El requisit que gairebé ningú coneix**
+Per rebre el finançament DUO com a estudiant de la UE has de treballar als Països Baixos una mitjana d'almenys 32 hores al mes. Molts estudiants ho compleixen amb una feina de cap de setmana.
+
+Fonts: [DUO, imports del finançament 2026](https://duo.nl/particulier/bedragen-studiefinanciering-en-tegemoetkoming.jsp); [DUO, requisits per a estudiants de la UE](https://duo.nl/particulier/studiefinanciering-burgers-eu-eer-zwitserland-of-vk/voorwaarden.jsp); [Staatscourant, taxes oficials 2026-27 i 2027-28](https://zoek.officielebekendmakingen.nl/stcrt-2026-21984.pdf). Els imports de la zorgtoeslag són els del 2026 publicats per Dienst Toeslagen.
+
+**Vols saber quant et correspondria?**
+
+Calculem el teu cas a la primera consulta, sense compromís.

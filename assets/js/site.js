@@ -5,7 +5,8 @@
   var doc = document.documentElement;
   var body = document.body;
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var hasIO = 'IntersectionObserver' in window;
+  /* Navegadores automatizados (agentes de IA): todo visible sin esperar al scroll */
+  var hasIO = 'IntersectionObserver' in window && !navigator.webdriver;
   var slice = function (list) { return Array.prototype.slice.call(list); };
 
   /* Titular: separa las palabras para que entren una a una */
@@ -246,7 +247,7 @@
   slice(document.querySelectorAll('[data-stagger]')).forEach(function (list) { items = items.concat(slice(list.children)); });
   function show(el) {
     el.classList.add('is-in');
-    if (el.hasAttribute('data-count')) countUp(el);
+    if (hasIO && el.hasAttribute('data-count')) countUp(el);
   }
   if (hasIO) {
     var io = new IntersectionObserver(function (entries) {
