@@ -1105,3 +1105,27 @@ html:not(.js) .finder-form, html:not(.js) .study-ask { display: none; }
 @media (max-width: 640px) {
   .cta-band--already .btn { flex: 1 1 100%; }
 }
+
+/* --- Guías gratis en PDF --------------------------------------------------- */
+.pdf-guides { list-style: none; padding: 0; margin-top: clamp(40px, 5vw, 64px); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(24px, 3vw, 40px); }
+.pdf-guides img { width: 100%; height: auto; border-radius: 4px; }
+.pdf-guides .guide-cat { margin-top: 20px; }
+.pdf-guides h2 { margin-top: 8px; font-size: 1.55rem; line-height: 1.15; }
+.pdf-guides p:not(.guide-cat) { margin-top: 10px; font-size: 1rem; }
+.pdf-guides .meta { font-size: .86rem; color: var(--muted); }
+.pdf-ask { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(32px, 5vw, 80px); align-items: start; }
+.pdf-ask .lead, .pdf-ask .lead + p { margin-top: 18px; }
+.pdf-ask .form { margin-top: 0; }
+#pedir { scroll-margin-top: var(--header-h); }
+.pdf-links ul { list-style: none; padding: 0; margin-top: 12px; border-top: 1px solid var(--line); }
+.pdf-links li { border-bottom: 1px solid var(--line); }
+.pdf-links li a { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 16px 0; font-family: var(--ff-serif); font-size: 1.3rem; line-height: 1.2; color: var(--navy-ink); text-decoration: none; }
+.pdf-links .icon-arrow { color: var(--sky-ink); flex: none; }
+.pdf-links p { margin-top: 18px; }
+@media (max-width: 960px) { .pdf-ask { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 640px) {
+  .pdf-guides { grid-template-columns: minmax(0, 1fr); }
+  .pdf-guides li { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 18px; align-items: start; }
+  .pdf-guides .guide-cat { margin-top: 0; }
+  .pdf-guides h2 { font-size: 1.35rem; }
+}

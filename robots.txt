@@ -29,5 +29,7 @@ User-agent: MistralAI-User
 User-agent: DuckAssistBot
 User-agent: CCBot
 Allow: /
+# PDF de les guies: es demanen des de guias-gratis.html
+Disallow: /assets/guias/*.pdf
 
 Sitemap: https://studexconsulting.eu/sitemap.xml

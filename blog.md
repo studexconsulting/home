@@ -7,6 +7,10 @@
 
 Lo que nos habría gustado saber antes de pedir plaza, escrito por estudiantes que ya pasaron por el proceso y actualizado con los datos de 2026.
 
+- [Gratis · PDF:
+  Tres guías en PDF para rellenar y guardar:
+  Acceso y plazos, costes y ayudas, y carta de motivación.
+  Descargar gratis](https://studexconsulting.eu/guias-gratis.html)
 - [Solicitud:
   Numerus fixus 2027: plazas, selección y plazos:
   Qué grados en inglés tienen plazas limitadas y qué hacer antes del 15 de enero.

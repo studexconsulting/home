@@ -301,6 +301,9 @@ Enviar a un hijo a estudiar fuera es una decisión de toda la familia. Te explic
 
 ## Guías para preparar tu solicitud.
 
+- [Gratis · PDF
+  Tres guías en PDF para rellenar y guardar
+  Acceso y plazos, costes y ayudas, y carta de motivación.](https://studexconsulting.eu/guias-gratis.html)
 - [Solicitud
   Numerus fixus 2027: plazas, selección y plazos
   Qué grados en inglés tienen plazas limitadas y qué hacer antes del 15 de enero.](https://studexconsulting.eu/numerus-fixus-holanda-2027.html)
