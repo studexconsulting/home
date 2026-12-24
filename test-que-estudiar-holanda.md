@@ -1,6 +1,6 @@
 # ¿Qué carrera va contigo?
 
-> Responde a siete preguntas y descubre qué carreras encajan contigo en seis universidades de Holanda, en inglés o en neerlandés. Gratis y sin dejar tu correo.
+> Responde a siete preguntas y descubre qué carreras encajan contigo en seis universidades de Holanda, en inglés o en neerlandés. Es gratis.
 
 - Fuente: https://studexconsulting.eu/test-que-estudiar-holanda.html
 - Idioma: es

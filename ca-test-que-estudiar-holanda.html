@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Test: quina carrera estudiar a Holanda | Studex</title>
-<meta name="description" content="Respon set preguntes i descobreix quines carreres encaixen amb tu en sis universitats d'Holanda, en anglès o en neerlandès. Gratis i sense deixar el correu.">
+<meta name="description" content="Respon set preguntes i descobreix quines carreres encaixen amb tu en sis universitats d'Holanda, en anglès o en neerlandès. És gratis.">
 <link rel="canonical" href="https://studexconsulting.eu/ca-test-que-estudiar-holanda.html">
 <link rel="alternate" type="text/markdown" href="https://studexconsulting.eu/ca-test-que-estudiar-holanda.md">
 <link rel="alternate" hreflang="es" href="https://studexconsulting.eu/test-que-estudiar-holanda.html">
@@ -133,7 +133,10 @@
     <div class="container">
       <h2 class="visually-hidden" id="test-title">Fes el test</h2>
       <noscript><p>Per fer el test necessites JavaScript. A sota tens totes les àrees amb els seus bachelors.</p></noscript>
-      <form class="quiz" data-quiz autocomplete="off" data-error="Tria almenys una resposta per continuar.">
+      <form class="quiz" action="https://formspree.io/f/mnjenpbr" method="POST" novalidate autocomplete="off" data-quiz
+            data-send="https://studex-os.vercel.app/api/quiz" data-sending="Enviant…"
+            data-error="Tria almenys una resposta per continuar." data-email-error="Escriu un correu vàlid, per exemple nom@exemple.com."
+            data-failed="No s'ha pogut enviar. Torna-ho a provar o escriu-nos per WhatsApp.">
         <div class="quiz-bar" aria-hidden="true"><span></span></div>
 <!-- studies:questions -->
 <div class="quiz-question faq" role="group" aria-labelledby="school" data-max="3">
@@ -230,11 +233,22 @@
 </div>
 </div>
 <!-- /studies:questions -->
+        <div class="quiz-question quiz-email faq" role="group" aria-labelledby="quiz-email-title" hidden>
+          <div class="faq-aside"><p class="quiz-step">Últim pas</p><h2 id="quiz-email-title" tabindex="-1">El teu resultat està a punt</h2><p>Escriu el teu correu per veure'l. També te l'enviem, amb una invitació a una trucada gratuïta de 30 minuts.</p></div>
+          <div>
+            <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <div class="field">
+              <label for="quiz-email">Correu electrònic</label>
+              <input id="quiz-email" type="email" name="email" autocomplete="email" pattern="[^@\s]+@[^@\s]+\.[^@\s]+" aria-describedby="quiz-error" required>
+            </div>
+            <p class="consent">Studex rep el teu correu, les teves respostes i el teu resultat per poder-te ajudar. Més a la <a class="text-link" href="ca-privacitat.html">política de privacitat</a>. Si tens menys de 16 anys, demana a la teva mare, pare o tutor que hi posi el seu correu.</p>
+          </div>
+        </div>
         <div class="quiz-foot">
-          <p class="quiz-error" role="alert"></p>
+          <p class="quiz-error" id="quiz-error" role="alert"></p>
           <button class="btn btn--ghost" type="button" data-back hidden>Enrere</button>
           <button class="btn" type="submit" data-last="Veure el meu resultat">Següent</button>
-          <p class="quiz-note">No et demanem el correu i les teves respostes no s'envien a ningú.</p>
+          <p class="quiz-note">Al final et demanarem el correu per ensenyar-te el resultat.</p>
         </div>
       </form>
 

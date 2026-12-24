@@ -35,7 +35,11 @@ The search words that mean the same in Spanish, Catalan, English and Dutch are i
     python3 tools/build_llm.py
     python3 -m unittest tools/tests/test_quiz.py       # needs node
 
-The tests take the quiz as several kinds of student and check that every area can come first, and they list any new bachelor's that has no area yet. The result is worked out in the visitor's browser (`assets/js/quiz.js`): the answers stay in that browser tab and are sent to no one, and the page says so. Keep it that way, or change that sentence and the privacy page first.
+The tests take the quiz as several kinds of student and check that every area can come first, and they list any new bachelor's that has no area yet. The result is worked out in the visitor's browser (`assets/js/quiz.js`).
+
+Before showing the result, the quiz asks for an email address and sends it, with the answers and the result, to the address in `data-send` (the Studex app). The app emails the result to Studex and to the student, who also gets an invitation to the free call. If the app doesn't answer within 15 seconds, everything goes to Formspree like the other forms; the student gets no automatic email then, so write to them yourself.
+
+The app reads the words for those emails from the published `data/quiz.json`, so keep the ids of the questions, the order of the answers and the keys of the areas in step with the pages (the two commands above do that). Its emails link to one area with `…html#pharmacy`, which opens it in the list. What the quiz collects has to be on the privacy pages.
 
 ## Free PDF guides
 

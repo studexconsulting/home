@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Test: qué carrera estudiar en Holanda | Studex</title>
-<meta name="description" content="Responde a siete preguntas y descubre qué carreras encajan contigo en seis universidades de Holanda, en inglés o en neerlandés. Gratis y sin dejar tu correo.">
+<meta name="description" content="Responde a siete preguntas y descubre qué carreras encajan contigo en seis universidades de Holanda, en inglés o en neerlandés. Es gratis.">
 <link rel="canonical" href="https://studexconsulting.eu/test-que-estudiar-holanda.html">
 <link rel="alternate" type="text/markdown" href="https://studexconsulting.eu/test-que-estudiar-holanda.md">
 <link rel="alternate" hreflang="es" href="https://studexconsulting.eu/test-que-estudiar-holanda.html">
@@ -133,7 +133,10 @@
     <div class="container">
       <h2 class="visually-hidden" id="test-title">Haz el test</h2>
       <noscript><p>Para hacer el test necesitas JavaScript. Debajo tienes todas las áreas con sus bachelors.</p></noscript>
-      <form class="quiz" data-quiz autocomplete="off" data-error="Elige al menos una respuesta para seguir.">
+      <form class="quiz" action="https://formspree.io/f/mnjenpbr" method="POST" novalidate autocomplete="off" data-quiz
+            data-send="https://studex-os.vercel.app/api/quiz" data-sending="Enviando…"
+            data-error="Elige al menos una respuesta para seguir." data-email-error="Escribe un correo válido, por ejemplo nombre@ejemplo.com."
+            data-failed="No se ha podido enviar. Inténtalo de nuevo o escríbenos por WhatsApp.">
         <div class="quiz-bar" aria-hidden="true"><span></span></div>
 <!-- studies:questions -->
 <div class="quiz-question faq" role="group" aria-labelledby="school" data-max="3">
@@ -230,11 +233,22 @@
 </div>
 </div>
 <!-- /studies:questions -->
+        <div class="quiz-question quiz-email faq" role="group" aria-labelledby="quiz-email-title" hidden>
+          <div class="faq-aside"><p class="quiz-step">Último paso</p><h2 id="quiz-email-title" tabindex="-1">Tu resultado está listo</h2><p>Escribe tu correo para verlo. También te lo enviamos, con una invitación a una llamada gratuita de 30 minutos.</p></div>
+          <div>
+            <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <div class="field">
+              <label for="quiz-email">Correo electrónico</label>
+              <input id="quiz-email" type="email" name="email" autocomplete="email" pattern="[^@\s]+@[^@\s]+\.[^@\s]+" aria-describedby="quiz-error" required>
+            </div>
+            <p class="consent">Studex recibe tu correo, tus respuestas y tu resultado para poder ayudarte. Más en la <a class="text-link" href="privacidad.html">política de privacidad</a>. Si tienes menos de 16 años, pide a tu madre, padre o tutor que ponga su correo.</p>
+          </div>
+        </div>
         <div class="quiz-foot">
-          <p class="quiz-error" role="alert"></p>
+          <p class="quiz-error" id="quiz-error" role="alert"></p>
           <button class="btn btn--ghost" type="button" data-back hidden>Atrás</button>
           <button class="btn" type="submit" data-last="Ver mi resultado">Siguiente</button>
-          <p class="quiz-note">No te pedimos el correo y tus respuestas no se envían a nadie.</p>
+          <p class="quiz-note">Al final te pediremos el correo para enseñarte el resultado.</p>
         </div>
       </form>
 

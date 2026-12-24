@@ -1,4 +1,5 @@
-/* Studex Consulting — test «¿Qué carrera va contigo?» (sin dependencias; las respuestas no salen del navegador) */
+/* Studex Consulting — test «¿Qué carrera va contigo?» (sin dependencias). El resultado se calcula en el navegador;
+   al dejar el correo se envía a Studex junto con las respuestas. */
 (function () {
   'use strict';
 
@@ -26,10 +27,14 @@
   var form = document.querySelector('[data-quiz]');
   if (!form) return;
   var SEEN = 3; /* estudios que se ven de entrada en cada área */
+  var WAIT = 15000; /* lo que se espera una respuesta al enviar el resultado */
   var slice = function (list) { return Array.prototype.slice.call(list); };
-  var questions = slice(form.querySelectorAll('.quiz-question'));
-  var inputs = slice(form.querySelectorAll('input'));
+  var steps = slice(form.querySelectorAll('.quiz-question')); /* las preguntas y, al final, el correo */
+  var questions = steps.slice(0, -1);
+  var inputs = slice(form.querySelectorAll('.quiz-options input'));
+  var email = form.querySelector('[name="email"]');
   var error = form.querySelector('.quiz-error');
+  var note = form.querySelector('.quiz-note');
   var back = form.querySelector('[data-back]');
   var next = form.querySelector('[type="submit"]');
   var nextText = next.textContent;
@@ -47,8 +52,9 @@
     slice(question.querySelectorAll('[type="checkbox"]')).forEach(function (input) { input.disabled = full && !input.checked; });
   }
 
+  function chosen() { return inputs.filter(function (input) { return input.checked; }); }
   function answers() {
-    return inputs.filter(function (input) { return input.checked; }).map(function (input) {
+    return chosen().map(function (input) {
       var points = {};
       (input.getAttribute('data-points') || '').split(' ').filter(Boolean).forEach(function (pair) {
         points[pair.split(':')[0]] = +pair.split(':')[1];
@@ -68,7 +74,8 @@
     why.appendChild(document.createTextNode(' ' + area.why.join('\u00a0· ')));
     copy.querySelector('.faq-answer').insertBefore(why, copy.querySelector('.faq-answer').firstChild);
     copy.open = fits.length > 0;
-    if (!fits.length) return { fits: false, node: copy };
+    var made = { key: area.key, name: copy.querySelector('summary span').firstChild.textContent.trim(), why: area.why, fits: fits.length > 0, node: copy };
+    if (!made.fits) return made;
 
     rows.forEach(function (li) { if (fits.indexOf(li) < 0) li.remove(); });
     if (fits.length > SEEN + 1) {
@@ -85,30 +92,45 @@
       });
       copy.querySelector('.faq-answer').appendChild(more);
     }
-    return { fits: true, node: copy };
+    return made;
   }
 
-  function draw() {
+  /* Las tres áreas y, aparte, las que van por delante pero solo se dan en neerlandés */
+  function outcome() {
     var only = form.querySelector('[data-only]:checked');
-    lists.forEach(function (list) { list.textContent = ''; });
+    var best = [], dutch = [];
     rank(answers()).some(function (area) {
       var made = card(area, only && only.getAttribute('data-only'));
-      lists[made.fits ? 0 : 1].appendChild(made.node);
-      return lists[0].children.length === 3;
+      (made.fits ? best : dutch).push(made);
+      return best.length === 3;
+    });
+    return [best, dutch];
+  }
+  function draw() {
+    outcome().forEach(function (areas, i) {
+      lists[i].textContent = '';
+      areas.forEach(function (area) { lists[i].appendChild(area.node); });
     });
     lists[1].parentNode.hidden = !lists[1].children.length;
   }
 
+  function say(text) {
+    error.textContent = text;
+    email.removeAttribute('aria-invalid');
+  }
+
   function show(n) {
-    var done = n === questions.length;
+    var done = n === steps.length;
+    var last = n === steps.length - 1;
     step = n;
-    questions.forEach(function (question, i) { question.hidden = i !== n; });
+    steps.forEach(function (block, i) { block.hidden = i !== n; });
     form.hidden = done;
     result.hidden = !done;
     back.hidden = n === 0;
-    next.textContent = n === questions.length - 1 ? next.getAttribute('data-last') : nextText;
-    error.textContent = '';
-    bar.style.width = 100 * (n + 1) / questions.length + '%';
+    next.textContent = last ? next.getAttribute('data-last') : nextText;
+    note.hidden = last;
+    say('');
+    bar.style.width = 100 * (n + 1) / steps.length + '%';
     if (done) draw();
   }
 
@@ -116,14 +138,14 @@
   function look() {
     var block = result.hidden ? form : result;
     var top = block.getBoundingClientRect().top;
-    (result.hidden ? questions[step] : result).querySelector('h2').focus({ preventScroll: true });
+    (result.hidden ? steps[step] : result).querySelector('h2').focus({ preventScroll: true });
     if (top < 0 || top > window.innerHeight / 2) block.scrollIntoView();
   }
 
   /* Cada pregunta es un paso del historial: el botón de volver del móvil va a la anterior. Las respuestas se
      apuntan ahí, no en el dispositivo, para encontrarlas al volver de otra página. */
   function state() {
-    return { attempt: attempt, step: step, answers: inputs.filter(function (input) { return input.checked; }).map(function (input) { return input.id; }) };
+    return { attempt: attempt, step: step, answers: chosen().map(function (input) { return input.id; }) };
   }
   function restore(saved) {
     var same = saved.attempt === attempt;
@@ -144,15 +166,75 @@
     look();
   }
 
+  function post(url, fields) {
+    var body = new FormData();
+    Object.keys(fields).forEach(function (name) { body.append(name, fields[name]); });
+    return Promise.race([
+      fetch(url, { method: 'POST', body: body, headers: { Accept: 'application/json' } }).then(function (res) {
+        if (!res.ok) throw new Error(res.status);
+      }),
+      new Promise(function (resolve, reject) { setTimeout(reject, WAIT); })
+    ]);
+  }
+
+  /* El resultado va al programa de Studex, que avisa y escribe al estudiante. Si no contesta, llega por
+     Formspree, como los demás formularios, y entonces hay que escribirle a mano. */
+  function send() {
+    var areas = outcome();
+    var lang = document.documentElement.lang;
+    var trap = form.querySelector('[name="_gotcha"]').value;
+    var keys = function (list) { return list.map(function (area) { return area.key; }).join(' '); };
+    var names = function (list) { return list.map(function (area) { return area.name; }).join(', '); };
+    return post(form.getAttribute('data-send'), {
+      email: email.value, lang: lang, areas: keys(areas[0]), dutch: keys(areas[1]), answers: state().answers.join(' '), _gotcha: trap
+    }).catch(function () {
+      return post(form.action, {
+        _subject: 'Test de estudios (' + lang.toUpperCase() + '): ' + names(areas[0]),
+        source: 'test',
+        aviso: 'La invitación automática a la llamada gratuita no ha salido: escríbele tú.',
+        email: email.value,
+        resultado: areas[0].map(function (area, i) { return i + 1 + '. ' + area.name + ' (' + area.why.join(' · ') + ')'; }).join('\n'),
+        solo_en_neerlandes: names(areas[1]) || '-',
+        respuestas: questions.map(function (question) {
+          return question.querySelector('h2').textContent + ' ' + ticked(question).map(function (input) { return input.nextElementSibling.textContent; }).join(', ');
+        }).join('\n'),
+        _gotcha: trap
+      });
+    });
+  }
+
+  function reveal() {
+    if (!email.checkValidity()) {
+      say(form.getAttribute('data-email-error'));
+      email.setAttribute('aria-invalid', 'true');
+      email.focus();
+      return;
+    }
+    var from = attempt;
+    say('');
+    next.disabled = true;
+    next.textContent = form.getAttribute('data-sending');
+    send().then(function () { return true; }, function () { return false; }).then(function (sent) {
+      next.disabled = false;
+      if (attempt !== from || step !== questions.length) return; /* ha vuelto a las preguntas mientras se enviaba */
+      if (sent) return go(steps.length);
+      next.textContent = next.getAttribute('data-last');
+      say(form.getAttribute('data-failed'));
+    });
+  }
+
+  form.addEventListener('input', function () { say(''); });
   form.addEventListener('change', function () {
+    if (step === questions.length) return;
     limit(questions[step]);
-    error.textContent = '';
+    say('');
     window.history.replaceState(state(), '');
   });
   form.addEventListener('submit', function (e) {
     e.preventDefault();
-    if (ticked(questions[step]).length) go(step + 1);
-    else error.textContent = form.getAttribute('data-error');
+    if (step === questions.length) reveal();
+    else if (ticked(questions[step]).length) go(step + 1);
+    else say(form.getAttribute('data-error'));
   });
   back.addEventListener('click', function () { window.history.back(); });
   result.querySelector('[data-again]').addEventListener('click', function () {
@@ -168,4 +250,11 @@
   var before = window.history.state;
   if (before && before.answers) restore(before);
   else window.history.replaceState(state(), '');
+
+  /* El correo con el resultado enlaza cada área (…html#pharmacy): se abre en la lista de abajo */
+  slice(document.querySelectorAll('#areas [data-area]')).forEach(function (area) {
+    if ('#' + area.getAttribute('data-area') !== window.location.hash) return;
+    area.open = true;
+    area.scrollIntoView({ behavior: 'instant' });
+  });
 })();

@@ -1,6 +1,6 @@
 # Quina carrera fa per a tu?
 
-> Respon set preguntes i descobreix quines carreres encaixen amb tu en sis universitats d'Holanda, en anglès o en neerlandès. Gratis i sense deixar el correu.
+> Respon set preguntes i descobreix quines carreres encaixen amb tu en sis universitats d'Holanda, en anglès o en neerlandès. És gratis.
 
 - Font: https://studexconsulting.eu/ca-test-que-estudiar-holanda.html
 - Idioma: ca

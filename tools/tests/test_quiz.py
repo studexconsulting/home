@@ -159,9 +159,11 @@ class Pages(unittest.TestCase):
         self.assertNotIn(" hidden>", first)
 
     def test_every_input_has_its_own_label(self):
+        # The app that writes the emails finds each answer in data/quiz.json by these ids
+        ids = [f"{q['id']}-{n}" for q in QUIZ["questions"] for n, _ in enumerate(q["options"], 1)]
         for _, page, text in self.pages():
             inputs = re.findall(r'<input class="visually-hidden" type="\w+" id="([\w-]+)"', text)
-            self.assertEqual(len(inputs), sum(len(q["options"]) for q in QUIZ["questions"]), page)
+            self.assertEqual(inputs, ids, page)
             self.assertEqual(len(set(inputs)), len(inputs), page)
             self.assertEqual(inputs, re.findall(r'<label class="chip" for="([\w-]+)"', text), page)
 
@@ -198,6 +200,40 @@ class Pages(unittest.TestCase):
         sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
         for page in bs.QUIZ_PAGES.values():
             self.assertIn(f"<loc>https://studexconsulting.eu/{page}</loc>", sitemap)
+
+    def test_the_email_is_the_last_step(self):
+        privacy = {"es": "privacidad.html", "ca": "ca-privacitat.html", "en": "en-privacy.html"}
+        for lang, page, text in self.pages():
+            form = re.search(r"<form.*?</form>", text, re.S)[0]
+            step = form[form.index('<div class="quiz-question quiz-email'):]
+            self.assertNotIn("quiz-options", step, "nothing comes after the email")
+            self.assertRegex(step, r'^<div[^>]* hidden>', page)
+            self.assertRegex(step, r'<label for="quiz-email">[^<]+</label>\s*<input id="quiz-email" type="email" name="email" autocomplete="email"[^>]* required>')
+            self.assertIn('name="_gotcha" class="hp"', step)
+            self.assertIn(f'href="{privacy[lang]}"', step)
+            self.assertIn("16", step, "under 16 a parent does this")
+            # Without novalidate the browser would stop every question because of the empty email
+            self.assertIn(" novalidate ", form[:form.index(">")])
+            for name in ("data-error", "data-email-error", "data-sending", "data-failed"):
+                self.assertRegex(form, f'{name}="[^"]+"', page)
+
+    def test_results_go_to_studex(self):
+        for _, page, text in self.pages():
+            form = re.search(r"<form[^>]*>", text)[0]
+            self.assertIn('data-send="https://studex-os.vercel.app/api/quiz"', form, page)
+            self.assertIn('action="https://formspree.io/f/mnjenpbr" method="POST"', form, page)
+
+    def test_visitors_know_about_the_email_from_the_start(self):
+        """The note under every question says it, and nothing says the contrary any more"""
+        notes = {"es": "Al final te pediremos el correo", "ca": "Al final et demanarem el correu", "en": "At the end we'll ask for your email"}
+        for lang, page, text in self.pages():
+            self.assertRegex(text, f'<p class="quiz-note">{notes[lang]}')
+        old = ("sin dejar tu correo", "sense deixar el correu", "no email needed", "No te pedimos el correo", "No et demanem el correu", "We don't ask for your email",
+               "no se envían a nadie", "no s'envien a ningú", "aren't sent to anyone")
+        for path in chain(ROOT.glob("*.html"), ROOT.glob("*.md"), ROOT.glob("*.txt")):
+            text = path.read_text(encoding="utf-8")
+            for claim in old:
+                self.assertNotIn(claim, text, path.name)
 
     def test_the_numbers_written_as_words(self):
         words = {"es": ("Siete preguntas", "seis universidades"), "ca": ("Set preguntes", "sis universitats"), "en": ("Seven questions", "six Dutch universities")}

@@ -1,6 +1,6 @@
 # Which bachelor's suits you?
 
-> Answer seven questions and see which bachelor's suit you at six Dutch universities, taught in English or in Dutch. Free, and no email needed.
+> Answer seven questions and see which bachelor's suit you at six Dutch universities, taught in English or in Dutch. It's free.
 
 - Source: https://studexconsulting.eu/en-quiz-what-to-study-netherlands.html
 - Language: en
