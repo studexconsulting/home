@@ -41,7 +41,7 @@ Si trabajas una media de 32 horas, puedes no trabajar un mes por año natural si
 1. Empadrónate en tu municipio (*gemeente*) y consigue tu BSN.
 2. Solicita tu DigiD, la identidad digital para los trámites con la administración.
 3. Encuentra un trabajo con contrato y nómina (*loonstrook*) de al menos 32 horas al mes.
-4. Contrata el seguro médico neerlandés (*zorgverzekering*), obligatorio cuando trabajas, y pide la *zorgtoeslag* para pagarlo.
+4. Contrata el seguro médico neerlandés (*zorgverzekering*), obligatorio cuando trabajas, y pide la [*zorgtoeslag*](https://studexconsulting.eu/zorgtoeslag-estudiantes-holanda.html) para pagarlo.
 5. Solicita la financiación en Mijn DUO con tu DigiD y sube los justificantes de trabajo que te pidan.
 6. Comunica a DUO cualquier cambio. Si dejas de trabajar y no lo dices, tendrás que devolver lo que cobraste.
 

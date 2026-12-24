@@ -111,12 +111,12 @@ Both are Dutch government allowances: one for your health insurance, one for you
 
   €45
 
-  Helps pay for Dutch health insurance, which is compulsory as soon as you have a job.
+  Helps pay for Dutch health insurance, which is compulsory as soon as you have a job. [Who can get it](https://studexconsulting.eu/en-zorgtoeslag-students-netherlands.html)
 - ### Huurtoeslag
 
   €45
 
-  Helps pay the rent, usually for a studio or flat with its own front door, kitchen and bathroom.
+  Helps pay the rent, usually for a studio or flat with its own front door, kitchen and bathroom. [Which homes qualify](https://studexconsulting.eu/en-huurtoeslag-students-netherlands.html)
 - ### Both together
 
   €75

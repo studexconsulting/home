@@ -111,12 +111,12 @@ Son dos ayudas del Gobierno neerlandés: una para el seguro médico y otra para 
 
   45 €
 
-  Ayuda a pagar el seguro médico neerlandés, obligatorio en cuanto tienes un trabajo.
+  Ayuda a pagar el seguro médico neerlandés, obligatorio en cuanto tienes un trabajo. [Quién puede pedirla](https://studexconsulting.eu/zorgtoeslag-estudiantes-holanda.html)
 - ### Huurtoeslag
 
   45 €
 
-  Ayuda a pagar el alquiler, normalmente de un estudio o piso con entrada, cocina y baño propios.
+  Ayuda a pagar el alquiler, normalmente de un estudio o piso con entrada, cocina y baño propios. [Qué viviendas entran](https://studexconsulting.eu/huurtoeslag-estudiantes-holanda.html)
 - ### Las dos juntas
 
   75 €

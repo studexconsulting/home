@@ -41,7 +41,7 @@ If you average 32 hours, you can skip one month per calendar year without losing
 1. Register with your municipality (*gemeente*) and get your BSN.
 2. Apply for DigiD, your digital ID for dealing with the government.
 3. Find a job with a contract and payslip (*loonstrook*) of at least 32 hours a month.
-4. Take out Dutch health insurance (*zorgverzekering*), compulsory once you work, and apply for *zorgtoeslag* to help pay for it.
+4. Take out Dutch health insurance (*zorgverzekering*), compulsory once you work, and apply for [*zorgtoeslag*](https://studexconsulting.eu/en-zorgtoeslag-students-netherlands.html) to help pay for it.
 5. Apply in Mijn DUO with your DigiD and upload the proof of work they ask for.
 6. Tell DUO about any change. If you stop working and don't report it, you'll have to pay back what you received.
 

@@ -111,12 +111,12 @@ Son dos ayudas del Gobierno neerlandés: una para el seguro médico y otra para 
 
   45 €
 
-  Ayuda a pagar el seguro médico neerlandés, obligatorio en cuanto tienes un trabajo.
+  Ayuda a pagar el seguro médico neerlandés, obligatorio en cuanto tienes un trabajo. [Quién puede pedirla](https://studexconsulting.eu/zorgtoeslag-estudiantes-holanda.html)
 - ### Huurtoeslag
 
   45 €
 
-  Ayuda a pagar el alquiler, normalmente de un estudio o piso con entrada, cocina y baño propios.
+  Ayuda a pagar el alquiler, normalmente de un estudio o piso con entrada, cocina y baño propios. [Qué viviendas entran](https://studexconsulting.eu/huurtoeslag-estudiantes-holanda.html)
 - ### Las dos juntas
 
   75 €
@@ -480,11 +480,11 @@ Sí, gratis, en [toeslagen.nl](https://www.toeslagen.nl) y [duo.nl](https://duo.
 
 ### ¿Un estudiante internacional puede pedir la zorgtoeslag?
 
-Sí, si tienes seguro médico neerlandés y no superas los límites de ingresos y ahorros. Ese seguro es obligatorio en cuanto tienes un trabajo remunerado en los Países Bajos. Si solo estudias, normalmente sigues con el seguro de tu país y no te corresponde.
+Sí, si tienes seguro médico neerlandés y no superas los límites de ingresos y ahorros. Ese seguro es obligatorio en cuanto tienes un trabajo remunerado en los Países Bajos. Si solo estudias, normalmente sigues con el seguro de tu país y no te corresponde. En nuestra [guía de la zorgtoeslag](https://studexconsulting.eu/zorgtoeslag-estudiantes-holanda.html) tienes cada caso.
 
 ### ¿Puedo pedir la huurtoeslag si vivo en una habitación?
 
-Normalmente no, si compartes cocina, inodoro o ducha. Algunas habitaciones de residencias antiguas sí dan derecho: pregunta a tu casero. Y si alquiláis entre varios una vivienda independiente entera, podéis pedirla juntos.
+Normalmente no, si compartes cocina, inodoro o ducha. Algunas habitaciones de residencias antiguas sí dan derecho: pregunta a tu casero. Y si alquiláis entre varios una vivienda independiente entera, podéis pedirla juntos. Mira [qué viviendas dan derecho](https://studexconsulting.eu/huurtoeslag-estudiantes-holanda.html).
 
 ### ¿Hay un alquiler máximo para la huurtoeslag?
 
@@ -773,6 +773,14 @@ Lo que nos habría gustado saber antes de pedir plaza, escrito por estudiantes q
   La beca DUO para estudiantes españoles, paso a paso:
   Quién puede pedirla, cuánto se cobra y cómo cumplir las 32 horas de trabajo.
   3 min de lectura](https://studexconsulting.eu/beca-duo-holanda.html)
+- [Ayudas:
+  Zorgtoeslag para estudiantes: quién puede pedirla:
+  Por qué lo que cuenta es tener trabajo, qué seguro vale y cómo solicitarla.
+  2 min de lectura](https://studexconsulting.eu/zorgtoeslag-estudiantes-holanda.html)
+- [Ayudas:
+  Huurtoeslag: ¿te corresponde por tu habitación?:
+  Habitaciones, estudios y pisos compartidos: cuáles dan derecho y qué cambió en 2026.
+  3 min de lectura](https://studexconsulting.eu/huurtoeslag-estudiantes-holanda.html)
 - [Checklist:
   Checklist de Studielink 2027:
   Documentos, pasos y fechas para pedir plaza en septiembre de 2027, en una página imprimible.
@@ -848,7 +856,7 @@ Pide una videollamada desde la habitación, comprueba que la dirección existe y
 
 ## Cuánto cuesta
 
-Una habitación en piso compartido suele costar entre 500 y 700 € al mes según la ciudad; un estudio independiente, bastante más. Los estudios independientes y algunas habitaciones de residencias de estudiantes pueden dar derecho a la *huurtoeslag* (ayuda al alquiler); la simulación de la administración tributaria neerlandesa te dice si te corresponde. ¿Ya vives allí? Te [ayudamos a pedir la huurtoeslag](https://studexconsulting.eu/ayudas-paises-bajos.html). Tienes el resto de gastos en nuestra [guía de costes](https://studexconsulting.eu/cuanto-cuesta-estudiar-en-holanda.html).
+Una habitación en piso compartido suele costar entre 500 y 700 € al mes según la ciudad; un estudio independiente, bastante más. Los estudios independientes y algunas habitaciones de residencias de estudiantes pueden dar derecho a la [*huurtoeslag*](https://studexconsulting.eu/huurtoeslag-estudiantes-holanda.html) (ayuda al alquiler); la simulación de la administración tributaria neerlandesa te dice si te corresponde. ¿Ya vives allí? Te [ayudamos a pedir la huurtoeslag](https://studexconsulting.eu/ayudas-paises-bajos.html). Tienes el resto de gastos en nuestra [guía de costes](https://studexconsulting.eu/cuanto-cuesta-estudiar-en-holanda.html).
 
 **¿Quieres que lo hagamos contigo?**
 
@@ -899,7 +907,7 @@ Si trabajas una media de 32 horas, puedes no trabajar un mes por año natural si
 1. Empadrónate en tu municipio (*gemeente*) y consigue tu BSN.
 2. Solicita tu DigiD, la identidad digital para los trámites con la administración.
 3. Encuentra un trabajo con contrato y nómina (*loonstrook*) de al menos 32 horas al mes.
-4. Contrata el seguro médico neerlandés (*zorgverzekering*), obligatorio cuando trabajas, y pide la *zorgtoeslag* para pagarlo.
+4. Contrata el seguro médico neerlandés (*zorgverzekering*), obligatorio cuando trabajas, y pide la [*zorgtoeslag*](https://studexconsulting.eu/zorgtoeslag-estudiantes-holanda.html) para pagarlo.
 5. Solicita la financiación en Mijn DUO con tu DigiD y sube los justificantes de trabajo que te pidan.
 6. Comunica a DUO cualquier cambio. Si dejas de trabajar y no lo dices, tendrás que devolver lo que cobraste.
 
@@ -1140,8 +1148,8 @@ Como estudiante de la UE puedes solicitar a DUO un préstamo para pagar la matr�
 - **Beca básica DUO (basisbeurs):** unos 325 € al mes en 2026 si vives fuera de casa de tus padres. Se convierte en donación si terminas los estudios en un plazo de 10 años.
 - **Beca complementaria DUO (aanvullende beurs):** hasta 491 € al mes, según los ingresos de tus padres, con las mismas condiciones.
 - **Préstamo DUO:** puedes pedir además un préstamo con condiciones favorables para cubrir el resto de gastos.
-- **Zorgtoeslag:** hasta 129 € al mes en 2026 para pagar el seguro médico.
-- **Huurtoeslag:** sobre todo en viviendas independientes, con cocina, baño y entrada propios. Las habitaciones en pisos compartidos normalmente no dan derecho, salvo algunas habitaciones de residencias de estudiantes que están designadas para ello.
+- **[Zorgtoeslag](https://studexconsulting.eu/zorgtoeslag-estudiantes-holanda.html):** hasta 129 € al mes en 2026 para pagar el seguro médico.
+- **[Huurtoeslag](https://studexconsulting.eu/huurtoeslag-estudiantes-holanda.html):** sobre todo en viviendas independientes, con cocina, baño y entrada propios. Las habitaciones en pisos compartidos normalmente no dan derecho, salvo algunas habitaciones de residencias de estudiantes que están designadas para ello.
 
 **El requisito que casi nadie conoce**
 Para recibir la financiación DUO como estudiante de la UE tienes que trabajar en los Países Bajos una media de al menos 32 horas al mes. Muchos estudiantes lo cumplen con un trabajo de fin de semana.
@@ -1222,6 +1230,79 @@ Foto: [Kleon3](https://commons.wikimedia.org/wiki/File:Maastricht,_Maas,_Sint-Se
 **¿Quieres volver a España después?**
 
 Lo tenemos en cuenta al elegir el grado contigo, desde la primera consulta.
+
+---
+
+# Huurtoeslag para estudiantes: ¿te corresponde por tu habitación?
+
+> Cuándo puede pedir un estudiante la huurtoeslag en Holanda: habitaciones, estudios y pisos compartidos, qué cambió en 2026, cómo solicitarla y el plazo.
+
+- Fuente: https://studexconsulting.eu/huurtoeslag-estudiantes-holanda.html
+- Idioma: es
+- Actualizado: 2026-12-24
+
+La huurtoeslag es la ayuda neerlandesa para pagar el alquiler. Está pensada para viviendas independientes, así que la mayoría de las habitaciones se queda fuera. Estos son los casos que sí entran.
+
+Ayudas · Actualizado en diciembre de 2026 · 3 min de lectura
+
+## La respuesta corta
+
+| Dónde vives | ¿Puedes pedirla? |
+| --- | --- |
+| En una habitación, con cocina, inodoro o ducha compartidos | Normalmente no. |
+| En una habitación de una residencia antigua | A veces: si la habitación se designó para la huurtoeslag antes del 1 de julio de 1997. Míralo en la web de la residencia o pregunta a tu casero. |
+| En un estudio propio | Sí, si es una vivienda independiente y cumples las demás condiciones. |
+| En una vivienda independiente entera, con otros estudiantes | Sí, en grupo. Quien figura en el contrato hace una sola solicitud para toda la vivienda. |
+
+## Qué es una vivienda independiente
+
+Tienes que tener todo esto para ti, sin compartirlo con otros inquilinos:
+
+- sala de estar o dormitorio
+- cocina con encimera, agua corriente, desagüe y toma para una placa
+- inodoro con cisterna
+- ducha o bañera
+- puerta de entrada que puedas cerrar con llave por dentro y por fuera
+
+Compartir el portal, el pasillo, la escalera o el ascensor del edificio no es un problema.
+
+## Las demás condiciones
+
+- Tienes 18 años o más y un contrato de alquiler.
+- Todas las personas que viven en la casa están empadronadas en esa dirección.
+- Pagas el alquiler y puedes demostrarlo con extractos bancarios, así que evita pagar en efectivo.
+- No superas los límites de ingresos y ahorros. Los de las personas con las que vives normalmente también cuentan. [Consulta los límites actuales](https://www.belastingdienst.nl/wps/wcm/connect/nl/huurtoeslag/content/kan-ik-huurtoeslag-krijgen) (en neerlandés).
+- Todas las personas adultas de la casa residen legalmente en los Países Bajos. Quien no sea de la UE, del EEE o de Suiza necesita un permiso de residencia válido.
+
+## Qué cambió en 2026
+
+- Ya no hay un alquiler máximo. Un alquiler alto no te deja fuera, aunque la ayuda se calcula con un tope.
+- Solo cuenta el alquiler base (*kale huur*), sin gastos de servicio, gas, agua ni luz. Si pagas un precio con todo incluido, pide a tu casero que lo desglose.
+- El tope más bajo para jóvenes se aplica ahora hasta los 21 años, no hasta los 23.
+
+## Cómo solicitarla, paso a paso
+
+1. Empadrónate en tu nueva dirección. Aparece en Mijn toeslagen al cabo de 1 a 5 días laborables.
+2. Ten a mano el contrato, el alquiler base y los ingresos que esperas tener en todo el año.
+3. Entra en [Mijn toeslagen](https://www.toeslagen.nl) con tu DigiD, elige huurtoeslag y rellena la solicitud. Normalmente ves el importe al momento.
+4. Espera la respuesta. Suele llegar en 5 semanas y, como máximo, en 13. Después cobras alrededor del día 20 de cada mes.
+
+La ayuda empieza el día 1 del mes. Si para entonces no te has empadronado en esa dirección, empieza el mes siguiente. Puedes pedirla hasta el 31 de diciembre del año siguiente: para 2026, hasta el 31 de diciembre de 2027.
+
+**Compruébalo antes de firmar**
+Si cuentas con la huurtoeslag para pagar el alquiler, pregunta al casero si la vivienda es independiente y si puedes empadronarte allí. Sin empadronamiento no hay huurtoeslag.
+
+## Cómo evitar tener que devolverla
+
+Lo que cobras es un anticipo calculado con los ingresos que has estimado, y el importe definitivo se calcula cuando termina el año. Estímalos un poco por encima, mejor que por debajo, y comunica en 4 semanas como máximo cualquier cambio en tus ingresos o en el alquiler. Si alguien se muda contigo, cuenta desde el día 1 del mes siguiente a su empadronamiento.
+
+¿Aún buscas casa? Lee [cómo encontrar habitación y evitar estafas](https://studexconsulting.eu/alojamiento-estudiantes-holanda.html). Y si tienes un trabajo remunerado, mira también la [zorgtoeslag, la ayuda para el seguro médico](https://studexconsulting.eu/zorgtoeslag-estudiantes-holanda.html).
+
+Fuentes: Dienst Toeslagen (en neerlandés), [estudiantes en habitaciones](https://www.belastingdienst.nl/wps/wcm/connect/nl/huurtoeslag/content/student-op-kamers-huurtoeslag), [qué viviendas dan derecho](https://www.belastingdienst.nl/wps/wcm/connect/nl/huurtoeslag/content/voor-welke-woningen-huurtoeslag), [condiciones](https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/toeslagen/huurtoeslag/voorwaarden/voorwaarden), [cambios en 2026](https://www.belastingdienst.nl/wps/wcm/connect/nl/huurtoeslag/content/huurtoeslag-verandert-vanaf-2026), [cómo solicitarla](https://www.belastingdienst.nl/wps/wcm/connect/nl/huurtoeslag/content/hoe-moet-ik-huurtoeslag-aanvragen) y [plazos](https://www.belastingdienst.nl/wps/wcm/connect/nl/toeslagen/content/tot-wanneer-kan-ik-toeslag-aanvragen).
+
+**¿Te ayudamos con la huurtoeslag?**
+
+Puedes hacerlo por tu cuenta, gratis. Si prefieres no hacerlo, nos ocupamos nosotros por un precio fijo.
 
 ---
 
@@ -1364,6 +1445,70 @@ Te decimos en la consulta gratuita qué grados puedes pedir con tu Bachillerato.
 
 ---
 
+# Zorgtoeslag para estudiantes: quién puede pedirla y cómo
+
+> Quién puede pedir la zorgtoeslag siendo estudiante en Holanda: la regla del seguro médico, cómo solicitarla, el plazo y cómo evitar tener que devolverla.
+
+- Fuente: https://studexconsulting.eu/zorgtoeslag-estudiantes-holanda.html
+- Idioma: es
+- Actualizado: 2026-12-24
+
+La zorgtoeslag es la ayuda del Gobierno neerlandés para pagar el seguro médico. Que puedas pedirla depende sobre todo de una cosa: tener un trabajo remunerado.
+
+Ayudas · Actualizado en diciembre de 2026 · 2 min de lectura
+
+## La respuesta corta
+
+| Tu situación | ¿Puedes pedirla? |
+| --- | --- |
+| Solo estudias, sin trabajo remunerado | Normalmente no. Sigues con el seguro de tu país y no puedes contratar el seguro médico público neerlandés. |
+| Estudias y tienes un trabajo remunerado | Sí, si no superas los límites de ingresos y ahorros. Tienes que contratar el seguro médico neerlandés. |
+| Haces prácticas remuneradas | Depende de tu nacionalidad, de lo que cobres y del contrato. [Study in NL explica las reglas](https://www.studyinnl.org/plan-your-stay/health-insurance) (en inglés). |
+
+## Qué seguro vale
+
+Cualquier seguro básico (*basisverzekering*) de una aseguradora neerlandesa. No hace falta un seguro complementario. Estos no valen:
+
+- un seguro temporal para visitantes
+- un seguro voluntario para estudiantes internacionales
+- el seguro de tu país, aunque tengas la tarjeta sanitaria europea
+
+**¿Dejas de trabajar o te vas del país?**
+Da de baja el seguro neerlandés y también la zorgtoeslag. Si la sigues cobrando sin tener el seguro, tendrás que devolverla.
+
+## Las demás condiciones
+
+- Tienes 18 años o más.
+- No superas los límites de ingresos y ahorros, que cambian cada año. Si tienes pareja a efectos de ayudas (*toeslagpartner*), los suyos también cuentan. [Consulta los límites actuales](https://www.belastingdienst.nl/wps/wcm/connect/nl/zorgtoeslag/content/kan-ik-zorgtoeslag-krijgen) (en neerlandés).
+- Vives legalmente en los Países Bajos. Si no eres de la UE, del EEE o de Suiza, necesitas un permiso de residencia válido que dé derecho a estas ayudas. Renuévalo a tiempo para no perderlas.
+
+## Cómo solicitarla, paso a paso
+
+1. Empadrónate en tu municipio (*gemeente*) para conseguir el BSN y solicita tu DigiD.
+2. Cuando empieces a trabajar, contrata el seguro médico neerlandés.
+3. Entra en [Mijn toeslagen](https://www.toeslagen.nl) con tu DigiD y elige zorgtoeslag. Indica los ingresos que esperas tener en todo el año. Normalmente ves el importe al momento.
+4. Espera la respuesta. Suele llegar en 5 semanas y, como máximo, en 13.
+5. El dinero llega alrededor del día 20 de cada mes. Los meses atrasados se pagan de una vez.
+
+Puedes pedirla hasta el 31 de diciembre del año siguiente. Para 2026, hasta el 31 de diciembre de 2027.
+
+## Cómo evitar tener que devolverla
+
+Lo que cobras cada mes es un anticipo calculado con los ingresos que has estimado. Cuando termina el año, el importe definitivo se calcula con lo que has ganado de verdad. Para no llevarte un susto:
+
+- Estima tus ingresos un poco por encima, mejor que por debajo.
+- Comunica los cambios enseguida y, como máximo, en 4 semanas: un trabajo nuevo, más horas o una subida de sueldo.
+
+Si alquilas un estudio u otra vivienda independiente, mira también la [huurtoeslag, la ayuda al alquiler](https://studexconsulting.eu/huurtoeslag-estudiantes-holanda.html). Y si eres de la UE y trabajas 32 horas al mes, puede que te corresponda la [beca DUO](https://studexconsulting.eu/beca-duo-holanda.html).
+
+Fuentes: Dienst Toeslagen (en neerlandés), [zorgtoeslag para estudiantes internacionales](https://www.belastingdienst.nl/wps/wcm/connect/nl/zorgtoeslag/content/Zorgtoeslag-buitenlandse-student), [qué seguro vale](https://www.belastingdienst.nl/wps/wcm/connect/nl/zorgtoeslag/content/voor-welke-zorgverzekering-zorgtoeslag), [otras nacionalidades](https://www.belastingdienst.nl/wps/wcm/connect/nl/zorgtoeslag/content/zorgtoeslag-andere-nationaliteit), [cómo solicitarla](https://www.belastingdienst.nl/wps/wcm/connect/nl/zorgtoeslag/content/hoe-moet-ik-zorgtoeslag-aanvragen), [plazos](https://www.belastingdienst.nl/wps/wcm/connect/nl/toeslagen/content/tot-wanneer-kan-ik-toeslag-aanvragen) y [cómo evitar devoluciones](https://www.belastingdienst.nl/wps/wcm/connect/nl/toeslag-terugbetalen/content/hoe-voorkom-ik-dat-ik-moet-terugbetalen); Study in NL, [seguro médico](https://www.studyinnl.org/plan-your-stay/health-insurance) (en inglés).
+
+**¿Te ayudamos con la zorgtoeslag?**
+
+Puedes hacerlo por tu cuenta, gratis. Si prefieres no hacerlo, nos ocupamos nosotros por un precio fijo.
+
+---
+
 # Estudiar als Països Baixos, *amb qui ja ho ha fet.*
 
 > Assessoria per estudiar a Holanda: tria d'universitat, sol·licitud a Studielink, carta de motivació, beques DUO i allotjament. Primera consulta gratuïta.
@@ -1477,12 +1622,12 @@ Són dos ajuts del Govern neerlandès: un per a l'assegurança mèdica i un altr
 
   45 €
 
-  Ajuda a pagar l'assegurança mèdica neerlandesa, obligatòria tan bon punt tens una feina.
+  Ajuda a pagar l'assegurança mèdica neerlandesa, obligatòria tan bon punt tens una feina. [Qui la pot demanar](https://studexconsulting.eu/ca-zorgtoeslag-estudiants-holanda.html)
 - ### Huurtoeslag
 
   45 €
 
-  Ajuda a pagar el lloguer, normalment d'un estudi o pis amb entrada, cuina i bany propis.
+  Ajuda a pagar el lloguer, normalment d'un estudi o pis amb entrada, cuina i bany propis. [Quins habitatges hi entren](https://studexconsulting.eu/ca-huurtoeslag-estudiants-holanda.html)
 - ### Tots dos junts
 
   75 €
@@ -1846,11 +1991,11 @@ Sí, gratis, a [toeslagen.nl](https://www.toeslagen.nl) i [duo.nl](https://duo.n
 
 ### Un estudiant internacional pot demanar la zorgtoeslag?
 
-Sí, si tens assegurança mèdica neerlandesa i no superes els límits d'ingressos i estalvis. Aquesta assegurança és obligatòria tan bon punt tens una feina remunerada als Països Baixos. Si només estudies, normalment continues amb l'assegurança del teu país i no et correspon.
+Sí, si tens assegurança mèdica neerlandesa i no superes els límits d'ingressos i estalvis. Aquesta assegurança és obligatòria tan bon punt tens una feina remunerada als Països Baixos. Si només estudies, normalment continues amb l'assegurança del teu país i no et correspon. A la nostra [guia de la zorgtoeslag](https://studexconsulting.eu/ca-zorgtoeslag-estudiants-holanda.html) tens cada cas.
 
 ### Puc demanar la huurtoeslag si visc en una habitació?
 
-Normalment no, si comparteixes cuina, vàter o dutxa. Algunes habitacions de residències antigues sí que hi donen dret: pregunta-ho a l'arrendador. I si llogueu entre uns quants un habitatge independent sencer, la podeu demanar junts.
+Normalment no, si comparteixes cuina, vàter o dutxa. Algunes habitacions de residències antigues sí que hi donen dret: pregunta-ho a l'arrendador. I si llogueu entre uns quants un habitatge independent sencer, la podeu demanar junts. Mira [quins habitatges hi donen dret](https://studexconsulting.eu/ca-huurtoeslag-estudiants-holanda.html).
 
 ### Hi ha un lloguer màxim per a la huurtoeslag?
 
@@ -2139,6 +2284,14 @@ El que ens hauria agradat saber abans de demanar plaça, escrit per estudiants q
   La beca DUO per a estudiants espanyols, pas a pas:
   Qui la pot demanar, quant es cobra i com complir les 32 hores de feina.
   3 min de lectura](https://studexconsulting.eu/ca-beca-duo-holanda.html)
+- [Ajudes:
+  Zorgtoeslag per a estudiants: qui la pot demanar:
+  Per què el que compta és tenir feina, quina assegurança val i com sol·licitar-la.
+  2 min de lectura](https://studexconsulting.eu/ca-zorgtoeslag-estudiants-holanda.html)
+- [Ajudes:
+  Huurtoeslag: et correspon per la teva habitació?:
+  Habitacions, estudis i pisos compartits: quins hi donen dret i què va canviar el 2026.
+  3 min de lectura](https://studexconsulting.eu/ca-huurtoeslag-estudiants-holanda.html)
 - [Checklist:
   Checklist de Studielink 2027:
   Documents, passos i dates per demanar plaça el setembre de 2027, en una pàgina imprimible.
@@ -2214,7 +2367,7 @@ Demana una videotrucada des de l'habitació, comprova que l'adreça existeix i q
 
 ## Quant costa
 
-Una habitació en pis compartit sol costar entre 500 i 700 € al mes segons la ciutat; un estudi independent, força més. Els estudis independents i algunes habitacions de residències d'estudiants poden donar dret a la *huurtoeslag* (ajuda al lloguer); la simulació de l'administració tributària neerlandesa et diu si et correspon. Ja hi vius? T'[ajudem a demanar la huurtoeslag](https://studexconsulting.eu/ca-ajuts-paisos-baixos.html). Tens la resta de despeses a la nostra [guia de costos](https://studexconsulting.eu/ca-quant-costa-estudiar-a-holanda.html).
+Una habitació en pis compartit sol costar entre 500 i 700 € al mes segons la ciutat; un estudi independent, força més. Els estudis independents i algunes habitacions de residències d'estudiants poden donar dret a la [*huurtoeslag*](https://studexconsulting.eu/ca-huurtoeslag-estudiants-holanda.html) (ajuda al lloguer); la simulació de l'administració tributària neerlandesa et diu si et correspon. Ja hi vius? T'[ajudem a demanar la huurtoeslag](https://studexconsulting.eu/ca-ajuts-paisos-baixos.html). Tens la resta de despeses a la nostra [guia de costos](https://studexconsulting.eu/ca-quant-costa-estudiar-a-holanda.html).
 
 **Vols que ho fem amb tu?**
 
@@ -2265,7 +2418,7 @@ Si treballes una mitjana de 32 hores, pots no treballar un mes per any natural s
 1. Empadrona't al teu municipi (*gemeente*) i aconsegueix el BSN.
 2. Sol·licita el DigiD, la identitat digital per als tràmits amb l'administració.
 3. Troba una feina amb contracte i nòmina (*loonstrook*) d'almenys 32 hores al mes.
-4. Contracta l'assegurança mèdica neerlandesa (*zorgverzekering*), obligatòria quan treballes, i demana la *zorgtoeslag* per pagar-la.
+4. Contracta l'assegurança mèdica neerlandesa (*zorgverzekering*), obligatòria quan treballes, i demana la [*zorgtoeslag*](https://studexconsulting.eu/ca-zorgtoeslag-estudiants-holanda.html) per pagar-la.
 5. Sol·licita el finançament a Mijn DUO amb el DigiD i puja els justificants de feina que et demanin.
 6. Comunica a DUO qualsevol canvi. Si deixes de treballar i no ho dius, hauràs de retornar el que has cobrat.
 
@@ -2538,6 +2691,79 @@ Ho tenim en compte en triar el grau amb tu, des de la primera consulta.
 
 ---
 
+# Huurtoeslag per a estudiants: et correspon per la teva habitació?
+
+> Quan pot demanar un estudiant la huurtoeslag a Holanda: habitacions, estudis i pisos compartits, què va canviar el 2026, com sol·licitar-la i el termini.
+
+- Font: https://studexconsulting.eu/ca-huurtoeslag-estudiants-holanda.html
+- Idioma: ca
+- Actualitzat: 2026-12-24
+
+La huurtoeslag és l'ajuda neerlandesa per pagar el lloguer. Està pensada per a habitatges independents, així que la majoria de les habitacions en queden fora. Aquests són els casos que sí que hi entren.
+
+Ajudes · Actualitzat el desembre de 2026 · 3 min de lectura
+
+## La resposta curta
+
+| On vius | La pots demanar? |
+| --- | --- |
+| En una habitació, amb cuina, vàter o dutxa compartits | Normalment no. |
+| En una habitació d'una residència antiga | De vegades: si l'habitació es va designar per a la huurtoeslag abans de l'1 de juliol de 1997. Mira-ho al web de la residència o pregunta-ho a l'arrendador. |
+| En un estudi propi | Sí, si és un habitatge independent i compleixes les altres condicions. |
+| En un habitatge independent sencer, amb altres estudiants | Sí, en grup. Qui consta al contracte fa una sola sol·licitud per a tot l'habitatge. |
+
+## Què és un habitatge independent
+
+Has de tenir tot això per a tu, sense compartir-ho amb altres llogaters:
+
+- sala d'estar o dormitori
+- cuina amb taulell, aigua corrent, desguàs i connexió per a una placa
+- vàter amb cisterna
+- dutxa o banyera
+- porta d'entrada que puguis tancar amb clau per dins i per fora
+
+Compartir el portal, el passadís, l'escala o l'ascensor de l'edifici no és cap problema.
+
+## Les altres condicions
+
+- Tens 18 anys o més i un contracte de lloguer.
+- Totes les persones que viuen a la casa estan empadronades en aquella adreça.
+- Pagues el lloguer i ho pots demostrar amb extractes bancaris; per tant, evita pagar en efectiu.
+- No superes els límits d'ingressos i estalvis. Els de les persones amb qui vius normalment també compten. [Consulta els límits actuals](https://www.belastingdienst.nl/wps/wcm/connect/nl/huurtoeslag/content/kan-ik-huurtoeslag-krijgen) (en neerlandès).
+- Totes les persones adultes de la casa resideixen legalment als Països Baixos. Qui no sigui de la UE, de l'EEE o de Suïssa necessita un permís de residència vàlid.
+
+## Què va canviar el 2026
+
+- Ja no hi ha un lloguer màxim. Un lloguer alt no et deixa fora, tot i que l'ajuda es calcula amb un topall.
+- Només compta el lloguer base (*kale huur*), sense despeses de servei, gas, aigua ni llum. Si pagues un preu amb tot inclòs, demana a l'arrendador que el desglossi.
+- El topall més baix per a joves s'aplica ara fins als 21 anys, no fins als 23.
+
+## Com demanar-la, pas a pas
+
+1. Empadrona't a la teva nova adreça. Apareix a Mijn toeslagen al cap d'1 a 5 dies laborables.
+2. Tingues a mà el contracte, el lloguer base i els ingressos que esperes tenir en tot l'any.
+3. Entra a [Mijn toeslagen](https://www.toeslagen.nl) amb el DigiD, tria huurtoeslag i omple la sol·licitud. Normalment veus l'import a l'instant.
+4. Espera la resposta. Sol arribar en 5 setmanes i, com a màxim, en 13. Després cobres al voltant del dia 20 de cada mes.
+
+L'ajuda comença el dia 1 del mes. Si per a aquell dia no t'has empadronat en aquella adreça, comença el mes següent. La pots demanar fins al 31 de desembre de l'any següent: per al 2026, fins al 31 de desembre de 2027.
+
+**Comprova-ho abans de signar**
+Si comptes amb la huurtoeslag per pagar el lloguer, pregunta a l'arrendador si l'habitatge és independent i si t'hi pots empadronar. Sense empadronament no hi ha huurtoeslag.
+
+## Com evitar haver-la de retornar
+
+El que cobres és una bestreta calculada amb els ingressos que has estimat, i l'import definitiu es calcula quan s'acaba l'any. Estima'ls una mica per sobre, millor que per sota, i comunica en 4 setmanes com a màxim qualsevol canvi en els ingressos o en el lloguer. Si algú ve a viure amb tu, compta des del dia 1 del mes següent al seu empadronament.
+
+Encara busques casa? Llegeix [com trobar habitació i evitar estafes](https://studexconsulting.eu/ca-allotjament-estudiants-holanda.html). I si tens una feina remunerada, mira també la [zorgtoeslag, l'ajuda per a l'assegurança mèdica](https://studexconsulting.eu/ca-zorgtoeslag-estudiants-holanda.html).
+
+Fonts: Dienst Toeslagen (en neerlandès), [estudiants en habitacions](https://www.belastingdienst.nl/wps/wcm/connect/nl/huurtoeslag/content/student-op-kamers-huurtoeslag), [quins habitatges hi donen dret](https://www.belastingdienst.nl/wps/wcm/connect/nl/huurtoeslag/content/voor-welke-woningen-huurtoeslag), [condicions](https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/toeslagen/huurtoeslag/voorwaarden/voorwaarden), [canvis el 2026](https://www.belastingdienst.nl/wps/wcm/connect/nl/huurtoeslag/content/huurtoeslag-verandert-vanaf-2026), [com sol·licitar-la](https://www.belastingdienst.nl/wps/wcm/connect/nl/huurtoeslag/content/hoe-moet-ik-huurtoeslag-aanvragen) i [terminis](https://www.belastingdienst.nl/wps/wcm/connect/nl/toeslagen/content/tot-wanneer-kan-ik-toeslag-aanvragen).
+
+**T'ajudem amb la huurtoeslag?**
+
+Ho pots fer pel teu compte, gratis. Si t'estimes més no fer-ho, ens n'ocupem nosaltres per un preu fix.
+
+---
+
 # Numerus fixus 2027: com funciona i què fer abans del 15 de gener
 
 > Què és el numerus fixus, quins graus en anglès tenen places limitades el 2027-28, com és la selecció i què cal fer abans del 15 de gener.
@@ -2650,8 +2876,8 @@ Com a estudiant de la UE pots sol·licitar a DUO un préstec per pagar la matrí
 - **Beca bàsica DUO (basisbeurs):** uns 325 € al mes el 2026 si vius fora de casa dels teus pares. Es converteix en donació si acabes els estudis en un termini de 10 anys.
 - **Beca complementària DUO (aanvullende beurs):** fins a 491 € al mes, segons els ingressos dels teus pares, amb les mateixes condicions.
 - **Préstec DUO:** a més, pots demanar un préstec amb condicions favorables per cobrir la resta de despeses.
-- **Zorgtoeslag:** fins a 129 € al mes el 2026 per pagar l'assegurança mèdica.
-- **Huurtoeslag:** sobretot en habitatges independents, amb cuina, bany i entrada propis. Les habitacions en pisos compartits normalment no hi donen dret, llevat d'algunes habitacions de residències d'estudiants que hi estan designades.
+- **[Zorgtoeslag](https://studexconsulting.eu/ca-zorgtoeslag-estudiants-holanda.html):** fins a 129 € al mes el 2026 per pagar l'assegurança mèdica.
+- **[Huurtoeslag](https://studexconsulting.eu/ca-huurtoeslag-estudiants-holanda.html):** sobretot en habitatges independents, amb cuina, bany i entrada propis. Les habitacions en pisos compartits normalment no hi donen dret, llevat d'algunes habitacions de residències d'estudiants que hi estan designades.
 
 **El requisit que gairebé ningú coneix**
 Per rebre el finançament DUO com a estudiant de la UE has de treballar als Països Baixos una mitjana d'almenys 32 hores al mes. Molts estudiants ho compleixen amb una feina de cap de setmana.
@@ -2727,6 +2953,70 @@ Foto: [FrDr](https://commons.wikimedia.org/wiki/File:Leiden_-_Rapenburg,_Academi
 **Les teves assignatures hi encaixen?**
 
 A la consulta gratuïta et diem quins graus pots demanar amb el teu Batxillerat.
+
+---
+
+# Zorgtoeslag per a estudiants: qui la pot demanar i com
+
+> Qui pot demanar la zorgtoeslag sent estudiant a Holanda: la regla de l'assegurança mèdica, com sol·licitar-la, el termini i com evitar haver-la de retornar.
+
+- Font: https://studexconsulting.eu/ca-zorgtoeslag-estudiants-holanda.html
+- Idioma: ca
+- Actualitzat: 2026-12-24
+
+La zorgtoeslag és l'ajuda del Govern neerlandès per pagar l'assegurança mèdica. Que la puguis demanar depèn sobretot d'una cosa: tenir una feina remunerada.
+
+Ajudes · Actualitzat el desembre de 2026 · 2 min de lectura
+
+## La resposta curta
+
+| La teva situació | La pots demanar? |
+| --- | --- |
+| Només estudies, sense feina remunerada | Normalment no. Continues amb l'assegurança del teu país i no pots contractar l'assegurança mèdica pública neerlandesa. |
+| Estudies i tens una feina remunerada | Sí, si no superes els límits d'ingressos i estalvis. Has de contractar l'assegurança mèdica neerlandesa. |
+| Fas pràctiques remunerades | Depèn de la teva nacionalitat, del que cobris i del contracte. [Study in NL explica les regles](https://www.studyinnl.org/plan-your-stay/health-insurance) (en anglès). |
+
+## Quina assegurança val
+
+Qualsevol assegurança bàsica (*basisverzekering*) d'una asseguradora neerlandesa. No cal cap assegurança complementària. Aquestes no valen:
+
+- una assegurança temporal per a visitants
+- una assegurança voluntària per a estudiants internacionals
+- l'assegurança del teu país, encara que tinguis la targeta sanitària europea
+
+**Deixes de treballar o marxes del país?**
+Dona de baixa l'assegurança neerlandesa i també la zorgtoeslag. Si la continues cobrant sense tenir l'assegurança, l'hauràs de retornar.
+
+## Les altres condicions
+
+- Tens 18 anys o més.
+- No superes els límits d'ingressos i estalvis, que canvien cada any. Si tens parella a efectes d'ajudes (*toeslagpartner*), els seus també compten. [Consulta els límits actuals](https://www.belastingdienst.nl/wps/wcm/connect/nl/zorgtoeslag/content/kan-ik-zorgtoeslag-krijgen) (en neerlandès).
+- Vius legalment als Països Baixos. Si no ets de la UE, de l'EEE o de Suïssa, necessites un permís de residència vàlid que doni dret a aquestes ajudes. Renova'l a temps per no perdre-les.
+
+## Com demanar-la, pas a pas
+
+1. Empadrona't al teu municipi (*gemeente*) per aconseguir el BSN i sol·licita el DigiD.
+2. Quan comencis a treballar, contracta l'assegurança mèdica neerlandesa.
+3. Entra a [Mijn toeslagen](https://www.toeslagen.nl) amb el DigiD i tria zorgtoeslag. Indica els ingressos que esperes tenir en tot l'any. Normalment veus l'import a l'instant.
+4. Espera la resposta. Sol arribar en 5 setmanes i, com a màxim, en 13.
+5. Els diners arriben al voltant del dia 20 de cada mes. Els mesos endarrerits es paguen de cop.
+
+La pots demanar fins al 31 de desembre de l'any següent. Per al 2026, fins al 31 de desembre de 2027.
+
+## Com evitar haver-la de retornar
+
+El que cobres cada mes és una bestreta calculada amb els ingressos que has estimat. Quan s'acaba l'any, l'import definitiu es calcula amb el que has guanyat de debò. Per evitar ensurts:
+
+- Estima els ingressos una mica per sobre, millor que per sota.
+- Comunica els canvis de seguida i, com a màxim, en 4 setmanes: una feina nova, més hores o un augment de sou.
+
+Si llogues un estudi o un altre habitatge independent, mira també la [huurtoeslag, l'ajuda al lloguer](https://studexconsulting.eu/ca-huurtoeslag-estudiants-holanda.html). I si ets de la UE i treballes 32 hores al mes, pot ser que et correspongui la [beca DUO](https://studexconsulting.eu/ca-beca-duo-holanda.html).
+
+Fonts: Dienst Toeslagen (en neerlandès), [zorgtoeslag per a estudiants internacionals](https://www.belastingdienst.nl/wps/wcm/connect/nl/zorgtoeslag/content/Zorgtoeslag-buitenlandse-student), [quina assegurança val](https://www.belastingdienst.nl/wps/wcm/connect/nl/zorgtoeslag/content/voor-welke-zorgverzekering-zorgtoeslag), [altres nacionalitats](https://www.belastingdienst.nl/wps/wcm/connect/nl/zorgtoeslag/content/zorgtoeslag-andere-nationaliteit), [com sol·licitar-la](https://www.belastingdienst.nl/wps/wcm/connect/nl/zorgtoeslag/content/hoe-moet-ik-zorgtoeslag-aanvragen), [terminis](https://www.belastingdienst.nl/wps/wcm/connect/nl/toeslagen/content/tot-wanneer-kan-ik-toeslag-aanvragen) i [com evitar devolucions](https://www.belastingdienst.nl/wps/wcm/connect/nl/toeslag-terugbetalen/content/hoe-voorkom-ik-dat-ik-moet-terugbetalen); Study in NL, [assegurança mèdica](https://www.studyinnl.org/plan-your-stay/health-insurance) (en anglès).
+
+**T'ajudem amb la zorgtoeslag?**
+
+Ho pots fer pel teu compte, gratis. Si t'estimes més no fer-ho, ens n'ocupem nosaltres per un preu fix.
 
 ---
 
@@ -2843,12 +3133,12 @@ Both are Dutch government allowances: one for your health insurance, one for you
 
   €45
 
-  Helps pay for Dutch health insurance, which is compulsory as soon as you have a job.
+  Helps pay for Dutch health insurance, which is compulsory as soon as you have a job. [Who can get it](https://studexconsulting.eu/en-zorgtoeslag-students-netherlands.html)
 - ### Huurtoeslag
 
   €45
 
-  Helps pay the rent, usually for a studio or flat with its own front door, kitchen and bathroom.
+  Helps pay the rent, usually for a studio or flat with its own front door, kitchen and bathroom. [Which homes qualify](https://studexconsulting.eu/en-huurtoeslag-students-netherlands.html)
 - ### Both together
 
   €75
@@ -3212,11 +3502,11 @@ Yes, for free, at [toeslagen.nl](https://www.toeslagen.nl) and [duo.nl](https://
 
 ### Can international students get zorgtoeslag?
 
-Yes, if you have Dutch health insurance and your income and savings are within the limits. That insurance is compulsory as soon as you have a paid job here. If you only study, you usually stay insured in your own country and can't get it.
+Yes, if you have Dutch health insurance and your income and savings are within the limits. That insurance is compulsory as soon as you have a paid job here. If you only study, you usually stay insured in your own country and can't get it. Our [zorgtoeslag guide](https://studexconsulting.eu/en-zorgtoeslag-students-netherlands.html) covers each case.
 
 ### Can I get huurtoeslag for a student room?
 
-Usually not if you share the kitchen, toilet or shower. Some rooms in older student buildings do qualify: ask your landlord. And if you rent a whole self-contained home with other students, you can apply together.
+Usually not if you share the kitchen, toilet or shower. Some rooms in older student buildings do qualify: ask your landlord. And if you rent a whole self-contained home with other students, you can apply together. See [which homes qualify](https://studexconsulting.eu/en-huurtoeslag-students-netherlands.html).
 
 ### Is there a maximum rent for huurtoeslag?
 
@@ -3505,6 +3795,14 @@ What we wish we'd known before applying, written by students who have been throu
   DUO student finance for Spanish students, step by step:
   Who can get it, how much you receive and how to meet the 32-hour work rule.
   3 min read](https://studexconsulting.eu/en-duo-student-finance-netherlands.html)
+- [Funding:
+  Zorgtoeslag for international students: who can get it:
+  Why a paid job makes the difference, which insurance counts and how to apply.
+  2 min read](https://studexconsulting.eu/en-zorgtoeslag-students-netherlands.html)
+- [Funding:
+  Huurtoeslag: can you get it for your room?:
+  Rooms, studios and shared homes: which ones qualify, and what changed in 2026.
+  3 min read](https://studexconsulting.eu/en-huurtoeslag-students-netherlands.html)
 - [Checklist:
   Studielink 2027 checklist:
   Documents, steps and dates to apply for September 2027, on one printable page.
@@ -3567,8 +3865,8 @@ As an EU student you can apply to DUO for a loan to cover your tuition fee (*col
 - **DUO basic grant (basisbeurs):** about €325 a month in 2026 if you don't live with your parents. It becomes a gift if you graduate within 10 years.
 - **DUO supplementary grant (aanvullende beurs):** up to €491 a month, depending on your parents' income, on the same terms.
 - **DUO loan:** you can also borrow on favourable terms to cover your remaining costs.
-- **Zorgtoeslag:** up to €129 a month in 2026 towards your health insurance.
-- **Huurtoeslag:** mainly for self-contained housing with its own kitchen, bathroom and front door. Rooms in shared houses usually don't qualify, except some rooms in student residences that are designated for it.
+- **[Zorgtoeslag](https://studexconsulting.eu/en-zorgtoeslag-students-netherlands.html):** up to €129 a month in 2026 towards your health insurance.
+- **[Huurtoeslag](https://studexconsulting.eu/en-huurtoeslag-students-netherlands.html):** mainly for self-contained housing with its own kitchen, bathroom and front door. Rooms in shared houses usually don't qualify, except some rooms in student residences that are designated for it.
 
 **The requirement few people know about**
 To receive DUO student finance as an EU student, you need to work in the Netherlands for an average of at least 32 hours a month. Many students meet it with a weekend job.
@@ -3626,7 +3924,7 @@ If you average 32 hours, you can skip one month per calendar year without losing
 1. Register with your municipality (*gemeente*) and get your BSN.
 2. Apply for DigiD, your digital ID for dealing with the government.
 3. Find a job with a contract and payslip (*loonstrook*) of at least 32 hours a month.
-4. Take out Dutch health insurance (*zorgverzekering*), compulsory once you work, and apply for *zorgtoeslag* to help pay for it.
+4. Take out Dutch health insurance (*zorgverzekering*), compulsory once you work, and apply for [*zorgtoeslag*](https://studexconsulting.eu/en-zorgtoeslag-students-netherlands.html) to help pay for it.
 5. Apply in Mijn DUO with your DigiD and upload the proof of work they ask for.
 6. Tell DUO about any change. If you stop working and don't report it, you'll have to pay back what you received.
 
@@ -3710,6 +4008,79 @@ Photo: [Kleon3](https://commons.wikimedia.org/wiki/File:Maastricht,_Maas,_Sint-S
 **Planning to go back to Spain?**
 
 We take it into account when choosing a degree with you, from the first call.
+
+---
+
+# Huurtoeslag for students: can you get it for your room?
+
+> When a student can get huurtoeslag in the Netherlands: rooms, studios and shared homes, what changed in 2026, how to apply and the deadline.
+
+- Source: https://studexconsulting.eu/en-huurtoeslag-students-netherlands.html
+- Language: en
+- Updated: 2026-12-24
+
+Huurtoeslag is the Dutch rent allowance. It's meant for self-contained homes, so most student rooms are left out. These are the cases that qualify.
+
+Funding · Updated December 2026 · 3 min read
+
+## The short answer
+
+| Where you live | Can you get it? |
+| --- | --- |
+| A room with a shared kitchen, toilet or shower | Usually not. |
+| A room in an older student building | Sometimes: if the room was designated for huurtoeslag before 1 July 1997. Check the housing provider's website or ask your landlord. |
+| Your own studio | Yes, if it's self-contained and you meet the other conditions. |
+| A whole self-contained home shared with other students | Yes, together. The person on the contract makes one application for the whole home. |
+
+## What counts as a self-contained home
+
+You need all of this for yourself, without sharing it with other tenants:
+
+- a living room or bedroom
+- a kitchen with a worktop, running water, a drain and a connection for a cooker
+- a flushing toilet
+- a shower or bath
+- a front door you can lock from the inside and the outside
+
+Sharing the building's entrance, hallway, stairs or lift is fine.
+
+## The other conditions
+
+- You're 18 or over and have a tenancy agreement.
+- Everyone who lives there is registered with the municipality at that address.
+- You pay the rent and can prove it with bank statements, so avoid paying in cash.
+- Your income and savings are within the limits. Your housemates' usually count too. [See the current limits](https://www.belastingdienst.nl/wps/wcm/connect/nl/huurtoeslag/content/kan-ik-huurtoeslag-krijgen) (in Dutch).
+- Every adult in the home lives in the Netherlands legally. Anyone from outside the EU, EEA or Switzerland needs a valid residence permit.
+
+## What changed in 2026
+
+- There's no maximum rent any more. A high rent no longer rules you out, although the allowance is worked out with a capped rent.
+- Only the basic rent (*kale huur*) counts, without service costs, gas, water or electricity. If you pay one all-in price, ask your landlord to split it.
+- The lower cap for young people now applies until you turn 21, not 23.
+
+## How to apply, step by step
+
+1. Register with your municipality at your new address. It appears in Mijn toeslagen after 1 to 5 working days.
+2. Have your contract, your basic rent and the income you expect for the whole year at hand.
+3. Log in to [Mijn toeslagen](https://www.toeslagen.nl) with your DigiD, choose huurtoeslag and fill in the application. You usually see the amount straight away.
+4. Wait for the decision. It usually arrives within 5 weeks, and within 13 at the latest. After that you are paid around the 20th of each month.
+
+Huurtoeslag starts on the 1st of the month. If you aren't registered at the address by then, it starts the following month. You can apply until 31 December of the following year: for 2026, until 31 December 2027.
+
+**Check before you sign**
+If you're counting on huurtoeslag to pay the rent, ask the landlord whether the home is self-contained and whether you can register there. Without registration there's no huurtoeslag.
+
+## How to avoid paying it back
+
+What you receive is an advance, based on the income you estimated. The final amount is worked out when the year is over. Estimate your income a little high rather than too low, and report any change in your income or rent within 4 weeks. A new housemate counts from the 1st of the month after they register.
+
+Still looking for somewhere to live? Read [how to find a room and avoid scams](https://studexconsulting.eu/en-student-housing-netherlands.html). And if you have a paid job, look at [zorgtoeslag, the healthcare allowance](https://studexconsulting.eu/en-zorgtoeslag-students-netherlands.html), too.
+
+Sources: Dienst Toeslagen (in Dutch), [students in rooms](https://www.belastingdienst.nl/wps/wcm/connect/nl/huurtoeslag/content/student-op-kamers-huurtoeslag), [which homes qualify](https://www.belastingdienst.nl/wps/wcm/connect/nl/huurtoeslag/content/voor-welke-woningen-huurtoeslag), [conditions](https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/toeslagen/huurtoeslag/voorwaarden/voorwaarden), [changes in 2026](https://www.belastingdienst.nl/wps/wcm/connect/nl/huurtoeslag/content/huurtoeslag-verandert-vanaf-2026), [how to apply](https://www.belastingdienst.nl/wps/wcm/connect/nl/huurtoeslag/content/hoe-moet-ik-huurtoeslag-aanvragen) and [deadlines](https://www.belastingdienst.nl/wps/wcm/connect/nl/toeslagen/content/tot-wanneer-kan-ik-toeslag-aanvragen).
+
+**Want help with your huurtoeslag?**
+
+You can do this yourself for free. If you'd rather not, we'll do it for a fixed price.
 
 ---
 
@@ -3955,7 +4326,7 @@ Ask for a video call from the room, check that the address exists and the advert
 
 ## What it costs
 
-A room in a shared house usually costs €500–700 a month depending on the city; a self-contained studio, a good deal more. Self-contained studios and some rooms in student residences can qualify for *huurtoeslag* (rent benefit); the Dutch tax authority's online check tells you whether you're eligible. Already living there? We can [help you apply for huurtoeslag](https://studexconsulting.eu/en-already-in-the-netherlands.html). See the rest of the costs in our [cost guide](https://studexconsulting.eu/en-cost-of-studying-in-netherlands.html).
+A room in a shared house usually costs €500–700 a month depending on the city; a self-contained studio, a good deal more. Self-contained studios and some rooms in student residences can qualify for [*huurtoeslag*](https://studexconsulting.eu/en-huurtoeslag-students-netherlands.html) (rent benefit); the Dutch tax authority's online check tells you whether you're eligible. Already living there? We can [help you apply for huurtoeslag](https://studexconsulting.eu/en-already-in-the-netherlands.html). See the rest of the costs in our [cost guide](https://studexconsulting.eu/en-cost-of-studying-in-netherlands.html).
 
 **Want us to do this with you?**
 
@@ -4093,3 +4464,67 @@ List checked on 23 December 2026 on each university's own pages, with the names 
 ## Not sure which one suits you?
 
 We help you choose based on your profile, the degree you want and your budget. The first consultation is free.
+
+---
+
+# Zorgtoeslag for international students: who can get it and how to apply
+
+> Who can get zorgtoeslag as an international student in the Netherlands: the health insurance rule, how to apply, the deadline and how to avoid paying it back.
+
+- Source: https://studexconsulting.eu/en-zorgtoeslag-students-netherlands.html
+- Language: en
+- Updated: 2026-12-24
+
+Zorgtoeslag is the Dutch healthcare allowance: money from the government to help pay for Dutch health insurance. Whether you can get it depends mostly on one thing: having a paid job.
+
+Funding · Updated December 2026 · 2 min read
+
+## The short answer
+
+| Your situation | Can you get it? |
+| --- | --- |
+| You only study, with no paid job | Usually not. You stay insured in your own country and can't take out Dutch public health insurance. |
+| You study and have a paid job | Yes, if your income and savings are within the limits. You have to take out Dutch health insurance. |
+| You do a paid internship | It depends on your nationality, your pay and your contract. [Study in NL explains the rules](https://www.studyinnl.org/plan-your-stay/health-insurance). |
+
+## Which insurance counts
+
+Any basic policy (*basisverzekering*) from a Dutch health insurer. You don't need supplementary cover. These don't count:
+
+- temporary insurance for visitors
+- voluntary insurance for international students
+- insurance in your own country, even if you have a European Health Insurance Card
+
+**Stopping work or leaving the Netherlands?**
+Cancel your Dutch insurance and your zorgtoeslag too. If you keep receiving it without the insurance, you'll have to pay it back.
+
+## The other conditions
+
+- You're 18 or over.
+- Your income and savings are within the limits, which change every year. If you have an allowance partner (*toeslagpartner*), theirs count too. [See the current limits](https://www.belastingdienst.nl/wps/wcm/connect/nl/zorgtoeslag/content/kan-ik-zorgtoeslag-krijgen) (in Dutch).
+- You live in the Netherlands legally. If you're from outside the EU, EEA or Switzerland, you need a valid residence permit that gives you the right to allowances. Renew it on time so you don't lose them.
+
+## How to apply, step by step
+
+1. Register with your municipality (*gemeente*) to get your BSN, and apply for a DigiD.
+2. When you start working, take out Dutch health insurance.
+3. Log in to [Mijn toeslagen](https://www.toeslagen.nl) with your DigiD and choose zorgtoeslag. Enter the income you expect for the whole year. You usually see the amount straight away.
+4. Wait for the decision. It usually arrives within 5 weeks, and within 13 at the latest.
+5. The money arrives around the 20th of each month. Any months you were already owed are paid in one go.
+
+You can apply until 31 December of the following year. For 2026, that means until 31 December 2027.
+
+## How to avoid paying it back
+
+What you receive each month is an advance, based on the income you estimated. When the year is over, the final amount is worked out from what you really earned. To avoid a bill:
+
+- Estimate your income a little high rather than too low.
+- Report changes straight away, and within 4 weeks at the latest: a new job, more hours or a pay rise.
+
+If you rent a studio or another self-contained home, look at [huurtoeslag, the rent allowance](https://studexconsulting.eu/en-huurtoeslag-students-netherlands.html), as well. And if you're an EU student working 32 hours a month, you may qualify for [DUO student finance](https://studexconsulting.eu/en-duo-student-finance-netherlands.html).
+
+Sources: Dienst Toeslagen (in Dutch), [zorgtoeslag for international students](https://www.belastingdienst.nl/wps/wcm/connect/nl/zorgtoeslag/content/Zorgtoeslag-buitenlandse-student), [which insurance counts](https://www.belastingdienst.nl/wps/wcm/connect/nl/zorgtoeslag/content/voor-welke-zorgverzekering-zorgtoeslag), [other nationalities](https://www.belastingdienst.nl/wps/wcm/connect/nl/zorgtoeslag/content/zorgtoeslag-andere-nationaliteit), [how to apply](https://www.belastingdienst.nl/wps/wcm/connect/nl/zorgtoeslag/content/hoe-moet-ik-zorgtoeslag-aanvragen), [deadlines](https://www.belastingdienst.nl/wps/wcm/connect/nl/toeslagen/content/tot-wanneer-kan-ik-toeslag-aanvragen) and [how to avoid paying back](https://www.belastingdienst.nl/wps/wcm/connect/nl/toeslag-terugbetalen/content/hoe-voorkom-ik-dat-ik-moet-terugbetalen); Study in NL, [health insurance](https://www.studyinnl.org/plan-your-stay/health-insurance).
+
+**Want help with your zorgtoeslag?**
+
+You can do this yourself for free. If you'd rather not, we'll do it for a fixed price.

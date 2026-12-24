@@ -86,11 +86,11 @@ Sí, gratis, a [toeslagen.nl](https://www.toeslagen.nl) i [duo.nl](https://duo.n
 
 ### Un estudiant internacional pot demanar la zorgtoeslag?
 
-Sí, si tens assegurança mèdica neerlandesa i no superes els límits d'ingressos i estalvis. Aquesta assegurança és obligatòria tan bon punt tens una feina remunerada als Països Baixos. Si només estudies, normalment continues amb l'assegurança del teu país i no et correspon.
+Sí, si tens assegurança mèdica neerlandesa i no superes els límits d'ingressos i estalvis. Aquesta assegurança és obligatòria tan bon punt tens una feina remunerada als Països Baixos. Si només estudies, normalment continues amb l'assegurança del teu país i no et correspon. A la nostra [guia de la zorgtoeslag](https://studexconsulting.eu/ca-zorgtoeslag-estudiants-holanda.html) tens cada cas.
 
 ### Puc demanar la huurtoeslag si visc en una habitació?
 
-Normalment no, si comparteixes cuina, vàter o dutxa. Algunes habitacions de residències antigues sí que hi donen dret: pregunta-ho a l'arrendador. I si llogueu entre uns quants un habitatge independent sencer, la podeu demanar junts.
+Normalment no, si comparteixes cuina, vàter o dutxa. Algunes habitacions de residències antigues sí que hi donen dret: pregunta-ho a l'arrendador. I si llogueu entre uns quants un habitatge independent sencer, la podeu demanar junts. Mira [quins habitatges hi donen dret](https://studexconsulting.eu/ca-huurtoeslag-estudiants-holanda.html).
 
 ### Hi ha un lloguer màxim per a la huurtoeslag?
 

@@ -48,7 +48,7 @@ Demana una videotrucada des de l'habitació, comprova que l'adreça existeix i q
 
 ## Quant costa
 
-Una habitació en pis compartit sol costar entre 500 i 700 € al mes segons la ciutat; un estudi independent, força més. Els estudis independents i algunes habitacions de residències d'estudiants poden donar dret a la *huurtoeslag* (ajuda al lloguer); la simulació de l'administració tributària neerlandesa et diu si et correspon. Ja hi vius? T'[ajudem a demanar la huurtoeslag](https://studexconsulting.eu/ca-ajuts-paisos-baixos.html). Tens la resta de despeses a la nostra [guia de costos](https://studexconsulting.eu/ca-quant-costa-estudiar-a-holanda.html).
+Una habitació en pis compartit sol costar entre 500 i 700 € al mes segons la ciutat; un estudi independent, força més. Els estudis independents i algunes habitacions de residències d'estudiants poden donar dret a la [*huurtoeslag*](https://studexconsulting.eu/ca-huurtoeslag-estudiants-holanda.html) (ajuda al lloguer); la simulació de l'administració tributària neerlandesa et diu si et correspon. Ja hi vius? T'[ajudem a demanar la huurtoeslag](https://studexconsulting.eu/ca-ajuts-paisos-baixos.html). Tens la resta de despeses a la nostra [guia de costos](https://studexconsulting.eu/ca-quant-costa-estudiar-a-holanda.html).
 
 **Vols que ho fem amb tu?**
 

@@ -27,6 +27,14 @@ El que ens hauria agradat saber abans de demanar plaça, escrit per estudiants q
   La beca DUO per a estudiants espanyols, pas a pas:
   Qui la pot demanar, quant es cobra i com complir les 32 hores de feina.
   3 min de lectura](https://studexconsulting.eu/ca-beca-duo-holanda.html)
+- [Ajudes:
+  Zorgtoeslag per a estudiants: qui la pot demanar:
+  Per què el que compta és tenir feina, quina assegurança val i com sol·licitar-la.
+  2 min de lectura](https://studexconsulting.eu/ca-zorgtoeslag-estudiants-holanda.html)
+- [Ajudes:
+  Huurtoeslag: et correspon per la teva habitació?:
+  Habitacions, estudis i pisos compartits: quins hi donen dret i què va canviar el 2026.
+  3 min de lectura](https://studexconsulting.eu/ca-huurtoeslag-estudiants-holanda.html)
 - [Checklist:
   Checklist de Studielink 2027:
   Documents, passos i dates per demanar plaça el setembre de 2027, en una pàgina imprimible.

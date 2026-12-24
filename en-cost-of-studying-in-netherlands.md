@@ -35,8 +35,8 @@ As an EU student you can apply to DUO for a loan to cover your tuition fee (*col
 - **DUO basic grant (basisbeurs):** about €325 a month in 2026 if you don't live with your parents. It becomes a gift if you graduate within 10 years.
 - **DUO supplementary grant (aanvullende beurs):** up to €491 a month, depending on your parents' income, on the same terms.
 - **DUO loan:** you can also borrow on favourable terms to cover your remaining costs.
-- **Zorgtoeslag:** up to €129 a month in 2026 towards your health insurance.
-- **Huurtoeslag:** mainly for self-contained housing with its own kitchen, bathroom and front door. Rooms in shared houses usually don't qualify, except some rooms in student residences that are designated for it.
+- **[Zorgtoeslag](https://studexconsulting.eu/en-zorgtoeslag-students-netherlands.html):** up to €129 a month in 2026 towards your health insurance.
+- **[Huurtoeslag](https://studexconsulting.eu/en-huurtoeslag-students-netherlands.html):** mainly for self-contained housing with its own kitchen, bathroom and front door. Rooms in shared houses usually don't qualify, except some rooms in student residences that are designated for it.
 
 **The requirement few people know about**
 To receive DUO student finance as an EU student, you need to work in the Netherlands for an average of at least 32 hours a month. Many students meet it with a weekend job.

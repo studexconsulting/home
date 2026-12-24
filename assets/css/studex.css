@@ -1098,7 +1098,7 @@ html:not(.js) .finder-form, html:not(.js) .study-ask { display: none; }
 .fees p { grid-column: 1 / -1; max-width: none; margin-top: 6px; font-size: .97rem; }
 .fees .is-best :is(h3, .fee) { color: var(--sky); }
 .cta-band .fees-more { margin-top: 18px; font-size: .97rem; }
-.fees-more a { color: var(--white); white-space: nowrap; }
+.fees a, .fees-more a { color: var(--white); white-space: nowrap; }
 @media (min-width: 961px) {
   .cta-band--already { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); }
 }

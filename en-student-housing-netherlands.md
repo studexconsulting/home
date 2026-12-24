@@ -48,7 +48,7 @@ Ask for a video call from the room, check that the address exists and the advert
 
 ## What it costs
 
-A room in a shared house usually costs €500–700 a month depending on the city; a self-contained studio, a good deal more. Self-contained studios and some rooms in student residences can qualify for *huurtoeslag* (rent benefit); the Dutch tax authority's online check tells you whether you're eligible. Already living there? We can [help you apply for huurtoeslag](https://studexconsulting.eu/en-already-in-the-netherlands.html). See the rest of the costs in our [cost guide](https://studexconsulting.eu/en-cost-of-studying-in-netherlands.html).
+A room in a shared house usually costs €500–700 a month depending on the city; a self-contained studio, a good deal more. Self-contained studios and some rooms in student residences can qualify for [*huurtoeslag*](https://studexconsulting.eu/en-huurtoeslag-students-netherlands.html) (rent benefit); the Dutch tax authority's online check tells you whether you're eligible. Already living there? We can [help you apply for huurtoeslag](https://studexconsulting.eu/en-already-in-the-netherlands.html). See the rest of the costs in our [cost guide](https://studexconsulting.eu/en-cost-of-studying-in-netherlands.html).
 
 **Want us to do this with you?**
 

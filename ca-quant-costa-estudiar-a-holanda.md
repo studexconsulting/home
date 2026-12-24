@@ -35,8 +35,8 @@ Com a estudiant de la UE pots sol·licitar a DUO un préstec per pagar la matrí
 - **Beca bàsica DUO (basisbeurs):** uns 325 € al mes el 2026 si vius fora de casa dels teus pares. Es converteix en donació si acabes els estudis en un termini de 10 anys.
 - **Beca complementària DUO (aanvullende beurs):** fins a 491 € al mes, segons els ingressos dels teus pares, amb les mateixes condicions.
 - **Préstec DUO:** a més, pots demanar un préstec amb condicions favorables per cobrir la resta de despeses.
-- **Zorgtoeslag:** fins a 129 € al mes el 2026 per pagar l'assegurança mèdica.
-- **Huurtoeslag:** sobretot en habitatges independents, amb cuina, bany i entrada propis. Les habitacions en pisos compartits normalment no hi donen dret, llevat d'algunes habitacions de residències d'estudiants que hi estan designades.
+- **[Zorgtoeslag](https://studexconsulting.eu/ca-zorgtoeslag-estudiants-holanda.html):** fins a 129 € al mes el 2026 per pagar l'assegurança mèdica.
+- **[Huurtoeslag](https://studexconsulting.eu/ca-huurtoeslag-estudiants-holanda.html):** sobretot en habitatges independents, amb cuina, bany i entrada propis. Les habitacions en pisos compartits normalment no hi donen dret, llevat d'algunes habitacions de residències d'estudiants que hi estan designades.
 
 **El requisit que gairebé ningú coneix**
 Per rebre el finançament DUO com a estudiant de la UE has de treballar als Països Baixos una mitjana d'almenys 32 hores al mes. Molts estudiants ho compleixen amb una feina de cap de setmana.

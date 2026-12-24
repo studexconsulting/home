@@ -86,11 +86,11 @@ Sí, gratis, en [toeslagen.nl](https://www.toeslagen.nl) y [duo.nl](https://duo.
 
 ### ¿Un estudiante internacional puede pedir la zorgtoeslag?
 
-Sí, si tienes seguro médico neerlandés y no superas los límites de ingresos y ahorros. Ese seguro es obligatorio en cuanto tienes un trabajo remunerado en los Países Bajos. Si solo estudias, normalmente sigues con el seguro de tu país y no te corresponde.
+Sí, si tienes seguro médico neerlandés y no superas los límites de ingresos y ahorros. Ese seguro es obligatorio en cuanto tienes un trabajo remunerado en los Países Bajos. Si solo estudias, normalmente sigues con el seguro de tu país y no te corresponde. En nuestra [guía de la zorgtoeslag](https://studexconsulting.eu/zorgtoeslag-estudiantes-holanda.html) tienes cada caso.
 
 ### ¿Puedo pedir la huurtoeslag si vivo en una habitación?
 
-Normalmente no, si compartes cocina, inodoro o ducha. Algunas habitaciones de residencias antiguas sí dan derecho: pregunta a tu casero. Y si alquiláis entre varios una vivienda independiente entera, podéis pedirla juntos.
+Normalmente no, si compartes cocina, inodoro o ducha. Algunas habitaciones de residencias antiguas sí dan derecho: pregunta a tu casero. Y si alquiláis entre varios una vivienda independiente entera, podéis pedirla juntos. Mira [qué viviendas dan derecho](https://studexconsulting.eu/huurtoeslag-estudiantes-holanda.html).
 
 ### ¿Hay un alquiler máximo para la huurtoeslag?
 

@@ -435,4 +435,66 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://studexconsulting.eu/en-already-in-the-netherlands.html" />
   </url>
 
+  <!-- GUIES DELS AJUTS / GUÍAS DE LAS AYUDAS / ALLOWANCE GUIDES -->
+  <url>
+    <loc>https://studexconsulting.eu/en-zorgtoeslag-students-netherlands.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studexconsulting.eu/zorgtoeslag-estudiantes-holanda.html" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://studexconsulting.eu/ca-zorgtoeslag-estudiants-holanda.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://studexconsulting.eu/en-zorgtoeslag-students-netherlands.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studexconsulting.eu/en-zorgtoeslag-students-netherlands.html" />
+  </url>
+  <url>
+    <loc>https://studexconsulting.eu/zorgtoeslag-estudiantes-holanda.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studexconsulting.eu/zorgtoeslag-estudiantes-holanda.html" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://studexconsulting.eu/ca-zorgtoeslag-estudiants-holanda.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://studexconsulting.eu/en-zorgtoeslag-students-netherlands.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studexconsulting.eu/en-zorgtoeslag-students-netherlands.html" />
+  </url>
+  <url>
+    <loc>https://studexconsulting.eu/ca-zorgtoeslag-estudiants-holanda.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studexconsulting.eu/zorgtoeslag-estudiantes-holanda.html" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://studexconsulting.eu/ca-zorgtoeslag-estudiants-holanda.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://studexconsulting.eu/en-zorgtoeslag-students-netherlands.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studexconsulting.eu/en-zorgtoeslag-students-netherlands.html" />
+  </url>
+  <url>
+    <loc>https://studexconsulting.eu/en-huurtoeslag-students-netherlands.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studexconsulting.eu/huurtoeslag-estudiantes-holanda.html" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://studexconsulting.eu/ca-huurtoeslag-estudiants-holanda.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://studexconsulting.eu/en-huurtoeslag-students-netherlands.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studexconsulting.eu/en-huurtoeslag-students-netherlands.html" />
+  </url>
+  <url>
+    <loc>https://studexconsulting.eu/huurtoeslag-estudiantes-holanda.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studexconsulting.eu/huurtoeslag-estudiantes-holanda.html" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://studexconsulting.eu/ca-huurtoeslag-estudiants-holanda.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://studexconsulting.eu/en-huurtoeslag-students-netherlands.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studexconsulting.eu/en-huurtoeslag-students-netherlands.html" />
+  </url>
+  <url>
+    <loc>https://studexconsulting.eu/ca-huurtoeslag-estudiants-holanda.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studexconsulting.eu/huurtoeslag-estudiantes-holanda.html" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://studexconsulting.eu/ca-huurtoeslag-estudiants-holanda.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://studexconsulting.eu/en-huurtoeslag-students-netherlands.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studexconsulting.eu/en-huurtoeslag-students-netherlands.html" />
+  </url>
+
 </urlset>

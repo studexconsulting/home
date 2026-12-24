@@ -48,7 +48,7 @@ Pide una videollamada desde la habitación, comprueba que la dirección existe y
 
 ## Cuánto cuesta
 
-Una habitación en piso compartido suele costar entre 500 y 700 € al mes según la ciudad; un estudio independiente, bastante más. Los estudios independientes y algunas habitaciones de residencias de estudiantes pueden dar derecho a la *huurtoeslag* (ayuda al alquiler); la simulación de la administración tributaria neerlandesa te dice si te corresponde. ¿Ya vives allí? Te [ayudamos a pedir la huurtoeslag](https://studexconsulting.eu/ayudas-paises-bajos.html). Tienes el resto de gastos en nuestra [guía de costes](https://studexconsulting.eu/cuanto-cuesta-estudiar-en-holanda.html).
+Una habitación en piso compartido suele costar entre 500 y 700 € al mes según la ciudad; un estudio independiente, bastante más. Los estudios independientes y algunas habitaciones de residencias de estudiantes pueden dar derecho a la [*huurtoeslag*](https://studexconsulting.eu/huurtoeslag-estudiantes-holanda.html) (ayuda al alquiler); la simulación de la administración tributaria neerlandesa te dice si te corresponde. ¿Ya vives allí? Te [ayudamos a pedir la huurtoeslag](https://studexconsulting.eu/ayudas-paises-bajos.html). Tienes el resto de gastos en nuestra [guía de costes](https://studexconsulting.eu/cuanto-cuesta-estudiar-en-holanda.html).
 
 **¿Quieres que lo hagamos contigo?**
 

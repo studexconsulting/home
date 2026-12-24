@@ -86,11 +86,11 @@ Yes, for free, at [toeslagen.nl](https://www.toeslagen.nl) and [duo.nl](https://
 
 ### Can international students get zorgtoeslag?
 
-Yes, if you have Dutch health insurance and your income and savings are within the limits. That insurance is compulsory as soon as you have a paid job here. If you only study, you usually stay insured in your own country and can't get it.
+Yes, if you have Dutch health insurance and your income and savings are within the limits. That insurance is compulsory as soon as you have a paid job here. If you only study, you usually stay insured in your own country and can't get it. Our [zorgtoeslag guide](https://studexconsulting.eu/en-zorgtoeslag-students-netherlands.html) covers each case.
 
 ### Can I get huurtoeslag for a student room?
 
-Usually not if you share the kitchen, toilet or shower. Some rooms in older student buildings do qualify: ask your landlord. And if you rent a whole self-contained home with other students, you can apply together.
+Usually not if you share the kitchen, toilet or shower. Some rooms in older student buildings do qualify: ask your landlord. And if you rent a whole self-contained home with other students, you can apply together. See [which homes qualify](https://studexconsulting.eu/en-huurtoeslag-students-netherlands.html).
 
 ### Is there a maximum rent for huurtoeslag?
 

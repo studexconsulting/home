@@ -35,8 +35,8 @@ Como estudiante de la UE puedes solicitar a DUO un préstamo para pagar la matr�
 - **Beca básica DUO (basisbeurs):** unos 325 € al mes en 2026 si vives fuera de casa de tus padres. Se convierte en donación si terminas los estudios en un plazo de 10 años.
 - **Beca complementaria DUO (aanvullende beurs):** hasta 491 € al mes, según los ingresos de tus padres, con las mismas condiciones.
 - **Préstamo DUO:** puedes pedir además un préstamo con condiciones favorables para cubrir el resto de gastos.
-- **Zorgtoeslag:** hasta 129 € al mes en 2026 para pagar el seguro médico.
-- **Huurtoeslag:** sobre todo en viviendas independientes, con cocina, baño y entrada propios. Las habitaciones en pisos compartidos normalmente no dan derecho, salvo algunas habitaciones de residencias de estudiantes que están designadas para ello.
+- **[Zorgtoeslag](https://studexconsulting.eu/zorgtoeslag-estudiantes-holanda.html):** hasta 129 € al mes en 2026 para pagar el seguro médico.
+- **[Huurtoeslag](https://studexconsulting.eu/huurtoeslag-estudiantes-holanda.html):** sobre todo en viviendas independientes, con cocina, baño y entrada propios. Las habitaciones en pisos compartidos normalmente no dan derecho, salvo algunas habitaciones de residencias de estudiantes que están designadas para ello.
 
 **El requisito que casi nadie conoce**
 Para recibir la financiación DUO como estudiante de la UE tienes que trabajar en los Países Bajos una media de al menos 32 horas al mes. Muchos estudiantes lo cumplen con un trabajo de fin de semana.

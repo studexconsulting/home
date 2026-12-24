@@ -27,6 +27,14 @@ Lo que nos habría gustado saber antes de pedir plaza, escrito por estudiantes q
   La beca DUO para estudiantes españoles, paso a paso:
   Quién puede pedirla, cuánto se cobra y cómo cumplir las 32 horas de trabajo.
   3 min de lectura](https://studexconsulting.eu/beca-duo-holanda.html)
+- [Ayudas:
+  Zorgtoeslag para estudiantes: quién puede pedirla:
+  Por qué lo que cuenta es tener trabajo, qué seguro vale y cómo solicitarla.
+  2 min de lectura](https://studexconsulting.eu/zorgtoeslag-estudiantes-holanda.html)
+- [Ayudas:
+  Huurtoeslag: ¿te corresponde por tu habitación?:
+  Habitaciones, estudios y pisos compartidos: cuáles dan derecho y qué cambió en 2026.
+  3 min de lectura](https://studexconsulting.eu/huurtoeslag-estudiantes-holanda.html)
 - [Checklist:
   Checklist de Studielink 2027:
   Documentos, pasos y fechas para pedir plaza en septiembre de 2027, en una página imprimible.

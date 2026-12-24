@@ -111,12 +111,12 @@ Són dos ajuts del Govern neerlandès: un per a l'assegurança mèdica i un altr
 
   45 €
 
-  Ajuda a pagar l'assegurança mèdica neerlandesa, obligatòria tan bon punt tens una feina.
+  Ajuda a pagar l'assegurança mèdica neerlandesa, obligatòria tan bon punt tens una feina. [Qui la pot demanar](https://studexconsulting.eu/ca-zorgtoeslag-estudiants-holanda.html)
 - ### Huurtoeslag
 
   45 €
 
-  Ajuda a pagar el lloguer, normalment d'un estudi o pis amb entrada, cuina i bany propis.
+  Ajuda a pagar el lloguer, normalment d'un estudi o pis amb entrada, cuina i bany propis. [Quins habitatges hi entren](https://studexconsulting.eu/ca-huurtoeslag-estudiants-holanda.html)
 - ### Tots dos junts
 
   75 €

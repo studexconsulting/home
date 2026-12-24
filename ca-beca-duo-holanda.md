@@ -41,7 +41,7 @@ Si treballes una mitjana de 32 hores, pots no treballar un mes per any natural s
 1. Empadrona't al teu municipi (*gemeente*) i aconsegueix el BSN.
 2. Sol·licita el DigiD, la identitat digital per als tràmits amb l'administració.
 3. Troba una feina amb contracte i nòmina (*loonstrook*) d'almenys 32 hores al mes.
-4. Contracta l'assegurança mèdica neerlandesa (*zorgverzekering*), obligatòria quan treballes, i demana la *zorgtoeslag* per pagar-la.
+4. Contracta l'assegurança mèdica neerlandesa (*zorgverzekering*), obligatòria quan treballes, i demana la [*zorgtoeslag*](https://studexconsulting.eu/ca-zorgtoeslag-estudiants-holanda.html) per pagar-la.
 5. Sol·licita el finançament a Mijn DUO amb el DigiD i puja els justificants de feina que et demanin.
 6. Comunica a DUO qualsevol canvi. Si deixes de treballar i no ho dius, hauràs de retornar el que has cobrat.
 

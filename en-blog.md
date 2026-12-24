@@ -27,6 +27,14 @@ What we wish we'd known before applying, written by students who have been throu
   DUO student finance for Spanish students, step by step:
   Who can get it, how much you receive and how to meet the 32-hour work rule.
   3 min read](https://studexconsulting.eu/en-duo-student-finance-netherlands.html)
+- [Funding:
+  Zorgtoeslag for international students: who can get it:
+  Why a paid job makes the difference, which insurance counts and how to apply.
+  2 min read](https://studexconsulting.eu/en-zorgtoeslag-students-netherlands.html)
+- [Funding:
+  Huurtoeslag: can you get it for your room?:
+  Rooms, studios and shared homes: which ones qualify, and what changed in 2026.
+  3 min read](https://studexconsulting.eu/en-huurtoeslag-students-netherlands.html)
 - [Checklist:
   Studielink 2027 checklist:
   Documents, steps and dates to apply for September 2027, on one printable page.
