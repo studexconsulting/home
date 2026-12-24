@@ -41,7 +41,7 @@ Como estudiante de la UE puedes solicitar a DUO un préstamo para pagar la matr�
 **El requisito que casi nadie conoce**
 Para recibir la financiación DUO como estudiante de la UE tienes que trabajar en los Países Bajos una media de al menos 32 horas al mes. Muchos estudiantes lo cumplen con un trabajo de fin de semana.
 
-Sigue con la [guía de la beca DUO](https://studexconsulting.eu/beca-duo-holanda.html) para ver si te corresponde y con la de [alojamiento](https://studexconsulting.eu/alojamiento-estudiantes-holanda.html), que es el gasto que más varía.
+Sigue con la [guía de la beca DUO](https://studexconsulting.eu/beca-duo-holanda.html) para ver si te corresponde y con la de [alojamiento](https://studexconsulting.eu/alojamiento-estudiantes-holanda.html), que es el gasto que más varía. ¿Ya vives allí? Te [ayudamos a pedir la zorgtoeslag y la huurtoeslag](https://studexconsulting.eu/ayudas-paises-bajos.html).
 
 Fuentes: [DUO, importes de la financiación 2026](https://duo.nl/particulier/bedragen-studiefinanciering-en-tegemoetkoming.jsp); [DUO, requisitos para estudiantes de la UE](https://duo.nl/particulier/studiefinanciering-burgers-eu-eer-zwitserland-of-vk/voorwaarden.jsp); [Staatscourant, tasas oficiales 2026-27 y 2027-28](https://zoek.officielebekendmakingen.nl/stcrt-2026-21984.pdf). Los importes de la zorgtoeslag son los de 2026 publicados por Dienst Toeslagen.
 

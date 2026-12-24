@@ -51,7 +51,7 @@ Has de començar a rebre el finançament abans dels 30 anys, i no pots cobrar al
 
 Fonts: DUO, [condicions per a ciutadans de la UE](https://duo.nl/particulier/studiefinanciering-burgers-eu-eer-zwitserland-of-vk/voorwaarden.jsp) i [imports del 2026](https://duo.nl/particulier/studiefinanciering/bedragen.jsp). Els imports canvien cada any; comprova'ls abans de sol·licitar-los.
 
-Per saber quina part de les despeses cobreix, compara-la amb el que [costa estudiar a Holanda](https://studexconsulting.eu/ca-quant-costa-estudiar-a-holanda.html). I recorda que per empadronar-te necessites abans [una habitació](https://studexconsulting.eu/ca-allotjament-estudiants-holanda.html).
+Per saber quina part de les despeses cobreix, compara-la amb el que [costa estudiar a Holanda](https://studexconsulting.eu/ca-quant-costa-estudiar-a-holanda.html). I recorda que per empadronar-te necessites abans [una habitació](https://studexconsulting.eu/ca-allotjament-estudiants-holanda.html). Ja hi vius? També t'[ajudem a demanar la zorgtoeslag i la huurtoeslag](https://studexconsulting.eu/ca-ajuts-paisos-baixos.html).
 
 **Et correspon la DUO?**
 

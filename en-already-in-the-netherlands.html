@@ -31,7 +31,7 @@
 
 <link rel="preload" href="assets/fonts/hanken-grotesk-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/newsreader-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/studex.css?v=20261224b">
+<link rel="stylesheet" href="assets/css/studex.css?v=20261224c">
 <script>document.documentElement.classList.add('js');setTimeout(function(){var d=document.documentElement;if(!d.classList.contains('js-ready'))d.classList.add('js-fallback')},2500)</script>
 
 <script type="application/ld+json">
@@ -59,6 +59,7 @@
       "@type": "Service",
       "@id": "https://studexconsulting.eu/en-already-in-the-netherlands.html#service",
       "url": "https://studexconsulting.eu/en-already-in-the-netherlands.html",
+      "serviceType": "Help applying for zorgtoeslag and huurtoeslag",
       "name": "Help with Dutch allowances for students",
       "description": "Already studying in the Netherlands? We help you apply for zorgtoeslag and huurtoeslag at a fixed price, whatever your nationality. Free 15-minute check.",
       "provider": {
@@ -166,6 +167,30 @@
         },
         {
           "@type": "Question",
+          "name": "Can international students get zorgtoeslag?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, if you have Dutch health insurance and your income and savings are within the limits. That insurance is compulsory as soon as you have a paid job here. If you only study, you usually stay insured in your own country and can't get it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I get huurtoeslag for a student room?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually not if you share the kitchen, toilet or shower. Some rooms in older student buildings do qualify: ask your landlord. And if you rent a whole self-contained home with other students, you can apply together."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a maximum rent for huurtoeslag?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not since 2026. Your home, income and savings still have to meet the conditions."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "I'm not from the EU. Can I apply?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -186,6 +211,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Your insurance policy, income details and, for huurtoeslag, your rental contract. Please don't send documents or your BSN before we ask for them."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does it take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Toeslagen usually replies within 5 weeks, and within 13 at the latest. After that it pays around the 20th of each month."
           }
         }
       ]
@@ -262,7 +295,7 @@
       </ol>
       <div class="page-hero-grid">
         <div>
-          <p class="eyebrow" data-intro style="--d:.05s">Already in the Netherlands</p>
+          <p class="eyebrow" data-intro style="--d:.05s">Help with zorgtoeslag and huurtoeslag</p>
           <h1 id="page-title" data-split>Dutch paperwork? We'll take it off your plate.</h1>
           <p class="lead" data-intro style="--d:.45s">Already studying in the Netherlands? We help you apply for your healthcare and rent allowances, whatever your nationality.</p>
           <p class="hero-note" data-intro style="--d:.5s"><strong>You can do this yourself for free.</strong> If you'd rather not, we'll do it for a fixed price.</p>
@@ -400,6 +433,18 @@
           <div class="faq-answer"><p>Yes, for free, at <a class="text-link" href="https://www.toeslagen.nl" target="_blank" rel="noopener">toeslagen.nl</a> and <a class="text-link" href="https://duo.nl" target="_blank" rel="noopener">duo.nl</a>.</p></div>
         </details>
         <details>
+          <summary>Can international students get zorgtoeslag?</summary>
+          <div class="faq-answer"><p>Yes, if you have Dutch health insurance and your income and savings are within the limits. That insurance is compulsory as soon as you have a paid job here. If you only study, you usually stay insured in your own country and can't get it.</p></div>
+        </details>
+        <details>
+          <summary>Can I get huurtoeslag for a student room?</summary>
+          <div class="faq-answer"><p>Usually not if you share the kitchen, toilet or shower. Some rooms in older student buildings do qualify: ask your landlord. And if you rent a whole self-contained home with other students, you can apply together.</p></div>
+        </details>
+        <details>
+          <summary>Is there a maximum rent for huurtoeslag?</summary>
+          <div class="faq-answer"><p>Not since 2026. Your home, income and savings still have to meet the conditions.</p></div>
+        </details>
+        <details>
           <summary>I'm not from the EU. Can I apply?</summary>
           <div class="faq-answer"><p>Possibly for zorgtoeslag and huurtoeslag, with a valid residence permit. DUO is usually not available.</p></div>
         </details>
@@ -410,6 +455,10 @@
         <details>
           <summary>What do I need?</summary>
           <div class="faq-answer"><p>Your insurance policy, income details and, for huurtoeslag, your rental contract. Please don't send documents or your BSN before we ask for them.</p></div>
+        </details>
+        <details>
+          <summary>How long does it take?</summary>
+          <div class="faq-answer"><p>Toeslagen usually replies within 5 weeks, and within 13 at the latest. After that it pays around the 20th of each month.</p></div>
         </details>
         </div>
       </div>
@@ -445,7 +494,7 @@
           <li><a href="en.html#services">Services</a></li>
           <li><a href="en.html#process">How we work</a></li>
           <li><a href="en.html#funding">Fees &amp; funding</a></li>
-          <li><a href="en-already-in-the-netherlands.html">Already in NL</a></li>
+          <li><a href="en-already-in-the-netherlands.html">Zorgtoeslag and huurtoeslag</a></li>
           <li><a href="en.html#contact">Contact</a></li>
         </ul>
       </div>

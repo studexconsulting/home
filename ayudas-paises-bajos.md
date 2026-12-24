@@ -84,6 +84,18 @@ Los precios de la declaración no cubren el año en que llegaste a los Países B
 
 Sí, gratis, en [toeslagen.nl](https://www.toeslagen.nl) y [duo.nl](https://duo.nl).
 
+### ¿Un estudiante internacional puede pedir la zorgtoeslag?
+
+Sí, si tienes seguro médico neerlandés y no superas los límites de ingresos y ahorros. Ese seguro es obligatorio en cuanto tienes un trabajo remunerado en los Países Bajos. Si solo estudias, normalmente sigues con el seguro de tu país y no te corresponde.
+
+### ¿Puedo pedir la huurtoeslag si vivo en una habitación?
+
+Normalmente no, si compartes cocina, inodoro o ducha. Algunas habitaciones de residencias antiguas sí dan derecho: pregunta a tu casero. Y si alquiláis entre varios una vivienda independiente entera, podéis pedirla juntos.
+
+### ¿Hay un alquiler máximo para la huurtoeslag?
+
+Desde 2026 ya no. La vivienda, los ingresos y los ahorros sí tienen que cumplir las condiciones.
+
 ### No soy de la UE. ¿Puedo pedirlas?
 
 Es posible en el caso de la zorgtoeslag y la huurtoeslag, con un permiso de residencia válido. La beca DUO normalmente no está disponible.
@@ -95,6 +107,10 @@ Sí. Para la zorgtoeslag y la huurtoeslag tienes hasta el 31 de diciembre del a�
 ### ¿Qué necesito?
 
 La póliza del seguro, tus datos de ingresos y, para la huurtoeslag, el contrato de alquiler. No nos envíes documentos ni tu BSN hasta que te los pidamos.
+
+### ¿Cuánto tarda?
+
+Toeslagen suele responder en 5 semanas y, como máximo, en 13. Después paga alrededor del día 20 de cada mes.
 
 ## ¿No sabes si tienes derecho?
 

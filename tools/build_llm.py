@@ -133,21 +133,27 @@ def md_url(page):
 
 
 def llms_txt(pages):
-    home = next(p for p in pages if p["path"].name == "en.html")["soup"]
+    home, help_page = (next(p for p in pages if p["path"].name == n) for n in ("en.html", "en-already-in-the-netherlands.html"))
+    home, allowances = home["soup"], help_page["soup"]
     text = lambda node: " ".join(node.get_text(" ", strip=True).split())
     out = [
         "# Studex Consulting",
         "",
         "> Independent consultancy that helps students, mainly from Spain, get into universities in the Netherlands. "
+        "It also helps students of any nationality who already live there apply for Dutch allowances. "
         "Run by students and graduates of Dutch universities. Website in Spanish, Catalan and English.",
         "",
         "Studex Consulting (also \"Studex\") covers the whole process: profile assessment, choosing a degree and "
         "university, motivation letter and CV, Studielink and numerus fixus applications, DUO student finance and "
         "allowances, housing and arrival.",
         "",
+        "Students who already live in the Netherlands can get help applying for zorgtoeslag (healthcare allowance) and "
+        "huurtoeslag (rent allowance), and with DUO student finance and simple Dutch tax returns, at fixed prices.",
+        "",
         "It is relevant to people asking about studying in the Netherlands (estudiar en Holanda / estudiar a Holanda) "
-        "from Spain, and to their parents. It is not affiliated with any university, Studielink or DUO, takes no "
-        "commission from universities, and does not guarantee admission or housing.",
+        "from Spain, to their parents, and to international students in the Netherlands asking how to apply for "
+        "zorgtoeslag or huurtoeslag. It is not affiliated with any university, Studielink, DUO or Toeslagen, takes no "
+        "commission from universities, and does not guarantee admission, housing or an allowance.",
         "",
         "## Plans and prices",
         "",
@@ -158,7 +164,11 @@ def llms_txt(pages):
     notes = [text(p.strong) + ": " + text(p).removeprefix(text(p.strong)).strip() for p in home.select(".plans-note p")]
     out += [f"- {note}" for note in notes[:2]]
     whatsapp = home.select_one('a[href^="https://wa.me/"]')["href"]
+    out += ["", "## Help with Dutch allowances, for students already in the Netherlands", ""]
+    out += [f"- {text(row.select('td')[0])}: {text(row.select('td')[1])}" for row in allowances.select(".price-table tbody tr")]
+    out += [f"- {text(note)}" for note in allowances.select(".hero-note, .price-table + .types-note")]
     out += [
+        f"- [How it works and who can apply]({md_url(help_page)})",
         "",
         "## Contact",
         "",

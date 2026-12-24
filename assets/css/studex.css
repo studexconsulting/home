@@ -1086,3 +1086,22 @@ html:not(.js) .finder-form, html:not(.js) .study-ask { display: none; }
 .price-table th, .price-table td { padding: 16px 14px; }
 .price-table :is(th, td):last-child { text-align: right; }
 .price-table .is-best td { background: var(--navy); color: var(--white); font-weight: 600; }
+
+/* Portada: el servicio para quien ya vive allí, con sus precios */
+.hero-actions + .hero-note { margin-top: 24px; max-width: none; }
+.section--already { padding-top: 0; }
+.cta-band--already { gap: 40px clamp(40px, 6vw, 88px); }
+.cta-band--already .actions { margin-top: 32px; }
+.fees { list-style: none; padding: 0; border-top: 1px solid var(--line-dark); }
+.fees li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 24px; padding-block: 20px; border-bottom: 1px solid var(--line-dark); }
+.fees h3, .fee { font-family: var(--ff-serif); font-weight: 400; font-size: 1.5rem; line-height: 1.25; letter-spacing: -.01em; color: var(--white); }
+.fees p { grid-column: 1 / -1; max-width: none; margin-top: 6px; font-size: .97rem; }
+.fees .is-best :is(h3, .fee) { color: var(--sky); }
+.cta-band .fees-more { margin-top: 18px; font-size: .97rem; }
+.fees-more a { color: var(--white); white-space: nowrap; }
+@media (min-width: 961px) {
+  .cta-band--already { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); }
+}
+@media (max-width: 640px) {
+  .cta-band--already .btn { flex: 1 1 100%; }
+}

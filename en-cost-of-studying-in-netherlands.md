@@ -41,7 +41,7 @@ As an EU student you can apply to DUO for a loan to cover your tuition fee (*col
 **The requirement few people know about**
 To receive DUO student finance as an EU student, you need to work in the Netherlands for an average of at least 32 hours a month. Many students meet it with a weekend job.
 
-Next, read the [DUO guide](https://studexconsulting.eu/en-duo-student-finance-netherlands.html) to see whether you qualify, and the [housing guide](https://studexconsulting.eu/en-student-housing-netherlands.html), since rent is the cost that varies most.
+Next, read the [DUO guide](https://studexconsulting.eu/en-duo-student-finance-netherlands.html) to see whether you qualify, and the [housing guide](https://studexconsulting.eu/en-student-housing-netherlands.html), since rent is the cost that varies most. Already living there? We can [help you apply for zorgtoeslag and huurtoeslag](https://studexconsulting.eu/en-already-in-the-netherlands.html).
 
 Sources: [DUO, 2026 student finance amounts](https://duo.nl/particulier/bedragen-studiefinanciering-en-tegemoetkoming.jsp); [DUO, requirements for EU students](https://duo.nl/particulier/studiefinanciering-burgers-eu-eer-zwitserland-of-vk/voorwaarden.jsp); [Staatscourant, statutory fees for 2026-27 and 2027-28](https://zoek.officielebekendmakingen.nl/stcrt-2026-21984.pdf). Zorgtoeslag amounts are the 2026 figures published by Dienst Toeslagen.
 

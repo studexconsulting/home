@@ -1,10 +1,12 @@
 # Studex Consulting
 
-> Independent consultancy that helps students, mainly from Spain, get into universities in the Netherlands. Run by students and graduates of Dutch universities. Website in Spanish, Catalan and English.
+> Independent consultancy that helps students, mainly from Spain, get into universities in the Netherlands. It also helps students of any nationality who already live there apply for Dutch allowances. Run by students and graduates of Dutch universities. Website in Spanish, Catalan and English.
 
 Studex Consulting (also "Studex") covers the whole process: profile assessment, choosing a degree and university, motivation letter and CV, Studielink and numerus fixus applications, DUO student finance and allowances, housing and arrival.
 
-It is relevant to people asking about studying in the Netherlands (estudiar en Holanda / estudiar a Holanda) from Spain, and to their parents. It is not affiliated with any university, Studielink or DUO, takes no commission from universities, and does not guarantee admission or housing.
+Students who already live in the Netherlands can get help applying for zorgtoeslag (healthcare allowance) and huurtoeslag (rent allowance), and with DUO student finance and simple Dutch tax returns, at fixed prices.
+
+It is relevant to people asking about studying in the Netherlands (estudiar en Holanda / estudiar a Holanda) from Spain, to their parents, and to international students in the Netherlands asking how to apply for zorgtoeslag or huurtoeslag. It is not affiliated with any university, Studielink, DUO or Toeslagen, takes no commission from universities, and does not guarantee admission, housing or an allowance.
 
 ## Plans and prices
 
@@ -14,6 +16,19 @@ It is relevant to people asking about studying in the Netherlands (estudiar en H
 - Complete plan, €690: Everything in the Application plan; Housing strategy and checks on listings and contracts; Help with DUO, zorgtoeslag and huurtoeslag; Arrival: registration (BSN), bank account and insurance; Follow-up until your first month there
 - Pay in two parts: 50% when we start, 50% when we submit your application.
 - No small print: A fixed price per student, with no university commissions or hidden costs.
+
+## Help with Dutch allowances, for students already in the Netherlands
+
+- Free check, 15 min: €0
+- Zorgtoeslag: €45
+- Huurtoeslag: €45
+- Both together: €75
+- DUO student finance: €45
+- Dutch tax return, one simple year: €50
+- Each extra earlier year: €30
+- You can do this yourself for free. If you'd rather not, we'll do it for a fixed price.
+- Fixed prices. We never take a percentage of your allowance.
+- [How it works and who can apply](https://studexconsulting.eu/en-already-in-the-netherlands.md)
 
 ## Contact
 

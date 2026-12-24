@@ -51,7 +51,7 @@ Tienes que empezar a recibir la financiación antes de los 30 años, y no puedes
 
 Fuentes: DUO, [condiciones para ciudadanos de la UE](https://duo.nl/particulier/studiefinanciering-burgers-eu-eer-zwitserland-of-vk/voorwaarden.jsp) e [importes de 2026](https://duo.nl/particulier/studiefinanciering/bedragen.jsp). Los importes cambian cada año; compruébalos antes de solicitar.
 
-Para saber cuánto cubre de tus gastos, compárala con lo que [cuesta estudiar en Holanda](https://studexconsulting.eu/cuanto-cuesta-estudiar-en-holanda.html). Y recuerda que para empadronarte necesitas antes [una habitación](https://studexconsulting.eu/alojamiento-estudiantes-holanda.html).
+Para saber cuánto cubre de tus gastos, compárala con lo que [cuesta estudiar en Holanda](https://studexconsulting.eu/cuanto-cuesta-estudiar-en-holanda.html). Y recuerda que para empadronarte necesitas antes [una habitación](https://studexconsulting.eu/alojamiento-estudiantes-holanda.html). ¿Ya vives allí? También te [ayudamos a pedir la zorgtoeslag y la huurtoeslag](https://studexconsulting.eu/ayudas-paises-bajos.html).
 
 **¿Te corresponde la DUO?**
 

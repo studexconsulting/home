@@ -31,7 +31,7 @@
 
 <link rel="preload" href="assets/fonts/hanken-grotesk-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/newsreader-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/studex.css?v=20261224b">
+<link rel="stylesheet" href="assets/css/studex.css?v=20261224c">
 <script>document.documentElement.classList.add('js');setTimeout(function(){var d=document.documentElement;if(!d.classList.contains('js-ready'))d.classList.add('js-fallback')},2500)</script>
 
 <script type="application/ld+json">
@@ -59,6 +59,7 @@
       "@type": "Service",
       "@id": "https://studexconsulting.eu/ca-ajuts-paisos-baixos.html#service",
       "url": "https://studexconsulting.eu/ca-ajuts-paisos-baixos.html",
+      "serviceType": "Ajuda per sol·licitar la zorgtoeslag i la huurtoeslag",
       "name": "Ajuda amb els ajuts neerlandesos per a estudiants",
       "description": "Ja estudies a Holanda? T'ajudem a demanar la zorgtoeslag i la huurtoeslag a preu fix, siguis d'on siguis. Primera revisió gratuïta de 15 minuts.",
       "provider": {
@@ -166,6 +167,30 @@
         },
         {
           "@type": "Question",
+          "name": "Un estudiant internacional pot demanar la zorgtoeslag?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, si tens assegurança mèdica neerlandesa i no superes els límits d'ingressos i estalvis. Aquesta assegurança és obligatòria tan bon punt tens una feina remunerada als Països Baixos. Si només estudies, normalment continues amb l'assegurança del teu país i no et correspon."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Puc demanar la huurtoeslag si visc en una habitació?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Normalment no, si comparteixes cuina, vàter o dutxa. Algunes habitacions de residències antigues sí que hi donen dret: pregunta-ho a l'arrendador. I si llogueu entre uns quants un habitatge independent sencer, la podeu demanar junts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hi ha un lloguer màxim per a la huurtoeslag?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Des del 2026, ja no. L'habitatge, els ingressos i els estalvis sí que han de complir les condicions."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "No soc de la UE. Els puc demanar?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -186,6 +211,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "La pòlissa de l'assegurança, les teves dades d'ingressos i, per a la huurtoeslag, el contracte de lloguer. No ens enviïs documents ni el teu BSN fins que te'ls demanem."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quant triga?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Toeslagen sol respondre en 5 setmanes i, com a màxim, en 13. Després paga al voltant del dia 20 de cada mes."
           }
         }
       ]
@@ -262,7 +295,7 @@
       </ol>
       <div class="page-hero-grid">
         <div>
-          <p class="eyebrow" data-intro style="--d:.05s">Ja visc als Països Baixos</p>
+          <p class="eyebrow" data-intro style="--d:.05s">Ajuda amb la zorgtoeslag i la huurtoeslag</p>
           <h1 id="page-title" data-split>Paperassa neerlandesa? Ens n'encarreguem nosaltres.</h1>
           <p class="lead" data-intro style="--d:.45s">Ja estudies als Països Baixos? T'ajudem a demanar els ajuts per a l'assegurança mèdica i el lloguer, sigui quina sigui la teva nacionalitat.</p>
           <p class="hero-note" data-intro style="--d:.5s"><strong>Ho pots fer pel teu compte, gratis.</strong> Si t'estimes més no fer-ho, ens n'ocupem nosaltres per un preu fix.</p>
@@ -400,6 +433,18 @@
           <div class="faq-answer"><p>Sí, gratis, a <a class="text-link" href="https://www.toeslagen.nl" target="_blank" rel="noopener">toeslagen.nl</a> i <a class="text-link" href="https://duo.nl" target="_blank" rel="noopener">duo.nl</a>.</p></div>
         </details>
         <details>
+          <summary>Un estudiant internacional pot demanar la zorgtoeslag?</summary>
+          <div class="faq-answer"><p>Sí, si tens assegurança mèdica neerlandesa i no superes els límits d'ingressos i estalvis. Aquesta assegurança és obligatòria tan bon punt tens una feina remunerada als Països Baixos. Si només estudies, normalment continues amb l'assegurança del teu país i no et correspon.</p></div>
+        </details>
+        <details>
+          <summary>Puc demanar la huurtoeslag si visc en una habitació?</summary>
+          <div class="faq-answer"><p>Normalment no, si comparteixes cuina, vàter o dutxa. Algunes habitacions de residències antigues sí que hi donen dret: pregunta-ho a l'arrendador. I si llogueu entre uns quants un habitatge independent sencer, la podeu demanar junts.</p></div>
+        </details>
+        <details>
+          <summary>Hi ha un lloguer màxim per a la huurtoeslag?</summary>
+          <div class="faq-answer"><p>Des del 2026, ja no. L'habitatge, els ingressos i els estalvis sí que han de complir les condicions.</p></div>
+        </details>
+        <details>
           <summary>No soc de la UE. Els puc demanar?</summary>
           <div class="faq-answer"><p>És possible en el cas de la zorgtoeslag i la huurtoeslag, amb un permís de residència vàlid. La beca DUO normalment no està disponible.</p></div>
         </details>
@@ -410,6 +455,10 @@
         <details>
           <summary>Què necessito?</summary>
           <div class="faq-answer"><p>La pòlissa de l'assegurança, les teves dades d'ingressos i, per a la huurtoeslag, el contracte de lloguer. No ens enviïs documents ni el teu BSN fins que te'ls demanem.</p></div>
+        </details>
+        <details>
+          <summary>Quant triga?</summary>
+          <div class="faq-answer"><p>Toeslagen sol respondre en 5 setmanes i, com a màxim, en 13. Després paga al voltant del dia 20 de cada mes.</p></div>
         </details>
         </div>
       </div>
@@ -445,7 +494,7 @@
           <li><a href="ca.html#serveis">Serveis</a></li>
           <li><a href="ca.html#proces">Com treballem</a></li>
           <li><a href="ca.html#ajudes">Matrícula i ajudes</a></li>
-          <li><a href="ca-ajuts-paisos-baixos.html">Ja hi visc</a></li>
+          <li><a href="ca-ajuts-paisos-baixos.html">Zorgtoeslag i huurtoeslag</a></li>
           <li><a href="ca.html#contacte">Contacte</a></li>
         </ul>
       </div>

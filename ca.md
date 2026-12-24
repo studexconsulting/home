@@ -7,6 +7,8 @@
 
 Som estudiants i graduats d'universitats neerlandeses. T'acompanyem en tot el procés per estudiar als Països Baixos: triar carrera i universitat, la sol·licitud a Studielink, la carta de motivació, les beques DUO i l'allotjament.
 
+**Ja vius als Països Baixos?** [T'ajudem amb la zorgtoeslag i la huurtoeslag](https://studexconsulting.eu/ca-ajuts-paisos-baixos.html)
+
 8 ciutats universitàries
 
 24 h per respondre la teva consulta
@@ -101,6 +103,28 @@ Un mateix assessor segueix el teu cas de principi a fi: sap en quin punt ets, qu
    - BSN
    - Primers tràmits
 
+## Ja vius als Països Baixos? T'ajudem amb la zorgtoeslag i la huurtoeslag.
+
+Són dos ajuts del Govern neerlandès: un per a l'assegurança mèdica i un altre per al lloguer. Els pots demanar pel teu compte, gratis. Si t'estimes més no fer-ho, ens n'ocupem nosaltres per un preu fix, sigui quina sigui la teva nacionalitat.
+
+- ### Zorgtoeslag
+
+  45 €
+
+  Ajuda a pagar l'assegurança mèdica neerlandesa, obligatòria tan bon punt tens una feina.
+- ### Huurtoeslag
+
+  45 €
+
+  Ajuda a pagar el lloguer, normalment d'un estudi o pis amb entrada, cuina i bany propis.
+- ### Tots dos junts
+
+  75 €
+
+  Mai ens quedem un percentatge del teu ajut.
+
+També t'ajudem amb la beca DUO i la declaració de la renda neerlandesa. [Veure tots els preus](https://studexconsulting.eu/ca-ajuts-paisos-baixos.html#prices)
+
 ## Preus clars, sense sorpreses.
 
 Comença amb una consulta gratuïta. Si decideixes continuar, tries el pla que necessites i saps des del principi què pagaràs.
@@ -155,7 +179,7 @@ Per arribar amb plaça, pis i papers resolts.
 
 **Sense promeses impossibles:** L'admissió i l'allotjament depenen d'universitats i propietaris. Nosaltres hi posem tot de la nostra part perquè arribis preparat.
 
-**Ja vius als Països Baixos?** També t'ajudem amb la zorgtoeslag i la huurtoeslag. [Veure el servei](https://studexconsulting.eu/ca-ajuts-paisos-baixos.html)
+**Ja vius als Països Baixos?** També t'[ajudem amb la zorgtoeslag i la huurtoeslag](https://studexconsulting.eu/ca-ajuts-paisos-baixos.html).
 
 ## Un procés clar, en quatre passos.
 
@@ -343,6 +367,10 @@ Cobrim les principals universitats de recerca i de ciències aplicades, amb prog
 ### També m'ajudeu amb l'allotjament?
 
 Sí. T'orientem sobre plataformes, estratègia, terminis i pressupost a cada ciutat. El mercat de lloguer neerlandès és molt competitiu i convé arribar-hi preparat.
+
+### Ja visc als Països Baixos. M'ajudeu amb la zorgtoeslag i la huurtoeslag?
+
+Sí, sigui quina sigui la teva nacionalitat. Mirem gratis si hi podries tenir dret, preparem la sol·licitud i tu l'aproves abans que l'enviem. Costa 45 € per ajut, o 75 € tots dos junts. Aquí tens [com funciona](https://studexconsulting.eu/ca-ajuts-paisos-baixos.html).
 
 ### Studex Consulting és una entitat oficial de les universitats?
 

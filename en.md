@@ -7,6 +7,8 @@
 
 We are students and graduates of Dutch universities. We guide you through the whole process of studying in the Netherlands: choosing a degree and university, applying through Studielink, writing your motivation letter, DUO student finance and finding a place to live.
 
+**Already living in the Netherlands?** [We help you with zorgtoeslag and huurtoeslag](https://studexconsulting.eu/en-already-in-the-netherlands.html)
+
 8 university cities
 
 24 h to reply to your enquiry
@@ -101,6 +103,28 @@ One adviser follows your case from start to finish: they know where you are, wha
    - BSN
    - First steps
 
+## Already living in the Netherlands? We help with zorgtoeslag and huurtoeslag.
+
+Both are Dutch government allowances: one for your health insurance, one for your rent. You can apply yourself for free. If you'd rather not, we'll do it for a fixed price, whatever your nationality.
+
+- ### Zorgtoeslag
+
+  €45
+
+  Helps pay for Dutch health insurance, which is compulsory as soon as you have a job.
+- ### Huurtoeslag
+
+  €45
+
+  Helps pay the rent, usually for a studio or flat with its own front door, kitchen and bathroom.
+- ### Both together
+
+  €75
+
+  We never take a percentage of your allowance.
+
+We also help with DUO student finance and Dutch tax returns. [See all prices](https://studexconsulting.eu/en-already-in-the-netherlands.html#prices)
+
 ## Clear prices, no surprises.
 
 Start with a free consultation. If you decide to continue, you choose the plan you need and know from day one what you'll pay.
@@ -155,7 +179,7 @@ To arrive with a place, a room and your paperwork sorted.
 
 **No impossible promises:** Admission and housing are decided by universities and landlords. We do everything on our side so you arrive prepared.
 
-**Already living in the Netherlands?** We also help with zorgtoeslag and huurtoeslag. [See the service](https://studexconsulting.eu/en-already-in-the-netherlands.html)
+**Already living in the Netherlands?** We also [help with zorgtoeslag and huurtoeslag](https://studexconsulting.eu/en-already-in-the-netherlands.html).
 
 ## A clear process, in four steps.
 
@@ -343,6 +367,10 @@ We cover the main research universities and universities of applied sciences, wi
 ### Do you also help with accommodation?
 
 Yes. We advise you on platforms, strategy, deadlines and budget for each city. The Dutch rental market is very competitive, so it pays to arrive prepared.
+
+### I already live in the Netherlands. Can you help with zorgtoeslag and huurtoeslag?
+
+Yes, whatever your nationality. We check for free whether you may qualify, prepare the application and you approve it before we send it. It costs €45 per allowance, or €75 for both. Here is [how it works](https://studexconsulting.eu/en-already-in-the-netherlands.html).
 
 ### Is Studex Consulting an official university body?
 

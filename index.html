@@ -32,7 +32,7 @@
 
 <link rel="preload" href="assets/fonts/hanken-grotesk-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/newsreader-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/studex.css?v=20261224b">
+<link rel="stylesheet" href="assets/css/studex.css?v=20261224c">
 <script>document.documentElement.classList.add('js');setTimeout(function(){var d=document.documentElement;if(!d.classList.contains('js-ready'))d.classList.add('js-fallback')},2500)</script>
 
 <script type="application/ld+json">
@@ -88,6 +88,7 @@
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Carta de motivación y CV" } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Solicitud en Studielink y numerus fixus" } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Becas y ayudas: DUO, zorgtoeslag y huurtoeslag" } },
+          { "@type": "Offer", "url": "https://studexconsulting.eu/ayudas-paises-bajos.html", "itemOffered": { "@type": "Service", "@id": "https://studexconsulting.eu/ayudas-paises-bajos.html#service", "name": "Ayuda con la zorgtoeslag y la huurtoeslag para estudiantes que ya viven en los Países Bajos" } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Búsqueda de alojamiento y llegada" } },
           { "@type": "Offer", "price": "0", "priceCurrency": "EUR", "url": "https://studexconsulting.eu/#planes", "description": "Para resolver tus dudas y ver si los Países Bajos encajan contigo. Llamada de 30 minutos; Análisis rápido de tu perfil; Te decimos qué plan necesitas (o si no necesitas ninguno).", "itemOffered": { "@type": "Service", "name": "Consulta inicial (30 min)" } },
           { "@type": "Offer", "price": "49", "priceCurrency": "EUR", "url": "https://studexconsulting.eu/#planes", "description": "Para quien lo lleva casi todo y se ha atascado en un paso. 60 minutos por videollamada; Un tema: carta, Studielink, DUO o piso; Resumen por escrito con los siguientes pasos.", "itemOffered": { "@type": "Service", "name": "Sesión express (60 min)" } },
@@ -106,6 +107,7 @@
         { "@type": "Question", "name": "¿La asesoría de Studex Consulting tiene algún coste?", "acceptedAnswer": { "@type": "Answer", "text": "La primera consulta, de 30 minutos, es gratuita. Después puedes elegir una sesión express de 49 € o un plan desde 390 €. Tienes todo lo que incluye cada uno en planes y precios." } },
         { "@type": "Question", "name": "¿Trabajáis con todas las universidades neerlandesas?", "acceptedAnswer": { "@type": "Answer", "text": "Cubrimos las principales universidades de investigación y de ciencias aplicadas, con programas en inglés y en neerlandés, en las grandes ciudades universitarias del país." } },
         { "@type": "Question", "name": "¿Me ayudáis también con el alojamiento?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Te orientamos sobre plataformas, estrategia, plazos y presupuesto en cada ciudad. El mercado de alquiler neerlandés es muy competitivo y conviene llegar preparado." } },
+        { "@type": "Question", "name": "Ya vivo en los Países Bajos. ¿Me ayudáis con la zorgtoeslag y la huurtoeslag?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, sea cual sea tu nacionalidad. Miramos gratis si podrías tener derecho, preparamos la solicitud y tú la apruebas antes de que la enviemos. Cuesta 45 € por ayuda, o 75 € las dos juntas. Aquí tienes cómo funciona." } },
         { "@type": "Question", "name": "¿Studex Consulting es una entidad oficial de las universidades?", "acceptedAnswer": { "@type": "Answer", "text": "No. Studex Consulting es un servicio de asesoramiento independiente formado por estudiantes y graduados. No estamos asociados oficialmente con ninguna universidad neerlandesa." } }
       ]
     }
@@ -184,6 +186,7 @@
           <a class="btn" href="#contacto">Reserva tu consulta gratuita <svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <a class="btn btn--ghost" href="destinos.html">Ver universidades</a>
         </div>
+        <p class="hero-note" data-intro style="--d:.7s"><strong>¿Ya vives en los Países Bajos?</strong> <a class="text-link" href="ayudas-paises-bajos.html">Te ayudamos con la zorgtoeslag y la huurtoeslag</a></p>
         <dl class="hero-facts" data-intro style="--d:.75s">
           <div><dt>8</dt><dd>ciudades universitarias</dd></div>
           <div><dt>24 h</dt><dd>para responder a tu consulta</dd></div>
@@ -373,6 +376,42 @@
     </div>
   </section>
 
+  <!-- YA VIVE ALLÍ / JA HI VIU / ALREADY THERE -->
+  <section class="section section--white section--already" id="already-there" aria-labelledby="already-title">
+    <div class="container">
+      <div class="cta-band cta-band--already" data-reveal>
+        <div>
+          <h2 id="already-title">¿Ya vives en los Países Bajos? Te ayudamos con la zorgtoeslag y la huurtoeslag.</h2>
+          <p>Son dos ayudas del Gobierno neerlandés: una para el seguro médico y otra para el alquiler. Puedes pedirlas por tu cuenta, gratis. Si prefieres no hacerlo, nos ocupamos nosotros por un precio fijo, sea cual sea tu nacionalidad.</p>
+          <div class="actions">
+            <a class="btn btn--light" href="https://wa.me/message/XNS5ZW5F5BIFM1" target="_blank" rel="noopener">Reserva una revisión gratis de 15 minutos <svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn--outline-light" href="ayudas-paises-bajos.html">Cómo funciona</a>
+          </div>
+        </div>
+        <div>
+          <ul class="fees">
+          <li>
+            <h3>Zorgtoeslag</h3>
+            <span class="fee">45&nbsp;€</span>
+            <p>Ayuda a pagar el seguro médico neerlandés, obligatorio en cuanto tienes un trabajo.</p>
+          </li>
+          <li>
+            <h3>Huurtoeslag</h3>
+            <span class="fee">45&nbsp;€</span>
+            <p>Ayuda a pagar el alquiler, normalmente de un estudio o piso con entrada, cocina y baño propios.</p>
+          </li>
+          <li class="is-best">
+            <h3>Las dos juntas</h3>
+            <span class="fee">75&nbsp;€</span>
+            <p>Nunca nos quedamos un porcentaje de tu ayuda.</p>
+          </li>
+          </ul>
+          <p class="fees-more">También te ayudamos con la beca DUO y la declaración de la renta neerlandesa. <a href="ayudas-paises-bajos.html#prices">Ver todos los precios</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- 02b PLANES Y PRECIOS -->
   <section class="section section--tint" id="planes" aria-labelledby="plans-title">
     <div class="container">
@@ -440,7 +479,7 @@
         <p><strong>Sin letra pequeña</strong>Precio cerrado por estudiante, sin comisiones de universidades ni costes ocultos.</p>
         <p><strong>Sin promesas imposibles</strong>La admisión y el alojamiento dependen de universidades y caseros. Nosotros ponemos todo de nuestra parte para que llegues preparado.</p>
       </div>
-      <p class="types-note" data-reveal><strong>¿Ya vives en los Países Bajos?</strong> También te ayudamos con la zorgtoeslag y la huurtoeslag. <a class="text-link" href="ayudas-paises-bajos.html">Ver el servicio</a></p>
+      <p class="types-note" data-reveal><strong>¿Ya vives en los Países Bajos?</strong> También te <a class="text-link" href="ayudas-paises-bajos.html">ayudamos con la zorgtoeslag y la huurtoeslag</a>.</p>
     </div>
   </section>
 
@@ -764,6 +803,10 @@
           <div class="faq-answer"><p>Sí. Te orientamos sobre plataformas, estrategia, plazos y presupuesto en cada ciudad. El mercado de alquiler neerlandés es muy competitivo y conviene llegar preparado.</p></div>
         </details>
         <details>
+          <summary>Ya vivo en los Países Bajos. ¿Me ayudáis con la zorgtoeslag y la huurtoeslag?</summary>
+          <div class="faq-answer"><p>Sí, sea cual sea tu nacionalidad. Miramos gratis si podrías tener derecho, preparamos la solicitud y tú la apruebas antes de que la enviemos. Cuesta 45&nbsp;€ por ayuda, o 75&nbsp;€ las dos juntas. Aquí tienes <a class="text-link" href="ayudas-paises-bajos.html">cómo funciona</a>.</p></div>
+        </details>
+        <details>
           <summary>¿Studex Consulting es una entidad oficial de las universidades?</summary>
           <div class="faq-answer"><p>No. Studex Consulting es un servicio de asesoramiento independiente formado por estudiantes y graduados. No estamos asociados oficialmente con ninguna universidad neerlandesa.</p></div>
         </details>
@@ -915,7 +958,7 @@
           <li><a href="#familias">Para familias</a></li>
           <li><a href="#proceso">Cómo trabajamos</a></li>
           <li><a href="#ayudas">Matrícula y ayudas</a></li>
-          <li><a href="ayudas-paises-bajos.html">Ya vivo allí</a></li>
+          <li><a href="ayudas-paises-bajos.html">Zorgtoeslag y huurtoeslag</a></li>
           <li><a href="#contacto">Contacto</a></li>
         </ul>
       </div>

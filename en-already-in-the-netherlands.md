@@ -84,6 +84,18 @@ Tax return prices don't cover the year you moved to or left the Netherlands, whi
 
 Yes, for free, at [toeslagen.nl](https://www.toeslagen.nl) and [duo.nl](https://duo.nl).
 
+### Can international students get zorgtoeslag?
+
+Yes, if you have Dutch health insurance and your income and savings are within the limits. That insurance is compulsory as soon as you have a paid job here. If you only study, you usually stay insured in your own country and can't get it.
+
+### Can I get huurtoeslag for a student room?
+
+Usually not if you share the kitchen, toilet or shower. Some rooms in older student buildings do qualify: ask your landlord. And if you rent a whole self-contained home with other students, you can apply together.
+
+### Is there a maximum rent for huurtoeslag?
+
+Not since 2026. Your home, income and savings still have to meet the conditions.
+
 ### I'm not from the EU. Can I apply?
 
 Possibly for zorgtoeslag and huurtoeslag, with a valid residence permit. DUO is usually not available.
@@ -95,6 +107,10 @@ Yes. For zorgtoeslag and huurtoeslag you have until 31 December of the following
 ### What do I need?
 
 Your insurance policy, income details and, for huurtoeslag, your rental contract. Please don't send documents or your BSN before we ask for them.
+
+### How long does it take?
+
+Toeslagen usually replies within 5 weeks, and within 13 at the latest. After that it pays around the 20th of each month.
 
 ## Not sure if you qualify?
 

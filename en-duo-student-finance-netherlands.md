@@ -51,7 +51,7 @@ You must start receiving student finance before you turn 30, and you can't recei
 
 Sources: DUO, [conditions for EU citizens](https://duo.nl/particulier/studiefinanciering-burgers-eu-eer-zwitserland-of-vk/voorwaarden.jsp) and [2026 amounts](https://duo.nl/particulier/studiefinanciering/bedragen.jsp). Amounts change every year; check them before you apply.
 
-To see how much of your budget it covers, compare it with [what it costs to study in the Netherlands](https://studexconsulting.eu/en-cost-of-studying-in-netherlands.html). And remember that to register with the municipality you first need [a room](https://studexconsulting.eu/en-student-housing-netherlands.html).
+To see how much of your budget it covers, compare it with [what it costs to study in the Netherlands](https://studexconsulting.eu/en-cost-of-studying-in-netherlands.html). And remember that to register with the municipality you first need [a room](https://studexconsulting.eu/en-student-housing-netherlands.html). Already living there? We can [help you apply for zorgtoeslag and huurtoeslag](https://studexconsulting.eu/en-already-in-the-netherlands.html) too.
 
 **Do you qualify for DUO?**
 

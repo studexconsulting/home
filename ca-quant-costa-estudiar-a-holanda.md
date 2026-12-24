@@ -41,7 +41,7 @@ Com a estudiant de la UE pots sol·licitar a DUO un préstec per pagar la matrí
 **El requisit que gairebé ningú coneix**
 Per rebre el finançament DUO com a estudiant de la UE has de treballar als Països Baixos una mitjana d'almenys 32 hores al mes. Molts estudiants ho compleixen amb una feina de cap de setmana.
 
-Continua amb la [guia de la beca DUO](https://studexconsulting.eu/ca-beca-duo-holanda.html) per veure si et correspon i amb la d'[allotjament](https://studexconsulting.eu/ca-allotjament-estudiants-holanda.html), que és la despesa que més varia.
+Continua amb la [guia de la beca DUO](https://studexconsulting.eu/ca-beca-duo-holanda.html) per veure si et correspon i amb la d'[allotjament](https://studexconsulting.eu/ca-allotjament-estudiants-holanda.html), que és la despesa que més varia. Ja hi vius? T'[ajudem a demanar la zorgtoeslag i la huurtoeslag](https://studexconsulting.eu/ca-ajuts-paisos-baixos.html).
 
 Fonts: [DUO, imports del finançament 2026](https://duo.nl/particulier/bedragen-studiefinanciering-en-tegemoetkoming.jsp); [DUO, requisits per a estudiants de la UE](https://duo.nl/particulier/studiefinanciering-burgers-eu-eer-zwitserland-of-vk/voorwaarden.jsp); [Staatscourant, taxes oficials 2026-27 i 2027-28](https://zoek.officielebekendmakingen.nl/stcrt-2026-21984.pdf). Els imports de la zorgtoeslag són els del 2026 publicats per Dienst Toeslagen.
 

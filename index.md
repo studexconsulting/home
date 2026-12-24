@@ -7,6 +7,8 @@
 
 Somos estudiantes y graduados de universidades neerlandesas. Te acompañamos en todo el proceso para estudiar en los Países Bajos: elegir carrera y universidad, la solicitud en Studielink, la carta de motivación, las becas DUO y el alojamiento.
 
+**¿Ya vives en los Países Bajos?** [Te ayudamos con la zorgtoeslag y la huurtoeslag](https://studexconsulting.eu/ayudas-paises-bajos.html)
+
 8 ciudades universitarias
 
 24 h para responder a tu consulta
@@ -101,6 +103,28 @@ Un mismo asesor sigue tu caso de principio a fin: sabe en qué punto estás, qu�
    - BSN
    - Primeros trámites
 
+## ¿Ya vives en los Países Bajos? Te ayudamos con la zorgtoeslag y la huurtoeslag.
+
+Son dos ayudas del Gobierno neerlandés: una para el seguro médico y otra para el alquiler. Puedes pedirlas por tu cuenta, gratis. Si prefieres no hacerlo, nos ocupamos nosotros por un precio fijo, sea cual sea tu nacionalidad.
+
+- ### Zorgtoeslag
+
+  45 €
+
+  Ayuda a pagar el seguro médico neerlandés, obligatorio en cuanto tienes un trabajo.
+- ### Huurtoeslag
+
+  45 €
+
+  Ayuda a pagar el alquiler, normalmente de un estudio o piso con entrada, cocina y baño propios.
+- ### Las dos juntas
+
+  75 €
+
+  Nunca nos quedamos un porcentaje de tu ayuda.
+
+También te ayudamos con la beca DUO y la declaración de la renta neerlandesa. [Ver todos los precios](https://studexconsulting.eu/ayudas-paises-bajos.html#prices)
+
 ## Precios claros, sin sorpresas.
 
 Empieza con una consulta gratuita. Si decides seguir, eliges el plan que necesitas y sabes desde el principio lo que vas a pagar.
@@ -155,7 +179,7 @@ Para llegar con plaza, piso y papeles resueltos.
 
 **Sin promesas imposibles:** La admisión y el alojamiento dependen de universidades y caseros. Nosotros ponemos todo de nuestra parte para que llegues preparado.
 
-**¿Ya vives en los Países Bajos?** También te ayudamos con la zorgtoeslag y la huurtoeslag. [Ver el servicio](https://studexconsulting.eu/ayudas-paises-bajos.html)
+**¿Ya vives en los Países Bajos?** También te [ayudamos con la zorgtoeslag y la huurtoeslag](https://studexconsulting.eu/ayudas-paises-bajos.html).
 
 ## Un proceso claro, en cuatro pasos.
 
@@ -343,6 +367,10 @@ Cubrimos las principales universidades de investigación y de ciencias aplicadas
 ### ¿Me ayudáis también con el alojamiento?
 
 Sí. Te orientamos sobre plataformas, estrategia, plazos y presupuesto en cada ciudad. El mercado de alquiler neerlandés es muy competitivo y conviene llegar preparado.
+
+### Ya vivo en los Países Bajos. ¿Me ayudáis con la zorgtoeslag y la huurtoeslag?
+
+Sí, sea cual sea tu nacionalidad. Miramos gratis si podrías tener derecho, preparamos la solicitud y tú la apruebas antes de que la enviemos. Cuesta 45 € por ayuda, o 75 € las dos juntas. Aquí tienes [cómo funciona](https://studexconsulting.eu/ayudas-paises-bajos.html).
 
 ### ¿Studex Consulting es una entidad oficial de las universidades?
 
