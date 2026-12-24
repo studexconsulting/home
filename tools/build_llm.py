@@ -55,13 +55,15 @@ def load(path):
 
 def body(page, whole=True):
     main = BeautifulSoup(str(page["soup"].main), "html.parser")
-    # The study finder lists hundreds of studies: only its own copy has them all
-    studies = main.select_one(".study-list")
+    # The study finder and the quiz list hundreds of studies: only their own copies have them all
+    studies = main.select(".study-list")
     if studies and not whole:
         link = main.new_tag("a", href=md_url(page))
         link.string = md_url(page)
-        studies.replace_with(link)
+        (studies[0].find_parent(class_="faq-list") or studies[0]).insert_before(link)
         link.wrap(main.new_tag("p"))
+        for node in studies:
+            node.decompose()
     for node in main.find_all(string=lambda s: isinstance(s, Comment)):
         node.extract()
     # Forms cannot be filled in from plain text: point to the page that has them
@@ -93,6 +95,8 @@ def body(page, whole=True):
     for term in main.select("dt"):
         if not re.match(r"[\d€]", term.get_text(strip=True)):
             term.append(":")
+    for tag in main.select("summary small"):
+        tag.insert_before("· ")
     for summary in main.find_all("summary"):
         summary.name = "h3"
     for term in main.select("dl > div"):

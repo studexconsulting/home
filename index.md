@@ -73,6 +73,8 @@ Un mismo asesor sigue tu caso de principio a fin: sabe en qué punto estás, qu�
    - Grados y másteres
    - WO y HBO
    - Ciudades
+
+   [Haz el test: ¿qué carrera va contigo?](https://studexconsulting.eu/test-que-estudiar-holanda.html)
 3. ### Carta de motivación y CV
 
    La carta es lo que más pesa en muchas solicitudes. Te ayudamos a encontrar tu historia y a escribir una carta propia, con revisiones hasta que esté lista.
@@ -265,6 +267,8 @@ Formación académica y orientada a la investigación. El grado (bachelor) dura 
 Formación práctica y profesional, con prácticas en empresa. El grado dura normalmente 4 años.
 
 [Buscar entre todos los estudios de seis universidades](https://studexconsulting.eu/buscador-estudios.html)
+
+[¿No sabes qué carrera elegir? Haz el test](https://studexconsulting.eu/test-que-estudiar-holanda.html)
 
 [Ver las 14 universidades en detalle](https://studexconsulting.eu/destinos.html)
 

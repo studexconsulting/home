@@ -55,7 +55,7 @@ La lista oficial, con todos los grados, está en [Studiekeuze123](https://www.st
 2. **Añade el grado en Studielink.** Las notas y los títulos no se suben ahí, sino en el portal de cada universidad, cuyos datos de acceso te llegan después por correo. Por eso conviene no apurar.
 3. **Mira el plazo de los documentos.** No siempre hay margen: TU Delft (Computer Science) y Maastricht (Psychology) los piden también antes del 15 de enero, mientras que IBA da hasta el 31.
 4. **Apunta la fecha de la selección** y comprueba si tienes que inscribirte aparte.
-5. **Añade un plan B** sin numerus fixus. El plazo general es el 1 de mayo.
+5. **Añade un plan B** sin numerus fixus. El plazo general es el 1 de mayo. ¿Te faltan ideas? [Haz el test de estudios](https://studexconsulting.eu/test-que-estudiar-holanda.html).
 
 Para no olvidar nada, usa nuestra [checklist de Studielink](https://studexconsulting.eu/checklist-studielink-2027.html), y si te piden motivación, empieza por la [guía de la carta](https://studexconsulting.eu/carta-motivacion-holanda.html).
 

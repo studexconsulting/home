@@ -1,0 +1,286 @@
+{
+  "questions": [
+    {"id": "school", "max": 3, "es": "¿Qué asignaturas te gustan más?", "ca": "Quines assignatures t'agraden més?", "en": "Which school subjects do you enjoy most?", "options": [
+      {"es": "Matemáticas", "ca": "Matemàtiques", "en": "Maths", "points": {"maths": 3, "econometrics": 2, "physics": 1, "ai": 1, "computing": 1, "economics": 1}},
+      {"es": "Física", "ca": "Física", "en": "Physics", "points": {"physics": 3, "engineering": 2, "chemistry": 1, "maths": 1}},
+      {"es": "Química", "ca": "Química", "en": "Chemistry", "points": {"chemistry": 3, "pharmacy": 3, "biomedical": 1, "medicine": 1, "biology": 1}},
+      {"es": "Biología", "ca": "Biologia", "en": "Biology", "points": {"biology": 3, "biomedical": 2, "medicine": 2, "brain": 2, "health": 1, "pharmacy": 1, "planet": 1}},
+      {"es": "Tecnología e informática", "ca": "Tecnologia i informàtica", "en": "Technology and computing", "points": {"computing": 3, "engineering": 3, "ai": 2}},
+      {"es": "Economía y empresa", "ca": "Economia i empresa", "en": "Economics and business", "points": {"economics": 3, "business": 3, "econometrics": 1, "government": 1}},
+      {"es": "Historia", "ca": "Història", "en": "History", "points": {"history": 3, "ancient": 2, "politics": 1, "law": 1, "regions": 1, "arts": 1}},
+      {"es": "Geografía", "ca": "Geografia", "en": "Geography", "points": {"cities": 3, "planet": 2, "regions": 1, "politics": 1, "society": 1}},
+      {"es": "Filosofía", "ca": "Filosofia", "en": "Philosophy", "points": {"philosophy": 3, "law": 1, "politics": 1, "society": 1, "psychology": 1}},
+      {"es": "Idiomas", "ca": "Idiomes", "en": "Languages", "points": {"languages": 3, "linguistics": 3, "regions": 2, "literature": 1, "communication": 1}},
+      {"es": "Literatura", "ca": "Literatura", "en": "Literature", "points": {"literature": 3, "communication": 1, "philosophy": 1, "history": 1, "languages": 1}},
+      {"es": "Arte, música o teatro", "ca": "Art, música o teatre", "en": "Art, music or drama", "points": {"arts": 3, "communication": 1, "literature": 1, "cities": 1, "ancient": 1}}
+    ]},
+    {"id": "curious", "max": 3, "es": "¿Qué te gustaría entender mejor?", "ca": "Què t'agradaria entendre millor?", "en": "What would you like to understand better?", "options": [
+      {"es": "Cómo piensa la gente", "ca": "Com pensa la gent", "en": "How people think", "points": {"psychology": 3, "brain": 3, "education": 1, "society": 1, "communication": 1, "crime": 1, "linguistics": 1}},
+      {"es": "Cómo funciona el cuerpo", "ca": "Com funciona el cos", "en": "How the body works", "points": {"medicine": 3, "biomedical": 3, "health": 2, "pharmacy": 2, "biology": 1, "brain": 1}},
+      {"es": "La naturaleza y el clima", "ca": "La natura i el clima", "en": "Nature and the climate", "points": {"biology": 3, "planet": 3}},
+      {"es": "Átomos, energía y estrellas", "ca": "Àtoms, energia i estrelles", "en": "Atoms, energy and stars", "points": {"physics": 3, "chemistry": 3, "engineering": 1}},
+      {"es": "Robots, apps e IA", "ca": "Robots, apps i IA", "en": "Robots, apps and AI", "points": {"ai": 3, "computing": 3, "engineering": 2, "brain": 1}},
+      {"es": "El dinero y las empresas", "ca": "Els diners i les empreses", "en": "Money and companies", "points": {"economics": 3, "business": 3, "econometrics": 1}},
+      {"es": "La política y los conflictos", "ca": "La política i els conflictes", "en": "Politics and conflicts", "points": {"politics": 3, "government": 2, "history": 1, "regions": 1, "crime": 1}},
+      {"es": "El crimen y la justicia", "ca": "El crim i la justícia", "en": "Crime and justice", "points": {"law": 3, "crime": 3, "politics": 1, "philosophy": 1}},
+      {"es": "La desigualdad y las migraciones", "ca": "La desigualtat i les migracions", "en": "Inequality and migration", "points": {"society": 3, "government": 2, "politics": 1, "cities": 1, "education": 1, "economics": 1, "health": 1}},
+      {"es": "Cómo se vivía hace siglos", "ca": "Com es vivia fa segles", "en": "How people lived centuries ago", "points": {"history": 3, "ancient": 3, "arts": 1}},
+      {"es": "Otros idiomas y culturas", "ca": "Altres llengües i cultures", "en": "Other languages and cultures", "points": {"languages": 3, "regions": 3, "linguistics": 2, "society": 1}},
+      {"es": "Películas, libros y arte", "ca": "Pel·lícules, llibres i art", "en": "Films, books and art", "points": {"arts": 3, "literature": 2, "communication": 1}},
+      {"es": "Medios y redes sociales", "ca": "Mitjans i xarxes socials", "en": "Media and social networks", "points": {"communication": 3, "psychology": 1}},
+      {"es": "Cómo aprenden los niños", "ca": "Com aprenen els infants", "en": "How children learn", "points": {"education": 3, "psychology": 1, "linguistics": 1}},
+      {"es": "Las grandes preguntas de la vida", "ca": "Les grans preguntes de la vida", "en": "The big questions of life", "points": {"philosophy": 3}}
+    ]},
+    {"id": "doing", "max": 3, "es": "¿Qué te gusta hacer?", "ca": "Què t'agrada fer?", "en": "What do you like doing?", "options": [
+      {"es": "Leer y escribir", "ca": "Llegir i escriure", "en": "Reading and writing", "points": {"literature": 2, "history": 2, "law": 2, "philosophy": 2, "languages": 1, "linguistics": 1, "politics": 1, "ancient": 1}},
+      {"es": "Debatir y convencer", "ca": "Debatre i convèncer", "en": "Debating and convincing", "points": {"law": 2, "politics": 2, "philosophy": 2, "government": 1, "communication": 1, "crime": 1, "business": 1}},
+      {"es": "Resolver problemas con números", "ca": "Resoldre problemes amb números", "en": "Solving problems with numbers", "points": {"maths": 3, "physics": 2, "econometrics": 2, "ai": 1, "computing": 1, "economics": 1}},
+      {"es": "Programar y construir cosas", "ca": "Programar i construir coses", "en": "Programming and building things", "points": {"computing": 3, "ai": 2, "engineering": 2}},
+      {"es": "Hacer experimentos", "ca": "Fer experiments", "en": "Doing experiments", "points": {"chemistry": 3, "biology": 2, "biomedical": 2, "pharmacy": 2, "physics": 1, "medicine": 1, "brain": 1}},
+      {"es": "Escuchar y ayudar", "ca": "Escoltar i ajudar", "en": "Listening and helping", "points": {"psychology": 3, "education": 3, "medicine": 2, "health": 2, "society": 1, "crime": 1}},
+      {"es": "Organizar equipos y planes", "ca": "Organitzar equips i plans", "en": "Organising people and plans", "points": {"business": 3, "government": 3, "economics": 1, "health": 1}},
+      {"es": "Crear y diseñar", "ca": "Crear i dissenyar", "en": "Creating and designing", "points": {"arts": 3, "communication": 2, "cities": 2, "engineering": 1}},
+      {"es": "Salir y explorar", "ca": "Sortir i explorar", "en": "Getting out and exploring", "points": {"planet": 2, "ancient": 2, "biology": 1, "cities": 1, "regions": 1, "society": 1}},
+      {"es": "Buscar patrones en los datos", "ca": "Buscar patrons en les dades", "en": "Finding patterns in data", "points": {"econometrics": 3, "ai": 2, "economics": 1, "brain": 1, "maths": 1, "psychology": 1, "crime": 1, "linguistics": 1}}
+    ]},
+    {"id": "future", "max": 2, "es": "¿A qué te gustaría dedicarte?", "ca": "A què t'agradaria dedicar-te?", "en": "What would you like to do one day?", "options": [
+      {"es": "Cuidar la salud de la gente", "ca": "Cuidar la salut de la gent", "en": "Looking after people's health", "points": {"medicine": 3, "health": 3, "pharmacy": 2, "biomedical": 2, "psychology": 2, "brain": 1}},
+      {"es": "Descubrir algo nuevo", "ca": "Descobrir alguna cosa nova", "en": "Discovering something new", "points": {"physics": 2, "biology": 2, "chemistry": 2, "biomedical": 2, "brain": 2, "maths": 1, "ancient": 1, "linguistics": 1, "history": 1}},
+      {"es": "Inventar tecnología", "ca": "Inventar tecnologia", "en": "Inventing technology", "points": {"engineering": 3, "computing": 2, "ai": 2, "physics": 1, "biomedical": 1, "chemistry": 1}},
+      {"es": "Crear o dirigir una empresa", "ca": "Crear o dirigir una empresa", "en": "Starting or running a company", "points": {"business": 3, "economics": 1}},
+      {"es": "Defender los derechos de la gente", "ca": "Defensar els drets de la gent", "en": "Defending people's rights", "points": {"law": 3, "society": 1, "crime": 1, "politics": 1}},
+      {"es": "Luchar contra el crimen", "ca": "Lluitar contra el crim", "en": "Fighting crime", "points": {"crime": 3, "law": 1, "politics": 1}},
+      {"es": "Trabajar en otros países", "ca": "Treballar en altres països", "en": "Working in other countries", "points": {"politics": 2, "regions": 2, "languages": 2, "law": 1, "business": 1}},
+      {"es": "Hacer la sociedad más justa", "ca": "Fer la societat més justa", "en": "Making society fairer", "points": {"society": 3, "government": 3, "politics": 1, "education": 1, "health": 1, "cities": 1}},
+      {"es": "Proteger el planeta", "ca": "Protegir el planeta", "en": "Protecting the planet", "points": {"planet": 3, "biology": 1, "engineering": 1, "cities": 1}},
+      {"es": "Enseñar", "ca": "Ensenyar", "en": "Teaching", "points": {"education": 3, "history": 1, "maths": 1, "languages": 1, "literature": 1}},
+      {"es": "Contar historias", "ca": "Explicar històries", "en": "Telling stories", "points": {"communication": 3, "literature": 2, "arts": 2, "history": 1}},
+      {"es": "Tomar decisiones con datos", "ca": "Prendre decisions amb dades", "en": "Making decisions with data", "points": {"econometrics": 3, "economics": 2, "ai": 1, "business": 1}}
+    ]},
+    {"id": "maths", "max": 1, "es": "¿Cómo te llevas con las matemáticas?", "ca": "Com et portes amb les matemàtiques?", "en": "How do you get on with maths?", "options": [
+      {"es": "Me gustan las mates", "ca": "M'agraden les mates", "en": "I enjoy maths", "points": {"maths": 2, "econometrics": 1, "physics": 1, "ai": 1, "economics": 1, "engineering": 1}},
+      {"es": "Me defiendo con las mates", "ca": "Me'n surto amb les mates", "en": "I can manage maths"},
+      {"es": "Cuantas menos mates, mejor", "ca": "Com menys mates, millor", "en": "The less maths, the better", "points": {"maths": -9, "econometrics": -9, "physics": -9, "economics": -3, "ai": -3, "engineering": -3, "computing": -2, "chemistry": -2}}
+    ]},
+    {"id": "breadth", "max": 1, "es": "¿Una materia o varias a la vez?", "ca": "Una matèria o diverses alhora?", "en": "One subject or several at once?", "options": [
+      {"es": "Una sola, a fondo", "ca": "Una de sola, a fons", "en": "Just one, in depth"},
+      {"es": "Varias, y elegir sobre la marcha", "ca": "Diverses, i triar sobre la marxa", "en": "Several subjects, choosing as I go", "points": {"broad": 14}},
+      {"es": "Todavía no lo sé", "ca": "Encara no ho sé", "en": "I don't know yet", "points": {"broad": 6}}
+    ]},
+    {"id": "language", "max": 1, "es": "¿En qué idioma quieres estudiar?", "ca": "En quina llengua vols estudiar?", "en": "Which language do you want to study in?", "options": [
+      {"es": "En inglés", "ca": "En anglès", "en": "In English", "only": "en"},
+      {"es": "En neerlandés", "ca": "En neerlandès", "en": "In Dutch", "only": "nl"},
+      {"es": "En cualquiera de los dos", "ca": "En qualsevol de les dues", "en": "Either of them"}
+    ]}
+  ],
+  "areas": {
+    "law": {
+      "es": ["Derecho", "Cómo se hacen y se aplican las leyes. En neerlandés se estudia sobre todo el derecho de los Países Bajos; en inglés, el europeo y el internacional."],
+      "ca": ["Dret", "Com es fan i s'apliquen les lleis. En neerlandès s'estudia sobretot el dret dels Països Baixos; en anglès, l'europeu i l'internacional."],
+      "en": ["Law", "How laws are made and applied. In Dutch you mostly study the law of the Netherlands; in English, European and international law."],
+      "studies": ["International and European Law", "European Law School", "International Justice", "Politics, Psychology, Law and Economics", "Law", "Rechtsgeleerdheid", "Rechtsgeleerdheid: Nederlands Recht", "Rechtsgeleerdheid: Internationaal en Europees recht", "Rechtsgeleerdheid: Utrecht Law College", "Rechtsgeleerdheid: IT-recht", "Rechtsgeleerdheid: Juridische Bestuurskunde", "Notarial Law", "Rechtsgeleerdheid: Notarieel Recht", "Tax Law", "Fiscaal Recht", "Rechtsgeleerdheid: Fiscaal Recht", "Dubbelstudie Economie en Recht", "Dubbelstudie Recht en Bedrijfskunde", "Rechtsgeleerdheid (deeltijd)", "Fiscaal Recht (deeltijd)"]
+    },
+    "crime": {
+      "es": ["Criminología y seguridad", "Por qué se cometen delitos y cómo se protege una sociedad del crimen, el terrorismo o los ciberataques."],
+      "ca": ["Criminologia i seguretat", "Per què es cometen delictes i com es protegeix una societat del crim, el terrorisme o els ciberatacs."],
+      "en": ["Crime and security", "Why people commit crimes, and how a society protects itself from crime, terrorism or cyberattacks."],
+      "studies": ["Security Studies", "Criminology", "Criminologie", "Cybersecurity & Cybercrime"]
+    },
+    "politics": {
+      "es": ["Política y relaciones internacionales", "Quién tiene el poder, cómo se relacionan los países y por qué empiezan los conflictos."],
+      "ca": ["Política i relacions internacionals", "Qui té el poder, com es relacionen els països i per què comencen els conflictes."],
+      "en": ["Politics and international relations", "Who holds power, how countries deal with each other and why conflicts start."],
+      "studies": ["Political Science", "International Relations and International Organization", "International Relations and Organisations", "World Politics", "European Studies", "International Studies", "Global Studies", "Global Politics & Sustainability", "Politics, Psychology, Law and Economics", "Philosophy, Politics and Economics", "Governance, Economics and Development", "National and International Politics", "Politiek, cultuur en religie"]
+    },
+    "government": {
+      "es": ["Administración pública", "Cómo funcionan los gobiernos y las organizaciones públicas, y cómo afrontan problemas como la migración o la sanidad."],
+      "ca": ["Administració pública", "Com funcionen els governs i les organitzacions públiques, i com afronten problemes com la migració o la sanitat."],
+      "en": ["Public administration", "How governments and public organisations work, and how they tackle problems such as migration or healthcare."],
+      "studies": ["Management of International Social Challenges", "Governance, Economics and Development", "Public Administration Science", "Bestuurskunde", "Policy, Public Administration and Organisation", "Bestuurs- en organisatiewetenschap", "Economics, Public Administration and Management", "Digitalisation, Governance and Society", "Rechtsgeleerdheid: Juridische Bestuurskunde"]
+    },
+    "economics": {
+      "es": ["Economía", "Cómo usan el dinero las personas, las empresas y los países. Con bastantes matemáticas y estadística."],
+      "ca": ["Economia", "Com fan servir els diners les persones, les empreses i els països. Amb força matemàtiques i estadística."],
+      "en": ["Economics", "How people, companies and countries use their money. With quite a lot of maths and statistics."],
+      "studies": ["Economics and Business Economics", "International Bachelor Economics and Business Economics", "Economics and Business Economics - Economics", "Economics and Business Economics - International Economics and Sustainable Development", "Economics and Business Economics - Business Economics", "Philosophy, Politics and Economics", "Double bachelor in Economics and Philosophy of Economics", "Double bachelor BSc² in Econometrics and Economics", "Economie en Bedrijfseconomie", "Economie & Samenleving", "Economics and Mathematics", "Fiscale Economie", "Economics, Public Administration and Management", "Dubbelstudie Economie en Recht"]
+    },
+    "business": {
+      "es": ["Empresa", "Cómo se dirige una empresa: estrategia, marketing, finanzas y personas."],
+      "ca": ["Empresa", "Com es dirigeix una empresa: estratègia, màrqueting, finances i persones."],
+      "en": ["Business", "How a company is run: strategy, marketing, finance and people."],
+      "studies": ["International Business", "Bachelor International Business Administration", "Business Administration", "Business Engineering", "Industrial Engineering and Management", "Bedrijfskunde", "Bedrijfskunde - Business and Management", "Bedrijfskunde - Accountancy and Controlling", "Bedrijfskunde - Technology Management", "Dubbelstudie Recht en Bedrijfskunde", "Informatica: Business, Technologie & Management"]
+    },
+    "econometrics": {
+      "es": ["Econometría y datos de empresa", "Matemáticas, estadística y programación para resolver problemas de economía y empresa."],
+      "ca": ["Econometria i dades d'empresa", "Matemàtiques, estadística i programació per resoldre problemes d'economia i empresa."],
+      "en": ["Econometrics and business data", "Maths, statistics and programming to solve problems in economics and business."],
+      "studies": ["Econometrics and Data Science", "Econometrics and Operations Research", "Econometrics & Operations Research", "International Bachelor Econometrics and Operations Research", "Business Analytics", "Actuarial Science", "Double bachelor BSc² in Econometrics and Economics", "Double bachelor in Econometrics and Philosophy of Econometrics", "Econometrie en Operationele Research", "Economics and Mathematics"]
+    },
+    "psychology": {
+      "es": ["Psicología", "Cómo piensa, siente y se comporta la gente. Con más estadística de la que muchos esperan."],
+      "ca": ["Psicologia", "Com pensa, sent i es comporta la gent. Amb més estadística de la que molts esperen."],
+      "en": ["Psychology", "How people think, feel and behave. With more statistics than many expect."],
+      "studies": ["Psychology", "International Bachelor in Psychology", "Psychologie"]
+    },
+    "brain": {
+      "es": ["Cerebro y mente", "Cómo funciona el cerebro, de las células al lenguaje, con biología, psicología e informática."],
+      "ca": ["Cervell i ment", "Com funciona el cervell, de les cèl·lules al llenguatge, amb biologia, psicologia i informàtica."],
+      "en": ["Brain and mind", "How the brain works, from cells to language, with biology, psychology and computing."],
+      "studies": ["Brain Science", "Psychobiology", "Cognition, Language and Communication"]
+    },
+    "society": {
+      "es": ["Sociología y antropología", "Cómo vivimos en grupo: desigualdad, migraciones, familia y diferencias entre culturas."],
+      "ca": ["Sociologia i antropologia", "Com vivim en grup: desigualtat, migracions, família i diferències entre cultures."],
+      "en": ["Sociology and anthropology", "How we live together: inequality, migration, family and differences between cultures."],
+      "studies": ["Sociology", "Cultural Anthropology and Development Sociology", "Global Studies", "Culture, History and Society", "Computational Social Science", "Sociologie", "Culturele antropologie", "Interdisciplinaire sociale wetenschap"]
+    },
+    "education": {
+      "es": ["Educación y pedagogía", "Cómo crecen y aprenden los niños, y cómo enseñarles o ayudarles cuando algo va mal."],
+      "ca": ["Educació i pedagogia", "Com creixen i aprenen els infants, i com ensenyar-los o ajudar-los quan alguna cosa va malament."],
+      "en": ["Education and child studies", "How children grow and learn, and how to teach them or help them when something goes wrong."],
+      "studies": ["Pedagogical Sciences", "Pedagogische Wetenschappen", "Onderwijswetenschappen", "Academic Teacher Training", "Academische lerarenopleiding primair onderwijs", "Academische opleiding leraar basisonderwijs", "Universitaire Pabo van Amsterdam (Pedagogische wetenschappen)"]
+    },
+    "communication": {
+      "es": ["Comunicación y medios", "Cómo influyen los medios y las redes sociales en lo que pensamos, y cómo hacer llegar un mensaje."],
+      "ca": ["Comunicació i mitjans", "Com influeixen els mitjans i les xarxes socials en el que pensem, i com fer arribar un missatge."],
+      "en": ["Communication and media", "How media and social networks shape what we think, and how to get a message across."],
+      "studies": ["Global Communication Science (Communication Science)", "International Bachelor Communication and Media", "Communication and Information Studies", "Media Studies", "Media and Culture", "Media and Information", "Digital Society", "Arts, Culture and Media", "Communicatie- en informatiewetenschappen", "Film and Literary Studies"]
+    },
+    "arts": {
+      "es": ["Arte y cultura", "Arte, música, teatro y cine: de dónde vienen, qué significan y qué papel tienen en la sociedad. Aquí el arte se estudia más que se practica."],
+      "ca": ["Art i cultura", "Art, música, teatre i cinema: d'on venen, què signifiquen i quin paper tenen en la societat. Aquí l'art s'estudia més que no pas es practica."],
+      "en": ["Art and culture", "Art, music, theatre and film: where they come from, what they mean and their place in society. Here you study art more than you make it."],
+      "studies": ["Art History", "Arts, Culture and Media", "Arts, Media and Society", "International Bachelor Arts and Culture Studies", "Arts and Culture", "Global Arts, Culture and Politics (Cultural Studies)", "Media and Culture", "Dual Degree in Arts and Sciences", "Kunstgeschiedenis", "Muziekwetenschap", "Theaterwetenschap", "Film and Literary Studies"]
+    },
+    "literature": {
+      "es": ["Inglés y literatura", "Novelas, cine y lengua inglesa, y lo que cuentan de cada época y de cada lugar."],
+      "ca": ["Anglès i literatura", "Novel·les, cinema i llengua anglesa, i el que expliquen de cada època i de cada lloc."],
+      "en": ["English and literature", "Novels, film and the English language, and what they tell us about each time and place."],
+      "studies": ["English Language and Culture", "Literary Studies", "Literary and Cultural Analysis (Literary Studies)", "American Studies", "Film and Literary Studies"]
+    },
+    "languages": {
+      "es": ["Lenguas y culturas de Europa", "Un idioma europeo, como el francés, el alemán o el neerlandés, con su literatura, su historia y su sociedad."],
+      "ca": ["Llengües i cultures d'Europa", "Una llengua europea, com el francès, l'alemany o el neerlandès, amb la seva literatura, la seva història i la seva societat."],
+      "en": ["European languages and cultures", "A European language, such as French, German or Dutch, with its literature, history and society."],
+      "studies": ["European Languages, Cultures and Politics", "English Language and Culture", "French Language and Culture", "Franse taal en cultuur", "German Language and Culture", "Duitslandstudies (Duitse taal en cultuur)", "Italian Language and Culture", "Italië studies (Italiaanse taal en cultuur)", "Spaanse taal en cultuur", "Spaanse en Latijns-Amerikaanse studies (Spaanse taal en cultuur)", "Scandinavië studies (Scandinavische talen en culturen)", "Slavische talen en culturen", "Russian Studies", "Nieuwgriekse taal en cultuur", "Dutch Language and Culture", "Nederlandse taal en cultuur", "Dutch Languages and Cultures", "Dutch Studies", "Friese taal en cultuur"]
+    },
+    "regions": {
+      "es": ["Culturas del mundo", "Una región del mundo, como Asia, África, Oriente Medio o América: sus idiomas, su historia y su política."],
+      "ca": ["Cultures del món", "Una regió del món, com l'Àsia, l'Àfrica, l'Orient Mitjà o Amèrica: les seves llengües, la seva història i la seva política."],
+      "en": ["World cultures", "One part of the world, such as Asia, Africa, the Middle East or the Americas: its languages, history and politics."],
+      "studies": ["International Studies", "African Studies", "South and Southeast Asian Studies", "American Studies", "Chinese Studies", "Japanese Studies", "Korean Studies", "Middle Eastern Studies", "Modern Middle Eastern Studies", "Arabic Language and Culture", "Arabische taal en cultuur", "Hebrew Language and Culture", "Hebreeuwse taal en cultuur", "Persian Language and Culture", "Turkish Language and Culture", "Latin American Studies", "Spaanse en Latijns-Amerikaanse studies (Spaanse taal en cultuur)", "Russian Studies"]
+    },
+    "linguistics": {
+      "es": ["Lingüística", "Cómo funciona el lenguaje: cómo lo aprendemos, cómo cambia y qué tienen en común los idiomas."],
+      "ca": ["Lingüística", "Com funciona el llenguatge: com l'aprenem, com canvia i què tenen en comú les llengües."],
+      "en": ["Linguistics", "How language works: how we learn it, how it changes and what languages have in common."],
+      "studies": ["Linguistics", "Sign Language Linguistics (Linguistics)", "Cognition, Language and Communication"]
+    },
+    "history": {
+      "es": ["Historia", "Cómo el pasado explica el mundo de hoy, trabajando con documentos, imágenes y otras fuentes."],
+      "ca": ["Història", "Com el passat explica el món d'avui, treballant amb documents, imatges i altres fonts."],
+      "en": ["History", "How the past explains today's world, working with documents, images and other sources."],
+      "studies": ["History", "International Bachelor History", "Culture, History and Society", "Geschiedenis"]
+    },
+    "ancient": {
+      "es": ["Arqueología y mundo antiguo", "Las civilizaciones antiguas a través de lo que dejaron: objetos, edificios y textos en griego, latín y otras lenguas."],
+      "ca": ["Arqueologia i món antic", "Les civilitzacions antigues a través del que van deixar: objectes, edificis i textos en grec, llatí i altres llengües."],
+      "en": ["Archaeology and the ancient world", "Ancient civilisations through what they left behind: objects, buildings and texts in Greek, Latin and other languages."],
+      "studies": ["Archaeology", "Archaeology (joint degree)", "Ancient Studies (joint degree)", "Classics", "Griekse en Latijnse taal en cultuur (joint degree)", "Ancient Near Eastern Studies"]
+    },
+    "philosophy": {
+      "es": ["Filosofía y religión", "Las grandes preguntas sobre la verdad, el bien y las creencias, y cómo razonar sobre ellas."],
+      "ca": ["Filosofia i religió", "Les grans preguntes sobre la veritat, el bé i les creences, i com raonar-hi."],
+      "en": ["Philosophy and religion", "The big questions about truth, right and wrong, and belief, and how to reason about them."],
+      "studies": ["Philosophy: Global and Comparative Perspectives", "Philosophy, Politics and Economics", "Religious Studies", "Double bachelor in Economics and Philosophy of Economics", "Double bachelor in Econometrics and Philosophy of Econometrics", "Philosophy", "Filosofie", "Religiewetenschappen", "Politiek, cultuur en religie", "Theologie"]
+    },
+    "medicine": {
+      "es": ["Medicina, odontología y veterinaria", "Aprender a diagnosticar y tratar a personas o animales."],
+      "ca": ["Medicina, odontologia i veterinària", "Aprendre a diagnosticar i tractar persones o animals."],
+      "en": ["Medicine, dentistry and veterinary medicine", "Learning to diagnose and treat people or animals."],
+      "studies": ["Medicine", "Geneeskunde", "Tandheelkunde", "Diergeneeskunde"]
+    },
+    "biomedical": {
+      "es": ["Ciencias biomédicas", "Qué pasa en el cuerpo cuando enfermamos, y cómo se desarrollan nuevos tratamientos y tecnología médica."],
+      "ca": ["Ciències biomèdiques", "Què passa al cos quan emmalaltim, i com es desenvolupen nous tractaments i tecnologia mèdica."],
+      "en": ["Biomedical sciences", "What happens in the body when we fall ill, and how new treatments and medical technology are developed."],
+      "studies": ["Biomedical Sciences", "Biomedical Engineering", "Regenerative Medicine and Technology", "Biomedische wetenschappen", "Clinical Technology", "Klinische Technologie"]
+    },
+    "pharmacy": {
+      "es": ["Farmacia", "Cómo actúan los medicamentos, cómo se desarrollan y cómo usarlos bien."],
+      "ca": ["Farmàcia", "Com actuen els medicaments, com es desenvolupen i com fer-los servir bé."],
+      "en": ["Pharmacy", "How medicines work, how they are developed and how to use them well."],
+      "studies": ["Pharmacy: College of Pharmaceutical Sciences", "Farmacie", "Bio-Pharmaceutical Sciences"]
+    },
+    "health": {
+      "es": ["Salud y sociedad", "Qué nos mantiene sanos, cómo nos movemos y cómo se organiza la sanidad."],
+      "ca": ["Salut i societat", "Què ens manté sans, com ens movem i com s'organitza la sanitat."],
+      "en": ["Health and society", "What keeps us healthy, how we move and how healthcare is organised."],
+      "studies": ["European Public Health", "Health Sciences", "Gezondheidswetenschappen, Beleid & Management Gezondheidszorg, BMG", "Zorg, gezondheid en samenleving", "Bewegingswetenschappen", "Medische informatiekunde"]
+    },
+    "biology": {
+      "es": ["Biología y ciencias de la vida", "Los seres vivos, de las moléculas y las células a los animales, las plantas y los ecosistemas."],
+      "ca": ["Biologia i ciències de la vida", "Els éssers vius, de les molècules i les cèl·lules als animals, les plantes i els ecosistemes."],
+      "en": ["Biology and life sciences", "Living things, from molecules and cells to animals, plants and ecosystems."],
+      "studies": ["Biology", "Life Science and Technology", "Molecular and Biophysical Life Sciences", "Sustainable Bioscience", "Nanobiology", "Maastricht Science Programme", "Biologie"]
+    },
+    "chemistry": {
+      "es": ["Química", "De qué está hecho todo, cómo reaccionan las sustancias y cómo crear otras nuevas."],
+      "ca": ["Química", "De què està fet tot, com reaccionen les substàncies i com crear-ne de noves."],
+      "en": ["Chemistry", "What everything is made of, how substances react and how to create new ones."],
+      "studies": ["Chemistry", "Chemical Engineering", "Maastricht Science Programme", "Scheikunde", "Molecular Science and Technology", "Natuur- en Sterrenkunde & Scheikunde"]
+    },
+    "physics": {
+      "es": ["Física y astronomía", "Las leyes de la naturaleza, de las partículas a las galaxias. Con muchas matemáticas."],
+      "ca": ["Física i astronomia", "Les lleis de la natura, de les partícules a les galàxies. Amb moltes matemàtiques."],
+      "en": ["Physics and astronomy", "The laws of nature, from particles to galaxies. With a lot of maths."],
+      "studies": ["Physics", "Applied Physics", "Astronomy", "Maastricht Science Programme", "Physics and Astronomy", "Natuur- en Sterrenkunde", "Natuur- en Sterrenkunde & Wiskunde", "Natuur- en Sterrenkunde & Scheikunde"]
+    },
+    "maths": {
+      "es": ["Matemáticas", "Patrones, lógica y demostraciones, y cómo usarlas para resolver problemas reales."],
+      "ca": ["Matemàtiques", "Patrons, lògica i demostracions, i com fer-les servir per resoldre problemes reals."],
+      "en": ["Mathematics", "Patterns, logic and proofs, and how to use them to solve real problems."],
+      "studies": ["Mathematics", "Applied Mathematics", "Wiskunde", "Informatica & Wiskunde", "Natuur- en Sterrenkunde & Wiskunde", "Economics and Mathematics"]
+    },
+    "computing": {
+      "es": ["Informática", "Cómo diseñar programas y sistemas que funcionen bien y sean útiles para la gente."],
+      "ca": ["Informàtica", "Com dissenyar programes i sistemes que funcionin bé i siguin útils per a la gent."],
+      "en": ["Computer science", "How to design software and systems that work well and are useful to people."],
+      "studies": ["Computer Science", "Computing Science", "Information Science", "Informatica", "Informatica: Gametechnologie", "Informatica: Business, Technologie & Management", "Informatica & Informatiekunde", "Informatica & Wiskunde", "Informatiekunde", "Information Studies", "Medische informatiekunde", "Cybersecurity & Cybercrime"]
+    },
+    "ai": {
+      "es": ["Inteligencia artificial y datos", "Cómo hacer que los ordenadores aprendan de los datos, y qué supone eso para la sociedad. Con programación y matemáticas."],
+      "ca": ["Intel·ligència artificial i dades", "Com fer que els ordinadors aprenguin de les dades, i què suposa això per a la societat. Amb programació i matemàtiques."],
+      "en": ["Artificial intelligence and data", "How to make computers learn from data, and what that means for society. With programming and maths."],
+      "studies": ["Artificial Intelligence", "Data Science and Artificial Intelligence", "Data Science & Society", "Information Science", "Computational Social Science", "Kunstmatige intelligentie"]
+    },
+    "engineering": {
+      "es": ["Ingeniería e innovación", "Cómo convertir la ciencia en productos, procesos y soluciones que funcionan. Con matemáticas. Si buscas arquitectura, diseño industrial o aeroespacial, mira también TU Delft."],
+      "ca": ["Enginyeria i innovació", "Com convertir la ciència en productes, processos i solucions que funcionen. Amb matemàtiques. Si busques arquitectura, disseny industrial o aeroespacial, mira també TU Delft."],
+      "en": ["Engineering and innovation", "How to turn science into products, processes and solutions that work. With maths. For architecture, industrial design or aerospace, look at TU Delft too."],
+      "studies": ["Industrial Engineering and Management", "Biomedical Engineering", "Chemical Engineering", "Applied Physics", "Circular Engineering", "Business Engineering", "Natuurwetenschap en innovatiemanagement", "Science, Technology & Innovation"]
+    },
+    "planet": {
+      "es": ["Sostenibilidad y planeta", "Clima, energía, alimentos y naturaleza, y qué hacer para cuidar el planeta."],
+      "ca": ["Sostenibilitat i planeta", "Clima, energia, aliments i natura, i què fer per cuidar el planeta."],
+      "en": ["Sustainability and the planet", "Climate, energy, food and nature, and what to do to look after the planet."],
+      "studies": ["Global Sustainability Science", "Science for Sustainable Societies", "Earth, Energy and Sustainability", "Global Politics & Sustainability", "Sustainable Bioscience", "Circular Engineering", "Urban Sustainability Studies", "University College Venlo", "Future Planet Studies", "Aardwetenschappen"]
+    },
+    "cities": {
+      "es": ["Ciudades y geografía", "Cómo cambian las ciudades y las regiones, quién vive en ellas y cómo planificarlas mejor."],
+      "ca": ["Ciutats i geografia", "Com canvien les ciutats i les regions, qui hi viu i com planificar-les millor."],
+      "en": ["Cities and geography", "How cities and regions change, who lives in them and how to plan them better."],
+      "studies": ["Human Geography and Planning", "Urban Studies", "Spatial Planning and Design", "Urban Sustainability Studies", "Sociale geografie en planologie"]
+    },
+    "broad": {
+      "es": ["Varias materias a la vez", "Liberal Arts and Sciences y otros bachelors amplios: pruebas varias materias y luego eliges en qué especializarte."],
+      "ca": ["Diverses matèries alhora", "Liberal Arts and Sciences i altres bachelors amplis: proves diverses matèries i després tries en què especialitzar-te."],
+      "en": ["Several subjects at once", "Liberal Arts and Sciences and other broad bachelor's: you try several subjects and then choose what to specialise in."],
+      "studies": ["Liberal Arts and Sciences (joint degree)", "Liberal Arts and Sciences: Global Challenges - Leiden University College", "Liberal Arts and Sciences", "University College Utrecht", "University College Maastricht", "University College Roosevelt", "Maastricht Science Programme", "University College Venlo", "Politics, Psychology, Law and Economics", "Philosophy, Politics and Economics", "Bèta-gamma (Natural and Social Sciences)", "Taal- en cultuurstudies"]
+    }
+  },
+  "left out": {
+    "Philosophy of a specific discipline": "only for students who already do another bachelor's",
+    "Bachelor in Philosophy of a Specific Discipline": "a second degree for students who already do another bachelor's"
+  }
+}

@@ -322,6 +322,7 @@ strong { font-weight: 600; color: var(--navy-ink); }
 .service p { margin-top: 10px; }
 .service-tags { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 14px; list-style: none; padding: 0; font-size: .86rem; color: var(--muted); }
 .service-tags li { position: relative; }
+.service .service-link { margin-top: 18px; }
 .service-tags li + li::before { content: ""; position: absolute; left: -11px; top: 50%; width: 4px; height: 4px; border-radius: 50%; background: var(--sky); transform: translateY(-50%); }
 
 /* --- process --------------------------------------------------------------- */
@@ -592,7 +593,7 @@ strong { font-weight: 600; color: var(--navy-ink); }
   transition: background-color .2s var(--ease), color .2s var(--ease), border-color .2s var(--ease);
 }
 .chip:hover { border-color: var(--navy); }
-.chip[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: var(--white); }
+.chip[aria-pressed="true"], input:checked + .chip { background: var(--navy); border-color: var(--navy); color: var(--white); }
 .filter-count { font-size: .9rem; color: var(--muted); }
 
 .uni-group + .uni-group { margin-top: clamp(56px, 7vw, 96px); }
@@ -1029,12 +1030,13 @@ strong { font-weight: 600; color: var(--navy-ink); }
 /* --- buscador de estudios -------------------------------------------------- */
 html:not(.js) .finder-form, html:not(.js) .study-ask { display: none; }
 /* Hasta que el buscador arranca se ven solo los primeros, como después */
-.js:not(.js-fallback) .study-list:not(.is-ready) > li:nth-child(n+31) { display: none; }
+.js:not(.js-fallback) .finder .study-list:not(.is-ready) > li:nth-child(n+31) { display: none; }
 .section--finder { padding-top: clamp(32px, 4vw, 56px); }
 .finder-form { grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 22px 32px; border-top: 0; padding-top: 0; margin-bottom: 0; }
 .finder-form > * { grid-column: 1 / -1; }
 .finder-search label { font-family: var(--ff-serif); font-weight: 400; font-size: clamp(1.6rem, 1.3rem + 1.1vw, 2.1rem); line-height: 1.2; letter-spacing: -.01em; }
 .finder-search input { padding: 17px 18px; font-size: 1.15rem; }
+.finder-search p { margin-top: 10px; font-size: .98rem; color: var(--muted); }
 .finder-rows { display: grid; gap: 14px; }
 .finder-form .filter-row > span, .finder-field label {
   font-size: .78rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); min-width: 116px;
@@ -1075,6 +1077,39 @@ html:not(.js) .finder-form, html:not(.js) .study-ask { display: none; }
 }
 .form { scroll-margin-top: calc(var(--header-h) + 24px); }
 .form-study { grid-column: 1 / -1; padding: 14px 18px; border-left: 2px solid var(--sky); background: var(--sky-50); border-radius: 0 var(--radius) var(--radius) 0; font-size: .98rem; color: var(--navy-ink); }
+
+/* --- test «¿Qué carrera va contigo?» --------------------------------------- */
+html:not(.js) .quiz, .js-fallback .quiz, .quiz[hidden], .quiz-question[hidden], .quiz-foot [hidden], .quiz-result[hidden] { display: none; }
+.quiz-bar { height: 2px; margin-bottom: clamp(28px, 4vw, 48px); background: var(--line); }
+.quiz-bar span { display: block; width: 14.3%; height: 100%; background: var(--sky); transition: width .35s var(--ease); }
+.quiz-question { animation: rise .35s var(--ease); }
+.quiz-question h2, .quiz-result h2 { font-size: clamp(1.75rem, 1.3rem + 1.4vw, 2.4rem); line-height: 1.15; }
+.quiz-question h2:focus-visible, .quiz-result h2:focus-visible { outline: none; }
+.quiz-question .faq-aside p { margin-top: 12px; color: var(--muted); }
+.quiz-question .faq-aside .quiz-step { margin: 0 0 8px; font-size: .9rem; }
+.quiz-options { display: flex; flex-wrap: wrap; align-content: flex-start; gap: 10px; }
+.quiz-options .chip { position: relative; padding: 11px 18px; font-size: 1rem; }
+.quiz-options input:focus-visible + .chip { outline: 2px solid var(--sky-ink); outline-offset: 3px; }
+.quiz-options input:disabled + .chip { opacity: .5; cursor: default; border-color: var(--line-strong); }
+.quiz-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 32px; }
+.quiz-error { flex-basis: 100%; font-weight: 600; color: #A3352B; }
+.quiz-error:empty { display: none; }
+.quiz-note { flex-basis: 100%; margin-top: 8px; font-size: .92rem; color: var(--muted); }
+.quiz-why { margin-bottom: 18px; padding: 12px 16px; border-left: 2px solid var(--sky); background: var(--sky-50); border-radius: 0 var(--radius) var(--radius) 0; color: var(--navy-ink); font-size: .98rem; }
+.quiz-dutch { margin-top: 40px; }
+.quiz-dutch .faq-list { margin-top: 16px; }
+.faq-list summary small { display: block; margin-top: 2px; font-family: var(--ff-sans); font-size: .92rem; letter-spacing: 0; color: var(--muted); }
+.faq-answer .study-list > li:last-child { border-bottom: 0; }
+.faq-answer .study-list + .btn { margin-block: 20px 26px; padding-bottom: 9px; }
+@media (min-width: 961px) {
+  .quiz-foot { margin-left: calc((100% - clamp(32px, 5vw, 80px)) / 3 + clamp(32px, 5vw, 80px)); }
+  .quiz-result .quiz-foot { margin-left: 0; }
+}
+@media (max-width: 760px) {
+  .page-hero--quiz { padding-bottom: 36px; }
+  .page-hero--quiz .page-hero-facts { display: none; }
+}
+
 .uni-links { margin-top: auto; display: flex; flex-wrap: wrap; gap: 10px 24px; }
 .unis-cta + .unis-cta { margin-top: 14px; }
 

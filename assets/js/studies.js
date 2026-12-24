@@ -148,26 +148,11 @@
     });
   }
 
-  /* El formulario de contacto lee el estudio de la dirección (se pone al pulsar para no crear enlaces de más) */
-  function point(ask) {
-    var li = ask.parentNode;
-    var text = li.querySelector('a').textContent + ' · ' + li.querySelector('p').textContent;
-    ask.setAttribute('href', ask.getAttribute('href').split(/[?#]/)[0] + '?study=' + encodeURIComponent(text) + ask.hash);
-  }
-
-  root.addEventListener('mousedown', function (e) {
-    var ask = e.target.closest('.study-ask');
-    if (ask) point(ask);
-  });
   root.addEventListener('click', function (e) {
     var chip = e.target.closest('[data-pick]');
-    var ask = e.target.closest('.study-ask');
-    if (chip) {
-      pick(chip.closest('[data-filter-group]').getAttribute('data-filter-group'), chip.getAttribute('data-pick'));
-      apply();
-    } else if (ask) {
-      point(ask);
-    }
+    if (!chip) return;
+    pick(chip.closest('[data-filter-group]').getAttribute('data-filter-group'), chip.getAttribute('data-pick'));
+    apply();
   });
   search.addEventListener('input', apply);
   field.addEventListener('change', apply);
@@ -185,10 +170,6 @@
     if (next) next.li.querySelector('a').focus({ preventScroll: true });
   });
 
-  studies.forEach(function (s) {
-    var ask = s.li.querySelector('.study-ask');
-    ask.setAttribute('aria-label', ask.textContent + ': ' + s.name);
-  });
   /* Al salir se apunta la búsqueda en el historial (no en el dispositivo) para encontrarla igual al volver */
   document.addEventListener('click', function (e) {
     if (e.target.closest('a')) window.history.replaceState({ q: search.value, field: field.value, picked: picked, limit: limit }, '');

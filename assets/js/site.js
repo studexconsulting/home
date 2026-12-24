@@ -379,7 +379,21 @@
     });
   });
 
-  /* Buscador de estudios: el estudio elegido llega en la dirección y se envía con la consulta */
+  /* Buscador y test: «Quiero estudiar esto» lleva el estudio en la dirección (se pone al pulsar para no crear enlaces de más) */
+  slice(document.querySelectorAll('.study-ask')).forEach(function (ask) {
+    ask.setAttribute('aria-label', ask.textContent + ': ' + ask.parentNode.querySelector('a').textContent);
+  });
+  ['mousedown', 'click'].forEach(function (type) {
+    document.addEventListener(type, function (e) {
+      var ask = e.target.closest('.study-ask');
+      if (!ask) return;
+      var li = ask.parentNode;
+      var text = li.querySelector('a').textContent + ' · ' + li.querySelector('p').textContent;
+      ask.setAttribute('href', ask.getAttribute('href').split(/[?#]/)[0] + '?study=' + encodeURIComponent(text) + ask.hash);
+    });
+  });
+
+  /* El formulario de contacto lee ese estudio y lo envía con la consulta */
   var message = document.getElementById('f-message');
   var study = message && window.URLSearchParams && new URLSearchParams(window.location.search).get('study');
   if (study) {

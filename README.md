@@ -19,13 +19,23 @@ Static site for studexconsulting.eu (Spanish by default, `ca-*` Catalan, `en-*` 
 
     pip install beautifulsoup4 lxml
     python3 tools/fetch_studies.py       # reads the universities' pages, prints what is new and what is gone
-    python3 tools/build_studies.py       # writes the lists into the three pages
+    python3 tools/build_studies.py       # writes the lists into the finder and the quiz
     python3 tools/build_llm.py
     python3 -m unittest discover tools/tests
 
 The bachelor's with limited places (`FIXUS` in `tools/fetch_studies.py`) are checked by hand once a year. To add a university, write its function in `fetch_studies.py`, add its name in `build_studies.py`, put its filter button and its name in the texts of the three pages, and link to its studies from its card on the universities pages. The tests check the button and the link.
 
 The search words that mean the same in Spanish, Catalan, English and Dutch are in `assets/js/studies.js`.
+
+## Study quiz
+
+`test-que-estudiar-holanda.html`, `ca-test-que-estudiar-holanda.html` and `en-quiz-what-to-study-netherlands.html` help a student choose a bachelor's. The questions, the areas and the points each answer gives to each area are in `data/quiz.json`. After changing it:
+
+    python3 tools/build_studies.py
+    python3 tools/build_llm.py
+    python3 -m unittest tools/tests/test_quiz.py       # needs node
+
+The tests take the quiz as several kinds of student and check that every area can come first, and they list any new bachelor's that has no area yet. The result is worked out in the visitor's browser (`assets/js/quiz.js`): the answers stay in that browser tab and are sent to no one, and the page says so. Keep it that way, or change that sentence and the privacy page first.
 
 ## Free PDF guides
 

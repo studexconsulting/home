@@ -38,6 +38,8 @@ El error más caro se comete en 1º de Bachillerato: descubrir tarde que falta u
 - **Economía y empresa:** depende de la universidad. Groningen acepta las Matemáticas Aplicadas a las Ciencias Sociales en varios grados. En Erasmus, si no vienes de Matemáticas II con buena nota, es posible que tengas que hacer un examen de matemáticas.
 - **Ciencias sociales y humanidades:** suelen ser más flexibles, pero revisa si piden matemáticas.
 
+¿Aún no sabes qué carrera quieres? [Haz el test de estudios](https://studexconsulting.eu/test-que-estudiar-holanda.html) y comprueba con tiempo qué asignaturas pide.
+
 ## El inglés
 
 Una nota alta de inglés en Bachillerato no suele bastar. Como referencia, Business Administration y Psychology en la UvA piden un **IELTS de 6,5**, con un mínimo de 6,0 en cada parte, y la hogeschool HZ, un 6,0.

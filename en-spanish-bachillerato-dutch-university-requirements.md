@@ -38,6 +38,8 @@ The costliest mistake happens in the first year of Bachillerato: finding out too
 - **Economics and business:** it depends on the university. Groningen accepts Matemáticas Aplicadas a las Ciencias Sociales for several degrees. At Erasmus, unless you have Matemáticas II with a good grade, you may have to sit a maths exam.
 - **Social sciences and humanities:** usually more flexible, but check whether maths is required.
 
+Not sure which degree you want yet? [Take the study quiz](https://studexconsulting.eu/en-quiz-what-to-study-netherlands.html) and check in good time which subjects it asks for.
+
 ## English
 
 A high English grade at school is usually not enough. As a reference, Business Administration and Psychology at the UvA ask for **IELTS 6.5** with at least 6.0 in each part, and the applied sciences university HZ asks for 6.0.

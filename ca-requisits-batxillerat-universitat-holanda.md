@@ -38,6 +38,8 @@ L'error més car es fa a 1r de Batxillerat: descobrir tard que falta una assigna
 - **Economia i empresa:** depèn de la universitat. Groningen accepta les Matemàtiques Aplicades a les Ciències Socials en diversos graus. A Erasmus, si no vens de Matemàtiques II amb bona nota, és possible que hagis de fer un examen de matemàtiques.
 - **Ciències socials i humanitats:** solen ser més flexibles, però revisa si demanen matemàtiques.
 
+Encara no saps quina carrera vols? [Fes el test d'estudis](https://studexconsulting.eu/ca-test-que-estudiar-holanda.html) i comprova amb temps quines assignatures demana.
+
 ## L'anglès
 
 Una nota alta d'anglès al Batxillerat no sol ser suficient. Com a referència, Business Administration i Psychology a la UvA demanen un **IELTS de 6,5**, amb un mínim de 6,0 en cada part, i la hogeschool HZ, un 6,0.

@@ -73,6 +73,8 @@ Un mateix assessor segueix el teu cas de principi a fi: sap en quin punt ets, qu
    - Graus i màsters
    - WO i HBO
    - Ciutats
+
+   [Fes el test: quina carrera fa per a tu?](https://studexconsulting.eu/ca-test-que-estudiar-holanda.html)
 3. ### Carta de motivació i CV
 
    En moltes sol·licituds, la carta és el que més pesa. T'ajudem a trobar la teva història i a escriure una carta pròpia, amb revisions fins que estigui a punt.
@@ -265,6 +267,8 @@ Formació acadèmica i orientada a la recerca. El grau (bachelor) dura normalmen
 Formació pràctica i professional, amb pràctiques en empresa. El grau dura normalment 4 anys.
 
 [Cercar entre tots els estudis de sis universitats](https://studexconsulting.eu/ca-cercador-estudis.html)
+
+[No saps quina carrera triar? Fes el test](https://studexconsulting.eu/ca-test-que-estudiar-holanda.html)
 
 [Veure les 14 universitats en detall](https://studexconsulting.eu/ca-destinos.html)
 

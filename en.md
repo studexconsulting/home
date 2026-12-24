@@ -73,6 +73,8 @@ One adviser follows your case from start to finish: they know where you are, wha
    - Bachelor's and master's
    - WO and HBO
    - Cities
+
+   [Take the quiz: which bachelor's suits you?](https://studexconsulting.eu/en-quiz-what-to-study-netherlands.html)
 3. ### Motivation letter and CV
 
    In many applications the letter carries the most weight. We help you find your story and write a letter that is genuinely yours, with revisions until it's ready.
@@ -265,6 +267,8 @@ Academic, research-oriented education. A bachelor's degree usually takes 3 years
 Practical, career-focused education with work placements. A bachelor's degree usually takes 4 years.
 
 [Search every study at six Dutch universities](https://studexconsulting.eu/en-study-finder.html)
+
+[Not sure what to study? Take the quiz](https://studexconsulting.eu/en-quiz-what-to-study-netherlands.html)
 
 [See all 14 universities in detail](https://studexconsulting.eu/en-destinos.html)
 

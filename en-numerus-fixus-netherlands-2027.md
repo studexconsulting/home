@@ -55,7 +55,7 @@ The official list of every degree is on [Studiekeuze123](https://www.studiekeuze
 2. **Add the degree in Studielink.** Grades and diplomas aren't uploaded there but in each university's own portal, and the login details reach you later by email. That's why it pays not to leave it to the last day.
 3. **Check the deadline for documents.** There isn't always extra time: TU Delft (Computer Science) and Maastricht (Psychology) also want them by 15 January, while IBA gives you until the 31st.
 4. **Write down the selection date** and check whether you need to register for it separately.
-5. **Add a plan B** without numerus fixus. The general deadline is 1 May.
+5. **Add a plan B** without numerus fixus. The general deadline is 1 May. Short of ideas? [Take the study quiz](https://studexconsulting.eu/en-quiz-what-to-study-netherlands.html).
 
 To make sure nothing slips, use our [Studielink checklist](https://studexconsulting.eu/en-studielink-checklist-2027.html), and if you're asked for motivation, start with the [letter guide](https://studexconsulting.eu/en-motivation-letter-netherlands.html).
 
