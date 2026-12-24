@@ -358,6 +358,9 @@
               status.appendChild(a);
             }
           }
+          var show = form.getAttribute('data-success-show');
+          var target = show && document.querySelector(show);
+          if (target) { target.hidden = false; target.focus({ preventScroll: true }); target.scrollIntoView({ block: 'center' }); }
         })
         .catch(function () {
           if (status) { status.setAttribute('data-state', 'error'); status.textContent = form.getAttribute('data-error'); }

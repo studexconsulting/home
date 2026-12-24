@@ -27,6 +27,10 @@ The bachelor's with limited places (`FIXUS` in `tools/fetch_studies.py`) are che
 
 The search words that mean the same in Spanish, Catalan, English and Dutch are in `assets/js/studies.js`.
 
+## Free PDF guides
+
+`guias-gratis.html` asks for an email (Formspree) and then shows the links to the PDFs in `assets/guias`. The field `contacto_servicios` only arrives when the visitor ticked the box: write about the services only to those people. Check the figures in the PDFs every January and October.
+
 ## Fonts and photos
 
 They are served from `assets/fonts` and `assets/img/photos`, so visitors' browsers contact no third party. The cookie policy says so: do not load fonts, images, analytics or embeds from another host without updating `cookies.html`, `privacidad.html` and their translations.
