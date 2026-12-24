@@ -191,7 +191,7 @@
       return post(form.action, {
         _subject: 'Test de estudios (' + lang.toUpperCase() + '): ' + names(areas[0]),
         source: 'test',
-        aviso: 'La invitación automática a la llamada gratuita no ha salido: escríbele tú.',
+        aviso: 'Puede que la invitación automática a la llamada gratuita no haya salido: escríbele tú.',
         email: email.value,
         resultado: areas[0].map(function (area, i) { return i + 1 + '. ' + area.name + ' (' + area.why.join(' · ') + ')'; }).join('\n'),
         solo_en_neerlandes: names(areas[1]) || '-',
@@ -225,7 +225,7 @@
 
   form.addEventListener('input', function () { say(''); });
   form.addEventListener('change', function () {
-    if (step === questions.length) return;
+    if (step >= questions.length) return; /* el correo; en el iPhone, su cambio llega con el resultado ya abierto */
     limit(questions[step]);
     say('');
     window.history.replaceState(state(), '');
