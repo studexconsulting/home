@@ -264,7 +264,7 @@ Formación académica y orientada a la investigación. El grado (bachelor) dura 
 
 Formación práctica y profesional, con prácticas en empresa. El grado dura normalmente 4 años.
 
-[Buscar entre todos los estudios de Leiden, la UvA y Erasmus](https://studexconsulting.eu/buscador-estudios.html)
+[Buscar entre todos los estudios de seis universidades](https://studexconsulting.eu/buscador-estudios.html)
 
 [Ver las 14 universidades en detalle](https://studexconsulting.eu/destinos.html)
 

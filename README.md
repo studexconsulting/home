@@ -23,7 +23,7 @@ Static site for studexconsulting.eu (Spanish by default, `ca-*` Catalan, `en-*` 
     python3 tools/build_llm.py
     python3 -m unittest discover tools/tests
 
-The bachelor's with limited places (`FIXUS` in `tools/fetch_studies.py`) are checked by hand once a year. To add a university, write its function in `fetch_studies.py`, add its name in `build_studies.py` and its filter button to the three pages.
+The bachelor's with limited places (`FIXUS` in `tools/fetch_studies.py`) are checked by hand once a year. To add a university, write its function in `fetch_studies.py`, add its name in `build_studies.py`, put its filter button and its name in the texts of the three pages, and link to its studies from its card on the universities pages. The tests check the button and the link.
 
 The search words that mean the same in Spanish, Catalan, English and Dutch are in `assets/js/studies.js`.
 

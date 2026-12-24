@@ -264,7 +264,7 @@ Formación académica y orientada a la investigación. El grado (bachelor) dura 
 
 Formación práctica y profesional, con prácticas en empresa. El grado dura normalmente 4 años.
 
-[Buscar entre todos los estudios de Leiden, la UvA y Erasmus](https://studexconsulting.eu/buscador-estudios.html)
+[Buscar entre todos los estudios de seis universidades](https://studexconsulting.eu/buscador-estudios.html)
 
 [Ver las 14 universidades en detalle](https://studexconsulting.eu/destinos.html)
 
@@ -630,6 +630,7 @@ Una de las grandes universidades de investigación del país, con facultades en 
 
 **La ciudad** Una de las ciudades con más proporción de estudiantes. Canales de dos niveles llenos de terrazas, en el centro del país y con ambiente joven todo el año.
 
+[Ver los estudios de Utrecht](https://studexconsulting.eu/buscador-estudios.html#utrecht)
 [Consultar sobre Utrecht](https://studexconsulting.eu/#contacto)
 
 Groningen · Investigación
@@ -642,6 +643,7 @@ Una de las universidades más internacionales del país, con cientos de programa
 
 **La ciudad** La ciudad estudiantil por excelencia: aproximadamente uno de cada cuatro habitantes es estudiante. Vida nocturna intensa y alquileres más baratos que en la Randstad.
 
+[Ver los estudios de Groningen](https://studexconsulting.eu/buscador-estudios.html#groningen)
 [Consultar sobre Groningen](https://studexconsulting.eu/#contacto)
 
 Maastricht · Investigación · PBL
@@ -654,6 +656,7 @@ La universidad más internacional de los Países Bajos: más de la mitad de sus 
 
 **La ciudad** Calles medievales, terrazas y a un paso de Bélgica y Alemania. Un ritmo más pausado que en la Randstad, ideal si buscas algo distinto.
 
+[Ver los estudios de Maastricht](https://studexconsulting.eu/buscador-estudios.html#maastricht)
 [Consultar sobre Maastricht](https://studexconsulting.eu/#contacto)
 
 ## Universidades de ciencias aplicadas
@@ -927,18 +930,18 @@ Lo vemos contigo en la consulta gratuita, sin compromiso.
 
 # Encuentra tu carrera en los Países Bajos
 
-> Busca entre todos los bachelors y másteres de Leiden, la UvA y Erasmus Rotterdam. Filtra por idioma, universidad y área, y pídenos información del que te guste.
+> Busca entre todos los bachelors y másteres de Leiden, la UvA, Erasmus, Utrecht, Groningen y Maastricht. Filtra por idioma y área, y pregunta por el que te guste.
 
 - Fuente: https://studexconsulting.eu/buscador-estudios.html
 - Idioma: es
 
-Todos los bachelors y másteres de tres universidades neerlandesas, sacados de sus páginas oficiales. Busca en español, filtra y, cuando uno te guste, pulsa «Quiero estudiar esto».
+Todos los bachelors y másteres de seis universidades neerlandesas, sacados de sus páginas oficiales. Busca en español, filtra y, cuando uno te guste, pulsa «Quiero estudiar esto».
 
-833 estudios
+1437 estudios
 
-535 en inglés
+966 en inglés
 
-3 universidades
+6 universidades
 
 ## Busca entre los estudios
 
@@ -956,7 +959,7 @@ Lista consultada el 23 de diciembre de 2026 en las páginas de cada universidad,
   Bastantes bachelors solo se dan en neerlandés, y te pedirán demostrar que lo dominas. Si buscas una carrera en inglés, marca «En inglés». [Requisitos de acceso](https://studexconsulting.eu/requisitos-bachillerato-universidad-holanda.html).
 - ### Más universidades
 
-  Empezamos por Leiden, la UvA y Erasmus, e iremos añadiendo el resto. Si buscas un estudio en otra universidad, [pregúntanos](https://studexconsulting.eu/#contacto).
+  De momento están Leiden, la UvA, Erasmus, Utrecht, Groningen y Maastricht, e iremos añadiendo el resto. Si buscas un estudio en otra universidad, [pregúntanos](https://studexconsulting.eu/#contacto).
 
 ## ¿No sabes cuál encaja contigo?
 
@@ -1775,7 +1778,7 @@ Formació acadèmica i orientada a la recerca. El grau (bachelor) dura normalmen
 
 Formació pràctica i professional, amb pràctiques en empresa. El grau dura normalment 4 anys.
 
-[Cercar entre tots els estudis de Leiden, la UvA i Erasmus](https://studexconsulting.eu/ca-cercador-estudis.html)
+[Cercar entre tots els estudis de sis universitats](https://studexconsulting.eu/ca-cercador-estudis.html)
 
 [Veure les 14 universitats en detall](https://studexconsulting.eu/ca-destinos.html)
 
@@ -2141,6 +2144,7 @@ Una de les grans universitats de recerca del país, amb facultats al centre hist
 
 **La ciutat** Una de les ciutats amb més proporció d'estudiants. Canals de dos nivells plens de terrasses, al centre del país i amb ambient jove tot l'any.
 
+[Veure els estudis de Utrecht](https://studexconsulting.eu/ca-cercador-estudis.html#utrecht)
 [Consulta sobre Utrecht](https://studexconsulting.eu/ca.html#contacte)
 
 Groningen · Recerca
@@ -2153,6 +2157,7 @@ Una de les universitats més internacionals del país, amb centenars de programe
 
 **La ciutat** La ciutat estudiantil per excel·lència: aproximadament un de cada quatre habitants és estudiant. Vida nocturna intensa i lloguers més barats que a la Randstad.
 
+[Veure els estudis de Groningen](https://studexconsulting.eu/ca-cercador-estudis.html#groningen)
 [Consulta sobre Groningen](https://studexconsulting.eu/ca.html#contacte)
 
 Maastricht · Recerca · PBL
@@ -2165,6 +2170,7 @@ La universitat més internacional dels Països Baixos: més de la meitat dels se
 
 **La ciutat** Carrers medievals, terrasses i a un pas de Bèlgica i Alemanya. Un ritme més pausat que a la Randstad, ideal si busques una cosa diferent.
 
+[Veure els estudis de Maastricht](https://studexconsulting.eu/ca-cercador-estudis.html#maastricht)
 [Consulta sobre Maastricht](https://studexconsulting.eu/ca.html#contacte)
 
 ## Universitats de ciències aplicades
@@ -2531,18 +2537,18 @@ Et fem una revisió detallada i t'ajudem a millorar-la abans d'enviar-la.
 
 # Troba la teva carrera als Països Baixos
 
-> Cerca entre tots els bachelors i màsters de Leiden, la UvA i Erasmus Rotterdam. Filtra per idioma, universitat i àrea, i demana'ns informació del que t'agradi.
+> Cerca entre tots els bachelors i màsters de Leiden, la UvA, Erasmus, Utrecht, Groningen i Maastricht. Filtra per idioma i àrea, i pregunta'ns pel que t'agradi.
 
 - Font: https://studexconsulting.eu/ca-cercador-estudis.html
 - Idioma: ca
 
-Tots els bachelors i màsters de tres universitats neerlandeses, extrets de les seves pàgines oficials. Cerca en català, filtra i, quan un t'agradi, prem «Vull estudiar això».
+Tots els bachelors i màsters de sis universitats neerlandeses, extrets de les seves pàgines oficials. Cerca en català, filtra i, quan un t'agradi, prem «Vull estudiar això».
 
-833 estudis
+1437 estudis
 
-535 en anglès
+966 en anglès
 
-3 universitats
+6 universitats
 
 ## Cerca entre els estudis
 
@@ -2560,7 +2566,7 @@ Llista consultada el 23 de desembre de 2026 a les pàgines de cada universitat, 
   Força bachelors només es fan en neerlandès, i et demanaran demostrar que el domines. Si busques una carrera en anglès, marca «En anglès». [Requisits d'accés](https://studexconsulting.eu/ca-requisits-batxillerat-universitat-holanda.html).
 - ### Més universitats
 
-  Comencem per Leiden, la UvA i Erasmus, i anirem afegint la resta. Si busques un estudi en una altra universitat, [pregunta'ns](https://studexconsulting.eu/ca.html#contacte).
+  De moment hi ha Leiden, la UvA, Erasmus, Utrecht, Groningen i Maastricht, i anirem afegint la resta. Si busques un estudi en una altra universitat, [pregunta'ns](https://studexconsulting.eu/ca.html#contacte).
 
 ## No saps quina encaixa amb tu?
 
@@ -3286,7 +3292,7 @@ Academic, research-oriented education. A bachelor's degree usually takes 3 years
 
 Practical, career-focused education with work placements. A bachelor's degree usually takes 4 years.
 
-[Search every study at Leiden, UvA and Erasmus](https://studexconsulting.eu/en-study-finder.html)
+[Search every study at six Dutch universities](https://studexconsulting.eu/en-study-finder.html)
 
 [See all 14 universities in detail](https://studexconsulting.eu/en-destinos.html)
 
@@ -3652,6 +3658,7 @@ One of the country's major research universities, with faculties in the historic
 
 **The city** One of the cities with the highest share of students. Two-level canals lined with terraces, right in the centre of the country and youthful all year round.
 
+[See the studies at Utrecht](https://studexconsulting.eu/en-study-finder.html#utrecht)
 [Ask us about Utrecht](https://studexconsulting.eu/en.html#contact)
 
 Groningen · Research
@@ -3664,6 +3671,7 @@ One of the most international universities in the country, with hundreds of Engl
 
 **The city** The student city par excellence: roughly one in four residents is a student. Lively nightlife and cheaper rents than in the Randstad.
 
+[See the studies at Groningen](https://studexconsulting.eu/en-study-finder.html#groningen)
 [Ask us about Groningen](https://studexconsulting.eu/en.html#contact)
 
 Maastricht · Research · PBL
@@ -3676,6 +3684,7 @@ The most international university in the Netherlands: more than half of its stud
 
 **The city** Medieval streets, terraces and just a step from Belgium and Germany. A slower pace than the Randstad, ideal if you're after something different.
 
+[See the studies at Maastricht](https://studexconsulting.eu/en-study-finder.html#maastricht)
 [Ask us about Maastricht](https://studexconsulting.eu/en.html#contact)
 
 ## Universities of applied sciences
@@ -4430,18 +4439,18 @@ We remind you of every date and prepare each document with you in time.
 
 # Find your degree in the Netherlands
 
-> Search every bachelor's and master's at Leiden, UvA and Erasmus Rotterdam. Filter by language, university and field, and ask us about the one you like.
+> Search every bachelor's and master's at Leiden, UvA, Erasmus, Utrecht, Groningen and Maastricht. Filter by language and field, and ask about the one you like.
 
 - Source: https://studexconsulting.eu/en-study-finder.html
 - Language: en
 
-Every bachelor's and master's at three Dutch universities, taken from their official pages. Search, filter and, when you like one, press “I want to study this”.
+Every bachelor's and master's at six Dutch universities, taken from their official pages. Search, filter and, when you like one, press “I want to study this”.
 
-833 studies
+1437 studies
 
-535 in English
+966 in English
 
-3 universities
+6 universities
 
 ## Search the studies
 
@@ -4459,7 +4468,7 @@ List checked on 23 December 2026 on each university's own pages, with the names 
   Quite a few bachelor's are only taught in Dutch, and you will have to prove your level. If you want a degree in English, choose “In English”. [Entry requirements](https://studexconsulting.eu/en-spanish-bachillerato-dutch-university-requirements.html).
 - ### More universities
 
-  We are starting with Leiden, UvA and Erasmus and will add the rest. If you are looking for a study at another university, [ask us](https://studexconsulting.eu/en.html#contact).
+  So far you can search Leiden, UvA, Erasmus, Utrecht, Groningen and Maastricht, and we will add the rest. If you are looking for a study at another university, [ask us](https://studexconsulting.eu/en.html#contact).
 
 ## Not sure which one suits you?
 

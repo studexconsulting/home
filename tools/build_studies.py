@@ -5,8 +5,8 @@
     python3 tools/build_studies.py --check   # exit 1 if any of them is out of date
 
 Only the parts between <!-- studies:NAME --> and <!-- /studies:NAME --> are written; the rest of each page is edited by
-hand. To add a university: add its list to data/studies (see fetch_studies.py), its name to UNIVERSITIES, and its filter
-button to the three pages.
+hand. To add a university: add its list to data/studies (see fetch_studies.py), its name to UNIVERSITIES, its filter
+button and its name in the texts to the three pages, and the link from its card on the universities pages.
 """
 import json
 import re
@@ -16,7 +16,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 PAGES = {"es": "buscador-estudios.html", "ca": "ca-cercador-estudis.html", "en": "en-study-finder.html"}
-UNIVERSITIES = {"leiden": "Universiteit Leiden", "uva": "Universiteit van Amsterdam (UvA)", "erasmus": "Erasmus University Rotterdam"}
+UNIVERSITIES = {"leiden": "Universiteit Leiden", "uva": "Universiteit van Amsterdam (UvA)", "erasmus": "Erasmus University Rotterdam",
+                "utrecht": "Universiteit Utrecht", "groningen": "Rijksuniversiteit Groningen", "maastricht": "Maastricht University"}
+# Cities with the same name in every language
+CITIES = {"leiden": "Leiden", "delft": "Delft", "rotterdam": "Rotterdam", "utrecht": "Utrecht", "middelburg": "Middelburg",
+          "groningen": "Groningen", "leeuwarden": "Leeuwarden", "maastricht": "Maastricht", "venlo": "Venlo", "heerlen": "Heerlen",
+          "sittard": "Sittard-Geleen"}
 
 TEXT = {
     "es": {
@@ -24,9 +29,9 @@ TEXT = {
         "bachelor": "Bachelor", "master": "Máster", "research": "Máster de investigación", "advanced": "Máster avanzado",
         "fixus": "Plazas limitadas: solicitud hasta el 15 de enero",
         "fixus-en": "Plazas limitadas en la vía en inglés: solicitud hasta el 15 de enero",
-        "cities": {"leiden": "Leiden", "denhaag": "La Haya", "delft": "Delft", "rotterdam": "Rotterdam", "amsterdam": "Ámsterdam", "online": "En línea"},
+        "cities": {**CITIES, "denhaag": "La Haya", "amsterdam": "Ámsterdam", "online": "En línea"},
         "languages": {"nl": "neerlandés", "en": "inglés", "de": "alemán", "fr": "francés", "it": "italiano", "es": "español",
-                      "pt": "portugués", "ja": "japonés", "own": "el idioma que se estudia"},
+                      "pt": "portugués", "ja": "japonés", "own": "el idioma que se estudia", "multi": "otros idiomas"},
         "months": "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split(),
         "date": "{d} de {m} de {y}", "any": "Todas las áreas",
         "fields": {
@@ -41,9 +46,9 @@ TEXT = {
         "bachelor": "Bachelor", "master": "Màster", "research": "Màster de recerca", "advanced": "Màster avançat",
         "fixus": "Places limitades: sol·licitud fins al 15 de gener",
         "fixus-en": "Places limitades en la via en anglès: sol·licitud fins al 15 de gener",
-        "cities": {"leiden": "Leiden", "denhaag": "La Haia", "delft": "Delft", "rotterdam": "Rotterdam", "amsterdam": "Amsterdam", "online": "En línia"},
+        "cities": {**CITIES, "denhaag": "La Haia", "amsterdam": "Amsterdam", "online": "En línia"},
         "languages": {"nl": "neerlandès", "en": "anglès", "de": "alemany", "fr": "francès", "it": "italià", "es": "espanyol",
-                      "pt": "portuguès", "ja": "japonès", "own": "la llengua que s'estudia"},
+                      "pt": "portuguès", "ja": "japonès", "own": "la llengua que s'estudia", "multi": "altres llengües"},
         "months": "de gener,de febrer,de març,d'abril,de maig,de juny,de juliol,d'agost,de setembre,d'octubre,de novembre,de desembre".split(","),
         "date": "{d} {m} de {y}", "any": "Totes les àrees",
         "fields": {
@@ -58,9 +63,9 @@ TEXT = {
         "bachelor": "Bachelor's", "master": "Master's", "research": "Research master's", "advanced": "Advanced master's",
         "fixus": "Limited places: apply by 15 January",
         "fixus-en": "Limited places in the English track: apply by 15 January",
-        "cities": {"leiden": "Leiden", "denhaag": "The Hague", "delft": "Delft", "rotterdam": "Rotterdam", "amsterdam": "Amsterdam", "online": "Online"},
+        "cities": {**CITIES, "denhaag": "The Hague", "amsterdam": "Amsterdam", "online": "Online"},
         "languages": {"nl": "Dutch", "en": "English", "de": "German", "fr": "French", "it": "Italian", "es": "Spanish",
-                      "pt": "Portuguese", "ja": "Japanese", "own": "the language studied"},
+                      "pt": "Portuguese", "ja": "Japanese", "own": "the language studied", "multi": "other languages"},
         "months": "January February March April May June July August September October November December".split(),
         "date": "{d} {m} {y}", "any": "All fields",
         "fields": {
@@ -124,6 +129,7 @@ def render():
         parts = {
             "list": "\n" + "\n".join(row(s, key, lang) for s, key in studies) + "\n",
             "total": str(len(studies)),
+            "universities": str(len(UNIVERSITIES)),
             "english": str(sum(bool(s.get("english")) for s, _ in studies)),
             "date": t["date"].format(d=int(d), m=t["months"][int(m) - 1], y=y),
             "fields": "\n" + "\n".join([f'<option value="">{t["any"]}</option>'] + [f'<option value="{k}">{v}</option>' for k, v in labels]) + "\n",

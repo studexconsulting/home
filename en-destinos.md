@@ -116,6 +116,7 @@ One of the country's major research universities, with faculties in the historic
 
 **The city** One of the cities with the highest share of students. Two-level canals lined with terraces, right in the centre of the country and youthful all year round.
 
+[See the studies at Utrecht](https://studexconsulting.eu/en-study-finder.html#utrecht)
 [Ask us about Utrecht](https://studexconsulting.eu/en.html#contact)
 
 Groningen · Research
@@ -128,6 +129,7 @@ One of the most international universities in the country, with hundreds of Engl
 
 **The city** The student city par excellence: roughly one in four residents is a student. Lively nightlife and cheaper rents than in the Randstad.
 
+[See the studies at Groningen](https://studexconsulting.eu/en-study-finder.html#groningen)
 [Ask us about Groningen](https://studexconsulting.eu/en.html#contact)
 
 Maastricht · Research · PBL
@@ -140,6 +142,7 @@ The most international university in the Netherlands: more than half of its stud
 
 **The city** Medieval streets, terraces and just a step from Belgium and Germany. A slower pace than the Randstad, ideal if you're after something different.
 
+[See the studies at Maastricht](https://studexconsulting.eu/en-study-finder.html#maastricht)
 [Ask us about Maastricht](https://studexconsulting.eu/en.html#contact)
 
 ## Universities of applied sciences

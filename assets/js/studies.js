@@ -6,42 +6,47 @@
   if (!root) return;
   var PAGE = 30;
   var slice = function (list) { return Array.prototype.slice.call(list); };
-  var plain = function (text) { return text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); };
+  var plain = function (text) { return text.normalize('NFD').replace(/[\u0300-\u036f·]/g, '').toLowerCase(); };
   var words = function (text) { return plain(text).split(/[^a-z0-9]+/).filter(Boolean); };
 
   /* Los estudios tienen nombre en inglés o neerlandés y la gente busca en español o catalán.
      Cada grupo son comienzos de palabra que valen lo mismo; con $ tiene que ser la palabra entera. */
   var SAME = [
-    'medicin medic geneesk metge', 'enfermer infermer nurs verpleeg', 'odontolog dentist tandheel',
-    'farmac pharm biofarm', 'salud salut health gezond', 'sanita sanidad health zorg', 'biomedic biomed',
-    'neuro', 'psicolog psycholog', 'psiquiatr psychiatr', 'clinic klinisch', 'infant child kinder',
+    'medicin medic geneesk metge', 'enfermer infermer nurs verple', 'odontolog dentist tandheel', 'veterinari veterin diergeneesk',
+    'fisioterap fysiotherap physiotherap', 'farmac pharm biofarm', 'salud salut health gezond', 'sanita sanidad health zorg', 'biomedic biomed',
+    'nutrici alimentac nutrition food voeding', 'envejec envelli ageing', 'inmun immun', 'oncolog cancer',
+    'neuro', 'cerebr cervell brain brein neuro', 'moviment movimiento movement beweging', 'psicolog psycholog', 'psiquiatr psychiatr', 'clinic klinisch', 'infant child kinder',
     'derecho dret law$ recht juri', 'leyes lleis law$ recht', 'abogad abogacia advoca law$ recht', 'penal criminal straf',
-    'criminolog crimin', 'laboral labour arbeid', 'trabajo treball work labour arbeid', 'fiscal fisca tax', 'impuesto impost tax$ belasting fisca',
-    'notari notar', 'derechos drets rights', 'humano human', 'forense forens',
+    'criminolog crimin', 'mercantil commerci corporate business onderneming', 'privad privat privaat', 'civil privaat',
+    'laboral labour arbeid', 'trabajo treball work labour arbeid', 'fiscal fisca tax', 'impuesto impost tax$ belasting fisca',
+    'notari notar', 'derechos drets rights', 'humano humana humans$ huma$ human$', 'forense forens',
+    'propiedad propietat property eigendom', 'intelectual intellectual intellectueel',
     'empres business bedrijf', 'ade$ business bedrijfsk', 'negoci business', 'administraci administrat bestuur management business',
     'direccio management business administration leadership', 'gestio management', 'econom', 'finanza finance financ',
-    'contabil comptabil account', 'marqueting marketing', 'publicidad publicitat marketing persuasive', 'emprend emprenedor entrepren',
-    'comercio comerc trade commerc business', 'recursos resource hr$', 'logistic logisti supply', 'estrateg strateg', 'innovaci innovat',
-    'estadistic statisti stochast', 'matemati mathemat wiskund', 'actuari', 'econometri',
+    'contabil comptabil account', 'auditor audit', 'inmobiliari immobiliari estate', 'marqueting marketing', 'publicidad publicitat marketing persuasive', 'emprend emprenedor entrepren',
+    'comercio comerc trade commerc business', 'recursos resource hr$', 'logistic logisti supply', 'cadena chain', 'suministr subministr supply', 'estrateg strateg', 'innovaci innovat',
+    'analisi analys analytic', 'estadistic statisti stochast', 'matemati mathemat wiskund', 'actuari', 'econometri',
     'politic politi', 'politolog politi', 'relacion relation betrekking', 'internacional internationa', 'diplomac diplomat', 'gobierno govern governance bestuur', 'public publiek',
-    'europe europa', 'paz$ pau$ peace', 'guerra war$ conflict militair', 'seguridad seguretat security veiligheid', 'desarrollo desenvolupament development',
-    'migraci migrat', 'terroris', 'periodis journalis', 'comunicac communicat', 'medios mitjans media$', 'sociolog', 'antropolog anthropolog antropolog',
-    'social sociaal societ samenleving', 'sociedad societat society samenleving', 'geograf geograph', 'urbanis urban planning planolog', 'genero genere gender',
-    'histori history geschied', 'arqueolog archaeolog archeolog', 'filosof philosoph', 'teolog theolog religi', 'religio religi', 'antigu antic ancient oud',
+    'europe europa', 'paz$ pau$ peace', 'guerra war$ conflict militair', 'seguridad seguretat security veiligheid', 'desarrollo desenvolupament development', 'cooperaci development humanitarian', 'globalizac globalitzac globalis global$',
+    'migraci migrat', 'terroris', 'periodis journalis', 'comunicac communicat', 'medios mitjans media$', 'audiovisual film television media$', 'sociolog', 'antropolog anthropolog antropolog',
+    'social sociaal societ samenleving', 'sociedad societat society samenleving', 'geograf geograph aardrijk', 'urbanis urban planning planolog', 'planificaci ordenaci territori planning planolog spatial', 'demograf demograph population', 'genero genere gender',
+    'histori history geschied', 'arqueolog archaeolog archeolog', 'filosof philosoph', 'etic ethic ethiek', 'teolog theolog religi', 'religio religi', 'antigu antic ancient oud',
     'egipt egypt', 'clasi classi', 'patrimoni heritage erfgoed', 'humanidad humanitat humanit',
     'art$ arte$ artes$ arts$ kunst$ kunstg kunsthist', 'bellas arts$ art$', 'music muziek', 'cine$ cinema film', 'teatr theat', 'muse', 'cultura cultur',
     'idioma languag taal$ linguist', 'lengua llengu languag taal$ linguist', 'filolog languag taal$ linguist literat', 'linguist linguis taalwet',
-    'literatur literar literat letterk', 'traducci translat', 'ingles angles english engels', 'frances french frans', 'aleman alemany german duits',
-    'italian italia', 'espanol espanyol spanish spaans', 'portugues portug', 'chino$ xines chinese china', 'japon japan', 'corean korea', 'arabe arab', 'ruso rus$ russi',
+    'literatur literar literat letterk', 'traducci interpretaci translat vertal vertaal', 'ingles angles english engels', 'frances french frans', 'aleman alemany german duits',
+    'italian italia', 'espanol espanyol hispanic spanish spaans', 'friso frisian fries', 'portugues portug', 'chino$ xines chinese china', 'japon japan', 'corean korea', 'arabe arab', 'ruso rus$ russi',
     'griego grec greek griek', 'latin llati latijn', 'hebre hebr', 'turco turc turk', 'persa persian perzi', 'neerland holand dutch nederland neerland', 'africa', 'asia', 'oriente orient east oost', 'judi jueu jewish',
     'informati computer comput', 'programaci programacio software comput', 'ordenador comput', 'ia$ ai$ artificial', 'inteligencia intelligen', 'intelligencia intelligen', 'datos dades data$', 'ciberseguridad ciberseguretat cyber', 'videojuego videojoc game',
-    'ingenier enginyer engineer technolog technical technisch', 'tecnolog technolog', 'arquitect architect', 'diseno disseny design',
-    'fisic fisiq physic natuurk', 'quimi chemi scheik', 'biolog', 'astronom sterrenk', 'astrofisic astrophys astronom', 'nanobiolog nanobio', 'molecular molecul', 'genetic genom', 'cuantic quantic quantum',
-    'cienci science scienti wetenschap', 'ambient environment ecolog sustainab', 'sostenib sustainab', 'clima climat', 'energia energy', 'tierra$ terra$ earth', 'agua$ aigua$ water', 'marin',
-    'educaci educat onderwijs pedagog', 'magisteri teach pabo leraar', 'maestr mestr teach pabo leraar', 'profesor professor teach leraar', 'docen teach leraar', 'pedagog', 'deport esport sport',
-    'grado$ bachelor', 'grau$ bachelor', 'maestria master', 'haia haya hague'
+    'ingenier enginyer engineer technolog technical technisch', 'mecanic mechanic', 'sistem system', 'aplicad aplicat applied toegepast',
+    'tecnolog technolog', 'biotecnolog biotechnolog', 'nano', 'arquitect architect', 'diseno disseny design',
+    'fisic fisiq physics physical natuurk natuur$', 'quimi chemi scheik', 'biolog', 'astronom sterrenk', 'astrofisic astrophys astronom', 'nanobiolog nanobio', 'molecular molecul', 'genetic genom', 'cuantic quantic quantum',
+    'cienci science scienti wetenschap', 'ambient environment ecolog sustainab', 'sostenib sustainab', 'clima climat', 'cambio$ canvi$ change climat', 'energia energy', 'renovab renewab energy sustainab',
+    'tierra$ terra$ earth aardwet', 'geolog earth aardwet', 'agua$ aigua$ water', 'mar$ marin',
+    'educaci educat onderwijs pedagog', 'magisteri teach pabo leraar leraren', 'maestr mestr teach pabo leraar leraren', 'profesor professor teach leraar leraren', 'docen teach leraar leraren', 'pedagog', 'deport esport sport',
+    'grado$ bachelor', 'grau$ bachelor', 'maestria master', 'doble double dual', 'haia haya hague'
   ].map(function (group) { return group.split(' '); });
-  var IGNORE = ' a al amb and d carrera carreras carreres course de degree del dels el els en estudi estudiar estudio estudios estudis for i in l la las les los of para per quiero study studies the to un una universidad universitat university vull with y ';
+  var IGNORE = ' a al amb and d carrera carreras carreres course de degree del dels e el els en estudi estudiar estudio estudios estudis for i in l la las les los of para per quiero study studies the to un una universidad universitat university vull with y ';
 
   /* ¿Empieza así alguna palabra? 2 = es lo primero del nombre, 1 = está, 0 = no */
   function starts(list, start) {
@@ -66,7 +71,9 @@
       if (hit) out = out.concat(group);
     });
     if (word.length > 6) out.push(word.slice(0, -2));   /* economia → econom */
-    return [whole ? word + '$' : word].concat(out);
+    out.unshift(whole ? word + '$' : word);
+    out.extra = /^(ciencias|ciencies|sciences)$/.test(word);
+    return out;
   }
 
   var list = root.querySelector('.study-list');
@@ -92,6 +99,7 @@
   var picked = { level: '', language: '', university: '' };
   var limit = PAGE;
   var found = [];
+  var shown = studies;
 
   /* 0 = no sale; cuanto más se parece el nombre, más arriba */
   function score(study, query) {
@@ -105,15 +113,17 @@
           starts(study.alts, query[i][k]) && starts(study.alts, query[i][k]) * 2 + near,
           starts(study.rest, query[i][k]) && 1);
       }
-      if (!best) return 0;
+      if (!best && !(query[i].extra && query.length > 1)) return 0;     /* en «ciencias políticas» manda «políticas» */
       total += best;
     }
     return total;
   }
 
+  /* Solo se mueven las filas que se ven: con todas, cada letra tardaba el doble en un móvil lento */
   function draw() {
-    studies.forEach(function (s) { s.li.hidden = true; });
-    found.slice(0, limit).forEach(function (s) { s.li.hidden = false; });
+    shown.forEach(function (s) { s.li.hidden = true; });
+    shown = found.slice(0, limit);
+    shown.forEach(function (s) { list.appendChild(s.li); s.li.hidden = false; });
     more.hidden = found.length <= limit;
   }
 
@@ -124,7 +134,6 @@
       s.score = wanted.every(function (t) { return s.tags.indexOf(t) > -1; }) ? score(s, query) : 0;
       return s.score;
     }).sort(function (a, b) { return b.score - a.score || a.i - b.i; });
-    found.forEach(function (s) { list.appendChild(s.li); });
     limit = PAGE;
     draw();
     count.textContent = found.length === 1 ? count.getAttribute('data-one') : count.getAttribute('data-many').replace('{n}', found.length);
@@ -186,7 +195,7 @@
   });
   window.addEventListener('pageshow', function () { window.history.replaceState(null, ''); });
   var before = window.history.state;
-  /* Desde la página de universidades se llega con #leiden, #uva o #erasmus */
+  /* Desde la página de universidades se llega con #leiden, #uva, #utrecht... */
   var from = window.location.hash.slice(1);
   if (root.querySelector('[data-filter-group="university"] [data-pick="' + (/^[a-z]+$/.test(from) ? from : '-') + '"]')) pick('university', from);
   if (before && before.picked) {

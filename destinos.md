@@ -116,6 +116,7 @@ Una de las grandes universidades de investigación del país, con facultades en 
 
 **La ciudad** Una de las ciudades con más proporción de estudiantes. Canales de dos niveles llenos de terrazas, en el centro del país y con ambiente joven todo el año.
 
+[Ver los estudios de Utrecht](https://studexconsulting.eu/buscador-estudios.html#utrecht)
 [Consultar sobre Utrecht](https://studexconsulting.eu/#contacto)
 
 Groningen · Investigación
@@ -128,6 +129,7 @@ Una de las universidades más internacionales del país, con cientos de programa
 
 **La ciudad** La ciudad estudiantil por excelencia: aproximadamente uno de cada cuatro habitantes es estudiante. Vida nocturna intensa y alquileres más baratos que en la Randstad.
 
+[Ver los estudios de Groningen](https://studexconsulting.eu/buscador-estudios.html#groningen)
 [Consultar sobre Groningen](https://studexconsulting.eu/#contacto)
 
 Maastricht · Investigación · PBL
@@ -140,6 +142,7 @@ La universidad más internacional de los Países Bajos: más de la mitad de sus 
 
 **La ciudad** Calles medievales, terrazas y a un paso de Bélgica y Alemania. Un ritmo más pausado que en la Randstad, ideal si buscas algo distinto.
 
+[Ver los estudios de Maastricht](https://studexconsulting.eu/buscador-estudios.html#maastricht)
 [Consultar sobre Maastricht](https://studexconsulting.eu/#contacto)
 
 ## Universidades de ciencias aplicadas
