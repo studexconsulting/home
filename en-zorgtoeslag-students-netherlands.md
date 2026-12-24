@@ -56,6 +56,8 @@ If you rent a studio or another self-contained home, look at [huurtoeslag, the r
 
 Sources: Dienst Toeslagen (in Dutch), [zorgtoeslag for international students](https://www.belastingdienst.nl/wps/wcm/connect/nl/zorgtoeslag/content/Zorgtoeslag-buitenlandse-student), [which insurance counts](https://www.belastingdienst.nl/wps/wcm/connect/nl/zorgtoeslag/content/voor-welke-zorgverzekering-zorgtoeslag), [other nationalities](https://www.belastingdienst.nl/wps/wcm/connect/nl/zorgtoeslag/content/zorgtoeslag-andere-nationaliteit), [how to apply](https://www.belastingdienst.nl/wps/wcm/connect/nl/zorgtoeslag/content/hoe-moet-ik-zorgtoeslag-aanvragen), [deadlines](https://www.belastingdienst.nl/wps/wcm/connect/nl/toeslagen/content/tot-wanneer-kan-ik-toeslag-aanvragen) and [how to avoid paying back](https://www.belastingdienst.nl/wps/wcm/connect/nl/toeslag-terugbetalen/content/hoe-voorkom-ik-dat-ik-moet-terugbetalen); Study in NL, [health insurance](https://www.studyinnl.org/plan-your-stay/health-insurance).
 
+Photo: [Wutsje](https://commons.wikimedia.org/wiki/File:20100523_Grote_Markt_en_Martinitoren_Groningen_NL.jpg) ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)).
+
 **Want help with your zorgtoeslag?**
 
 You can do this yourself for free. If you'd rather not, we'll do it for a fixed price.

@@ -56,6 +56,8 @@ Si alquilas un estudio u otra vivienda independiente, mira también la [huurtoes
 
 Fuentes: Dienst Toeslagen (en neerlandés), [zorgtoeslag para estudiantes internacionales](https://www.belastingdienst.nl/wps/wcm/connect/nl/zorgtoeslag/content/Zorgtoeslag-buitenlandse-student), [qué seguro vale](https://www.belastingdienst.nl/wps/wcm/connect/nl/zorgtoeslag/content/voor-welke-zorgverzekering-zorgtoeslag), [otras nacionalidades](https://www.belastingdienst.nl/wps/wcm/connect/nl/zorgtoeslag/content/zorgtoeslag-andere-nationaliteit), [cómo solicitarla](https://www.belastingdienst.nl/wps/wcm/connect/nl/zorgtoeslag/content/hoe-moet-ik-zorgtoeslag-aanvragen), [plazos](https://www.belastingdienst.nl/wps/wcm/connect/nl/toeslagen/content/tot-wanneer-kan-ik-toeslag-aanvragen) y [cómo evitar devoluciones](https://www.belastingdienst.nl/wps/wcm/connect/nl/toeslag-terugbetalen/content/hoe-voorkom-ik-dat-ik-moet-terugbetalen); Study in NL, [seguro médico](https://www.studyinnl.org/plan-your-stay/health-insurance) (en inglés).
 
+Foto: [Wutsje](https://commons.wikimedia.org/wiki/File:20100523_Grote_Markt_en_Martinitoren_Groningen_NL.jpg) ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.es)).
+
 **¿Te ayudamos con la zorgtoeslag?**
 
 Puedes hacerlo por tu cuenta, gratis. Si prefieres no hacerlo, nos ocupamos nosotros por un precio fijo.

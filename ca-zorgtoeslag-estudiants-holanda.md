@@ -56,6 +56,8 @@ Si llogues un estudi o un altre habitatge independent, mira també la [huurtoesl
 
 Fonts: Dienst Toeslagen (en neerlandès), [zorgtoeslag per a estudiants internacionals](https://www.belastingdienst.nl/wps/wcm/connect/nl/zorgtoeslag/content/Zorgtoeslag-buitenlandse-student), [quina assegurança val](https://www.belastingdienst.nl/wps/wcm/connect/nl/zorgtoeslag/content/voor-welke-zorgverzekering-zorgtoeslag), [altres nacionalitats](https://www.belastingdienst.nl/wps/wcm/connect/nl/zorgtoeslag/content/zorgtoeslag-andere-nationaliteit), [com sol·licitar-la](https://www.belastingdienst.nl/wps/wcm/connect/nl/zorgtoeslag/content/hoe-moet-ik-zorgtoeslag-aanvragen), [terminis](https://www.belastingdienst.nl/wps/wcm/connect/nl/toeslagen/content/tot-wanneer-kan-ik-toeslag-aanvragen) i [com evitar devolucions](https://www.belastingdienst.nl/wps/wcm/connect/nl/toeslag-terugbetalen/content/hoe-voorkom-ik-dat-ik-moet-terugbetalen); Study in NL, [assegurança mèdica](https://www.studyinnl.org/plan-your-stay/health-insurance) (en anglès).
 
+Foto: [Wutsje](https://commons.wikimedia.org/wiki/File:20100523_Grote_Markt_en_Martinitoren_Groningen_NL.jpg) ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.ca)).
+
 **T'ajudem amb la zorgtoeslag?**
 
 Ho pots fer pel teu compte, gratis. Si t'estimes més no fer-ho, ens n'ocupem nosaltres per un preu fix.
