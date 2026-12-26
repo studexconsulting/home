@@ -4,7 +4,7 @@
 
 - Font: https://studexconsulting.eu/ca-huurtoeslag-estudiants-holanda.html
 - Idioma: ca
-- Actualitzat: 2026-12-24
+- Actualitzat: 2026-12-26
 
 La huurtoeslag és l'ajuda neerlandesa per pagar el lloguer. Està pensada per a habitatges independents, així que la majoria de les habitacions en queden fora. Aquests són els casos que sí que hi entren.
 
@@ -44,6 +44,7 @@ Compartir el portal, el passadís, l'escala o l'ascensor de l'edifici no és cap
 - Ja no hi ha un lloguer màxim. Un lloguer alt no et deixa fora, tot i que l'ajuda es calcula amb un topall.
 - Només compta el lloguer base (*kale huur*), sense despeses de servei, gas, aigua ni llum. Si pagues un preu amb tot inclòs, demana a l'arrendador que el desglossi.
 - El topall més baix per a joves s'aplica ara fins als 21 anys, no fins als 23.
+- El 2027, els topalls de lloguer per calcular l'ajuda són 959,71 € al mes o 517,14 € si tots els de casa teniu menys de 21 anys ([Dienst Toeslagen](https://www.belastingdienst.nl/wps/wcm/connect/nl/huurtoeslag/content/hoeveel-huurtoeslag)).
 
 ## Com demanar-la, pas a pas
 

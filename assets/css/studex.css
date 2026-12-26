@@ -425,19 +425,6 @@ strong { font-weight: 600; color: var(--navy-ink); }
 .wo-hbo p { margin-top: 6px; font-size: .95rem; }
 .unis-cta { margin-top: 36px; }
 
-/* --- testimonials ---------------------------------------------------------- */
-.quotes { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(32px, 5vw, 80px); align-items: start; }
-.quote { margin: 0; }
-.quote blockquote { margin: 0; }
-.quote p { font-family: var(--ff-serif); color: var(--navy-ink); }
-.quote--main p { font-size: clamp(1.6rem, 1.2rem + 1.3vw, 2.3rem); line-height: 1.25; letter-spacing: -.01em; }
-.quote--main blockquote::before { content: "“"; display: block; height: .5em; font-family: var(--ff-serif); font-size: 5rem; line-height: 1; color: var(--sky); margin-bottom: 6px; }
-.quote figcaption { margin-top: 22px; font-size: .95rem; color: var(--muted); }
-.quote figcaption strong { display: block; color: var(--navy-ink); }
-.quote-stack { display: grid; gap: 0; border-top: 1px solid var(--line); }
-.quote--small { padding-block: 28px; border-bottom: 1px solid var(--line); }
-.quote--small p { font-size: 1.25rem; line-height: 1.4; }
-
 /* --- guides ---------------------------------------------------------------- */
 .guide-list { list-style: none; padding: 0; border-top: 1px solid var(--line); }
 .guide-list a {
@@ -701,7 +688,7 @@ strong { font-weight: 600; color: var(--navy-ink); }
   :root { --header-h: 68px; }
   .brand img { height: 34px; }
 
-  .hero-grid, .why-grid, .services, .unis, .quotes, .faq, .contact, .page-hero-grid, .blog-layout { grid-template-columns: minmax(0, 1fr); }
+  .hero-grid, .why-grid, .services, .unis, .faq, .contact, .page-hero-grid, .blog-layout { grid-template-columns: minmax(0, 1fr); }
   .hero-media { margin-inline: calc(-1 * var(--gutter)); }
   .hero-frame { height: clamp(380px, 92vw, 620px); border-radius: 0; }
   .deadline { left: var(--gutter); bottom: 24px; }
@@ -1125,24 +1112,17 @@ html:not(.js) .quiz, .js-fallback .quiz, .quiz[hidden], .quiz-question[hidden], 
 .price-table :is(th, td):last-child { text-align: right; }
 .price-table .is-best td { background: var(--navy); color: var(--white); font-weight: 600; }
 
-/* Portada: el servicio para quien ya vive allí, con sus precios */
-.hero-actions + .hero-note { margin-top: 24px; max-width: none; }
-.section--already { padding-top: 0; }
-.cta-band--already { gap: 40px clamp(40px, 6vw, 88px); }
-.cta-band--already .actions { margin-top: 32px; }
-.fees { list-style: none; padding: 0; border-top: 1px solid var(--line-dark); }
-.fees li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 24px; padding-block: 20px; border-bottom: 1px solid var(--line-dark); }
-.fees h3, .fee { font-family: var(--ff-serif); font-weight: 400; font-size: 1.5rem; line-height: 1.25; letter-spacing: -.01em; color: var(--white); }
-.fees p { grid-column: 1 / -1; max-width: none; margin-top: 6px; font-size: .97rem; }
-.fees .is-best :is(h3, .fee) { color: var(--sky); }
-.cta-band .fees-more { margin-top: 18px; font-size: .97rem; }
-.fees a, .fees-more a { color: var(--white); white-space: nowrap; }
-@media (min-width: 961px) {
-  .cta-band--already { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); }
-}
-@media (max-width: 640px) {
-  .cta-band--already .btn { flex: 1 1 100%; }
-}
+/* --- Portada: WhatsApp primero y formulario corto (2026-12-26) ------------- */
+.form-alt { font-size: .92rem; color: var(--muted); }
+.hero-actions + .form-alt { margin-top: 16px; }
+.services-aside .form-alt, .families-aside .form-alt { margin-top: 14px; }
+.plan .form-alt { margin-top: 10px; text-align: center; line-height: 1.4; }
+.form-more { grid-column: 1 / -1; }
+.form-more summary { padding: 16px 0; font-family: var(--ff-sans); font-size: 1rem; font-weight: 600; }
+.form-more .opt { font-weight: 400; color: var(--muted); }
+.form-more .faq-answer { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 20px; padding: 3px 3px 22px; margin-inline: -3px; max-width: none; }
+.form-more .faq-answer > :last-child { padding-bottom: 0; }
+@media (max-width: 760px) { .form-more .faq-answer { grid-template-columns: minmax(0, 1fr); } }
 
 /* --- Guías gratis en PDF --------------------------------------------------- */
 .pdf-guides { list-style: none; padding: 0; margin-top: clamp(40px, 5vw, 64px); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(24px, 3vw, 40px); }

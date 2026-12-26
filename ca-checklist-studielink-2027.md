@@ -4,7 +4,7 @@
 
 - Font: https://studexconsulting.eu/ca-checklist-studielink-2027.html
 - Idioma: ca
-- Actualitzat: 2026-10-31
+- Actualitzat: 2026-12-26
 
 Tot el que necessites per demanar plaça en un grau als Països Baixos i començar el setembre de 2027. Imprimeix-la o desa-la en PDF i ves marcant.
 

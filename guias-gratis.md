@@ -4,7 +4,7 @@
 
 - Fuente: https://studexconsulting.eu/guias-gratis.html
 - Idioma: es
-- Actualizado: 2026-12-24
+- Actualizado: 2026-12-26
 
 Las hemos preparado para el curso 2027-28. Déjanos tu correo y ábrelas al momento.
 

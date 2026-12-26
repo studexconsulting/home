@@ -4,7 +4,7 @@
 
 - Source: https://studexconsulting.eu/en-numerus-fixus-netherlands-2027.html
 - Language: en
-- Updated: 2026-12-23
+- Updated: 2026-12-26
 
 Some of the most popular degrees in the Netherlands have limited places. You apply earlier, go through a selection and follow separate rules. Here they are, with the places for 2027-28.
 

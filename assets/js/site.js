@@ -376,6 +376,9 @@
       if (!select) return;
       var value = btn.getAttribute('data-plan');
       slice(select.options).forEach(function (o) { if (o.value === value) select.value = value; });
+      /* El plan está dentro de «Añadir más detalles»: se abre para que se vea lo elegido */
+      var more = select.closest('details');
+      if (more && value !== 'consulta') more.open = true;
     });
   });
 

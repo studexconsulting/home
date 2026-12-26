@@ -4,7 +4,7 @@
 
 - Fuente: https://studexconsulting.eu/carta-motivacion-holanda.html
 - Idioma: es
-- Actualizado: 2026-12-23
+- Actualizado: 2026-12-26
 
 En muchos programas, la carta de motivación es lo que más pesa después de tus notas, sobre todo en los grados con plazas limitadas. Así se escribe una que de verdad destaque.
 

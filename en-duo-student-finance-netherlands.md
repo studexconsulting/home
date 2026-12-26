@@ -1,10 +1,10 @@
 # DUO student finance in the Netherlands, step by step
 
-> DUO student finance in the Netherlands: who qualifies as a Spanish or EU student, how much you get in 2026, the 32-hour work rule and how to apply.
+> DUO student finance in the Netherlands: who qualifies as a Spanish or EU student, how much you get in 2027, the 32-hour work rule and how to apply.
 
 - Source: https://studexconsulting.eu/en-duo-student-finance-netherlands.html
 - Language: en
-- Updated: 2026-12-23
+- Updated: 2026-12-26
 
 As an EU student you can receive the same public student finance as a Dutch student. The key condition is working in the Netherlands. Here's how it works and how much you get.
 
@@ -14,12 +14,12 @@ Funding · Updated December 2026 · 3 min read
 
 DUO is the Dutch government agency that runs student finance (*studiefinanciering*). For bachelor's degrees at universities and *hogescholen* it has four parts:
 
-| Support | Per month (Sep–Dec 2026) | How it works |
+| Support | Per month (2027) | How it works |
 | --- | --- | --- |
-| Basic grant (*basisbeurs*) | €324.52 living away; €130.21 living with parents | Becomes a gift if you finish your degree within 10 years. |
-| Supplementary grant (*aanvullende beurs*) | up to €491.08 | Depends on your parents' income. Same 10-year condition. |
-| Loan (*lening*) | up to €315.17 | Repaid later, at a low interest rate. |
-| Tuition fee loan (*collegegeldkrediet*) | €224.50 | Covers tuition. Available even if you don't work. |
+| Basic grant (*basisbeurs*) | €335.10 living away; €134.45 living with parents | Becomes a gift if you finish your degree within 10 years. |
+| Supplementary grant (*aanvullende beurs*) | up to €507.10 | Depends on your parents' income. Same 10-year condition. |
+| Loan (*lening*) | up to €325.44 | Repaid later, at a low interest rate. |
+| Tuition fee loan (*collegegeldkrediet*) | €224.50 until August; €230.92 from September | Covers tuition. Available even if you don't work. |
 
 Under the same conditions you can also get the *studentenreisproduct*: free public transport on weekdays or at weekends, your choice.
 
@@ -49,7 +49,7 @@ If you average 32 hours, you can skip one month per calendar year without losing
 
 You must start receiving student finance before you turn 30, and you can't receive student finance from another government at the same time for study at a university or *hogeschool*.
 
-Sources: DUO, [conditions for EU citizens](https://duo.nl/particulier/studiefinanciering-burgers-eu-eer-zwitserland-of-vk/voorwaarden.jsp) and [2026 amounts](https://duo.nl/particulier/studiefinanciering/bedragen.jsp). Amounts change every year; check them before you apply.
+Sources: DUO, [conditions for EU citizens](https://duo.nl/particulier/studiefinanciering-burgers-eu-eer-zwitserland-of-vk/voorwaarden.jsp) and [2027 amounts](https://duo.nl/particulier/studiefinanciering/bedragen.jsp). Amounts change every year; check them before you apply.
 
 To see how much of your budget it covers, compare it with [what it costs to study in the Netherlands](https://studexconsulting.eu/en-cost-of-studying-in-netherlands.html). And remember that to register with the municipality you first need [a room](https://studexconsulting.eu/en-student-housing-netherlands.html). Already living there? We can [help you apply for zorgtoeslag and huurtoeslag](https://studexconsulting.eu/en-already-in-the-netherlands.html) too.
 

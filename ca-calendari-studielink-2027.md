@@ -4,7 +4,7 @@
 
 - Font: https://studexconsulting.eu/ca-calendari-studielink-2027.html
 - Idioma: ca
-- Actualitzat: 2026-12-23
+- Actualitzat: 2026-12-26
 
 Als Països Baixos els terminis són estrictes: un dia de retard et pot costar la plaça. Aquestes són les dates clau per al curs 2027-28.
 

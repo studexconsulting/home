@@ -1,11 +1,11 @@
 # Guías para estudiar en los Países Bajos
 
-> Guías para estudiar en Holanda: cómo escribir la carta de motivación, cuánto cuesta vivir allí en 2026 y los plazos de Studielink para 2027.
+> Guías para estudiar en Holanda: cómo escribir la carta de motivación, cuánto cuesta vivir allí en 2027 y los plazos de Studielink para 2027.
 
 - Fuente: https://studexconsulting.eu/blog.html
 - Idioma: es
 
-Lo que nos habría gustado saber antes de pedir plaza, escrito por estudiantes que ya pasaron por el proceso y actualizado con los datos de 2026.
+Lo que nos habría gustado saber antes de pedir plaza, escrito por estudiantes que ya pasaron por el proceso y actualizado con los datos de 2027.
 
 - [Gratis · PDF:
   Tres guías en PDF para rellenar y guardar:
@@ -48,7 +48,7 @@ Lo que nos habría gustado saber antes de pedir plaza, escrito por estudiantes q
   Estructura, errores que cuestan la plaza y el proceso que recomendamos.
   2 min de lectura](https://studexconsulting.eu/carta-motivacion-holanda.html)
 - [Costes:
-  Cuánto cuesta estudiar en Holanda en 2026:
+  Cuánto cuesta estudiar en Holanda en 2027:
   Matrícula, alquiler, seguro médico y ayudas, con números reales.
   2 min de lectura](https://studexconsulting.eu/cuanto-cuesta-estudiar-en-holanda.html)
 - [Plazos:

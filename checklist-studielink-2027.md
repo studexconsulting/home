@@ -4,7 +4,7 @@
 
 - Fuente: https://studexconsulting.eu/checklist-studielink-2027.html
 - Idioma: es
-- Actualizado: 2026-10-31
+- Actualizado: 2026-12-26
 
 Todo lo que necesitas para pedir plaza en un grado de los Países Bajos y empezar en septiembre de 2027. Imprímela o guárdala en PDF y ve marcando.
 

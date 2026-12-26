@@ -1,11 +1,11 @@
 # Guides to studying in the Netherlands
 
-> Guides to studying in the Netherlands: writing your motivation letter, living costs in 2026 and the Studielink deadlines for September 2027.
+> Guides to studying in the Netherlands: writing your motivation letter, living costs in 2027 and the Studielink deadlines for September 2027.
 
 - Source: https://studexconsulting.eu/en-blog.html
 - Language: en
 
-What we wish we'd known before applying, written by students who have been through the process and updated with 2026 figures.
+What we wish we'd known before applying, written by students who have been through the process and updated with 2027 figures.
 
 - [Application:
   Numerus fixus 2027: places, selection and deadlines:
@@ -44,7 +44,7 @@ What we wish we'd known before applying, written by students who have been throu
   Structure, mistakes that cost you a place and the process we recommend.
   2 min read](https://studexconsulting.eu/en-motivation-letter-netherlands.html)
 - [Costs:
-  How much it costs to study in the Netherlands in 2026:
+  How much it costs to study in the Netherlands in 2027:
   Tuition, rent, health insurance and funding, with real numbers.
   2 min read](https://studexconsulting.eu/en-cost-of-studying-in-netherlands.html)
 - [Deadlines:

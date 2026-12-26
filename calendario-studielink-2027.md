@@ -4,7 +4,7 @@
 
 - Fuente: https://studexconsulting.eu/calendario-studielink-2027.html
 - Idioma: es
-- Actualizado: 2026-12-23
+- Actualizado: 2026-12-26
 
 Los plazos en los Países Bajos son estrictos: un día de retraso puede costarte la plaza. Estas son las fechas clave para el curso 2027-28.
 

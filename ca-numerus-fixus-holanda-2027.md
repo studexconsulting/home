@@ -4,7 +4,7 @@
 
 - Font: https://studexconsulting.eu/ca-numerus-fixus-holanda-2027.html
 - Idioma: ca
-- Actualitzat: 2026-12-23
+- Actualitzat: 2026-12-26
 
 Alguns dels graus més demanats dels Països Baixos tenen places limitades. Se sol·liciten abans, exigeixen una selecció i tenen regles pròpies. Aquí les tens, amb les places del curs 2027-28.
 

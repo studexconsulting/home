@@ -4,7 +4,7 @@
 
 - Fuente: https://studexconsulting.eu/alojamiento-estudiantes-holanda.html
 - Idioma: es
-- Actualizado: 2026-10-31
+- Actualizado: 2026-12-26
 
 Encontrar piso es la parte más difícil de irse a estudiar a los Países Bajos. Con un buen calendario y algo de método, se consigue. Esto es lo que hacemos con nuestros estudiantes.
 
