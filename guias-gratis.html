@@ -27,7 +27,7 @@
 
 <link rel="preload" href="assets/fonts/hanken-grotesk-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/newsreader-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/studex.css?v=20261226a">
+<link rel="stylesheet" href="assets/css/studex.css?v=20261226b">
 <script>document.documentElement.classList.add('js');setTimeout(function(){var d=document.documentElement;if(!d.classList.contains('js-ready'))d.classList.add('js-fallback')},2500)</script>
 
 <script type="application/ld+json">
@@ -204,10 +204,12 @@
       </div>
       <div class="form-card">
         <form class="form" action="https://formspree.io/f/mnjenpbr" method="POST" data-ajax data-success-show="#descargas"
+              data-send="https://studex-os.vercel.app/api/guides" data-sent="¡Listo! Te hemos enviado los enlaces por correo. Aquí los tienes también:"
               data-sending="Enviando…" data-success="¡Listo! Aquí tienes tus guías:"
               data-error="No se ha podido enviar. Inténtalo de nuevo o escríbenos por WhatsApp.">
           <input type="hidden" name="_subject" value="Guías gratis en PDF (ES)">
           <input type="hidden" name="source" value="guias-gratis">
+          <input type="hidden" name="lang" value="es">
           <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
           <div class="field field--full">
             <label for="g-name">Nombre</label>
@@ -221,9 +223,9 @@
             <label for="g-study">¿Qué quieres estudiar? <span class="opt">(opcional)</span></label>
             <input id="g-study" type="text" name="study">
           </div>
-          <label class="consent"><input type="checkbox" name="contacto_servicios" value="Sí, acepta que Studex le escriba sobre sus servicios"><span>Quiero que Studex me escriba para ayudarme y hablarme de sus servicios (opcional). Puedo darme de baja cuando quiera.</span></label>
+          <label class="consent"><input type="checkbox" name="contacto_servicios" value="Quiero que Studex me escriba para ayudarme y hablarme de sus servicios (opcional). Puedo darme de baja cuando quiera."><span>Quiero que Studex me escriba para ayudarme y hablarme de sus servicios (opcional). Puedo darme de baja cuando quiera.</span></label>
           <button class="btn" type="submit">Abrir las guías <svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></button>
-          <p class="consent"><span>Usamos tu correo para gestionar esta petición. Más en la <a class="text-link" href="privacidad.html">política de privacidad</a>. Si tienes menos de 16 años, pide a tu madre, padre o tutor que las pida por ti.</span></p>
+          <p class="consent"><span>Usamos tu correo para enviarte las guías. Más en la <a class="text-link" href="privacidad.html">política de privacidad</a>. Si tienes menos de 16 años, pide a tu madre, padre o tutor que las pida por ti.</span></p>
           <p class="form-status" role="status" aria-live="polite"></p>
         </form>
         <div id="descargas" class="pdf-links" hidden tabindex="-1">
@@ -305,6 +307,6 @@
   <svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg><span>¿Hablamos?</span>
 </a>
 
-<script src="assets/js/site.js?v=20261226a" defer></script>
+<script src="assets/js/site.js?v=20261226b" defer></script>
 </body>
 </html>
