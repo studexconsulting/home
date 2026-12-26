@@ -4,7 +4,7 @@
 
 - Source: https://studexconsulting.eu/en-studielink-deadlines-2027.html
 - Language: en
-- Updated: 2026-12-23
+- Updated: 2026-12-26
 
 Dutch deadlines are strict: one day late can cost you your place. These are the key dates for the 2027-28 academic year.
 

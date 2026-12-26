@@ -4,7 +4,7 @@
 
 - Fuente: https://studexconsulting.eu/homologar-titulo-holandes-espana.html
 - Idioma: es
-- Actualizado: 2026-12-23
+- Actualizado: 2026-12-26
 
 Es una duda lógica antes de irte. La respuesta depende de lo que quieras hacer después: para muchos trabajos no hace falta ningún trámite y para otros es imprescindible.
 

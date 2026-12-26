@@ -4,7 +4,7 @@
 
 - Fuente: https://studexconsulting.eu/numerus-fixus-holanda-2027.html
 - Idioma: es
-- Actualizado: 2026-12-23
+- Actualizado: 2026-12-26
 
 Algunos de los grados más pedidos de los Países Bajos tienen plazas limitadas. Se solicitan antes, exigen una selección y tienen reglas propias. Aquí las tienes, con las plazas del curso 2027-28.
 

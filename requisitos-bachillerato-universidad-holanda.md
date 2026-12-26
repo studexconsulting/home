@@ -4,7 +4,7 @@
 
 - Fuente: https://studexconsulting.eu/requisitos-bachillerato-universidad-holanda.html
 - Idioma: es
-- Actualizado: 2026-12-23
+- Actualizado: 2026-12-26
 
 No hay nota de corte como en España, pero sí requisitos que conviene conocer antes de elegir asignaturas. Esto es lo que piden con el título de Bachiller, con la PAU y con FP.
 

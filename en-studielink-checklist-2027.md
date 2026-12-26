@@ -4,7 +4,7 @@
 
 - Source: https://studexconsulting.eu/en-studielink-checklist-2027.html
 - Language: en
-- Updated: 2026-10-31
+- Updated: 2026-12-26
 
 Everything you need to apply for a bachelor's in the Netherlands starting September 2027. Print it or save it as a PDF and tick things off.
 

@@ -1,13 +1,13 @@
 # Estudiar en los Países Bajos, *con quien ya lo ha hecho.*
 
-> Asesoría para estudiar en Holanda: elección de universidad, solicitud en Studielink, carta de motivación, becas DUO y alojamiento. Primera consulta gratuita.
+> Agencia para estudiar en Países Bajos (Holanda): elección de universidad, Studielink, carta de motivación, becas DUO y alojamiento. Primera consulta gratuita.
 
 - Fuente: https://studexconsulting.eu/
 - Idioma: es
 
 Somos estudiantes y graduados de universidades neerlandesas. Te acompañamos en todo el proceso para estudiar en los Países Bajos: elegir carrera y universidad, la solicitud en Studielink, la carta de motivación, las becas DUO y el alojamiento.
 
-**¿Ya vives en los Países Bajos?** [Te ayudamos con la zorgtoeslag y la huurtoeslag](https://studexconsulting.eu/ayudas-paises-bajos.html)
+[o escríbenos con el formulario](https://studexconsulting.eu/#contacto)
 
 8 ciudades universitarias
 
@@ -32,7 +32,7 @@ Los Países Bajos combinan universidades con prestigio internacional, docencia e
 
 - ### Matrícula regulada
 
-  Un estudiante de la UE paga en una universidad pública la misma tasa oficial que un estudiante neerlandés: **2.694 € por curso** en 2026-27.
+  Un estudiante de la UE paga en una universidad pública la misma tasa oficial que un estudiante neerlandés: **2.771 € por curso** en 2027-28.
 - ### Grados y másteres en inglés
 
   Cientos de programas se imparten íntegramente en inglés, de Psicología o Economía a Ingeniería. No necesitas hablar neerlandés para empezar.
@@ -47,7 +47,7 @@ Quiénes somos
 
 ## Hicimos tu mismo camino. Ahora te acompañamos en el tuyo.
 
-Somos estudiantes y graduados de universidades neerlandesas. Conocemos las dudas, los plazos y la búsqueda de piso porque los vivimos, y te guiamos para que no tengas que descubrirlo solo.
+Somos una agencia para estudiar en los Países Bajos formada por estudiantes y graduados de universidades neerlandesas. Conocemos las dudas, los plazos y la búsqueda de piso porque los vivimos, y te guiamos para que no tengas que descubrirlo solo.
 
 By students, for students.
 
@@ -58,6 +58,8 @@ By students, for students.
 ## Te acompañamos de la primera duda al primer día de clase.
 
 Un mismo asesor sigue tu caso de principio a fin: sabe en qué punto estás, qué falta y qué plazo viene después.
+
+[o escríbenos con el formulario](https://studexconsulting.eu/#contacto)
 
 1. ### Análisis de perfil
 
@@ -105,28 +107,6 @@ Un mismo asesor sigue tu caso de principio a fin: sabe en qué punto estás, qu�
    - BSN
    - Primeros trámites
 
-## ¿Ya vives en los Países Bajos? Te ayudamos con la zorgtoeslag y la huurtoeslag.
-
-Son dos ayudas del Gobierno neerlandés: una para el seguro médico y otra para el alquiler. Puedes pedirlas por tu cuenta, gratis. Si prefieres no hacerlo, nos ocupamos nosotros por un precio fijo, sea cual sea tu nacionalidad.
-
-- ### Zorgtoeslag
-
-  45 €
-
-  Ayuda a pagar el seguro médico neerlandés, obligatorio en cuanto tienes un trabajo. [Quién puede pedirla](https://studexconsulting.eu/zorgtoeslag-estudiantes-holanda.html)
-- ### Huurtoeslag
-
-  45 €
-
-  Ayuda a pagar el alquiler, normalmente de un estudio o piso con entrada, cocina y baño propios. [Qué viviendas entran](https://studexconsulting.eu/huurtoeslag-estudiantes-holanda.html)
-- ### Las dos juntas
-
-  75 €
-
-  Nunca nos quedamos un porcentaje de tu ayuda.
-
-También te ayudamos con la beca DUO y la declaración de la renta neerlandesa. [Ver todos los precios](https://studexconsulting.eu/ayudas-paises-bajos.html#prices)
-
 ## Precios claros, sin sorpresas.
 
 Empieza con una consulta gratuita. Si decides seguir, eliges el plan que necesitas y sabes desde el principio lo que vas a pagar.
@@ -140,6 +120,8 @@ Para resolver tus dudas y ver si los Países Bajos encajan contigo.
 - Llamada de 30 minutos
 - Análisis rápido de tu perfil
 - Te decimos qué plan necesitas (o si no necesitas ninguno)
+
+[o escríbenos con el formulario](https://studexconsulting.eu/#contacto)
 
 ### Sesión express
 
@@ -181,8 +163,6 @@ Para llegar con plaza, piso y papeles resueltos.
 
 **Sin promesas imposibles:** La admisión y el alojamiento dependen de universidades y caseros. Nosotros ponemos todo de nuestra parte para que llegues preparado.
 
-**¿Ya vives en los Países Bajos?** También te [ayudamos con la zorgtoeslag y la huurtoeslag](https://studexconsulting.eu/ayudas-paises-bajos.html).
-
 ## Un proceso claro, en cuatro pasos.
 
 1. ### Consulta gratuita
@@ -217,35 +197,35 @@ Fechas generales de Studielink para grados. Cada programa puede tener plazos pro
 
 ## Lo que cuesta estudiar en los Países Bajos, y las ayudas que lo compensan.
 
-Como estudiante europeo pagas la matrícula oficial y, si cumples los requisitos, puedes optar a las mismas ayudas públicas que un estudiante neerlandés. Estos son los importes de 2026.
+Como estudiante europeo pagas la matrícula oficial y, si cumples los requisitos, puedes optar a las mismas ayudas públicas que un estudiante neerlandés. Estos son los importes de 2027.
 
 Matrícula
 
-2.694 €/ curso
+2.771 €/ curso
 
-Tasa oficial (wettelijk collegegeld) para estudiantes de la UE en el curso 2026-27.
+Tasa oficial (wettelijk collegegeld) para estudiantes de la UE en el curso 2027-28.
 
 Beca básica DUO
 
-unos 325 €/ mes
+unos 335 €/ mes
 
 Si vives fuera de casa de tus padres. Pasa a ser una donación si terminas los estudios en un plazo de 10 años.
 
 Beca complementaria DUO
 
-hasta 491 €/ mes
+hasta 507 €/ mes
 
 Según los ingresos de tus padres, y con las mismas condiciones que la beca básica.
 
 Zorgtoeslag
 
-hasta 129 €/ mes
+hasta 140 €/ mes
 
 Ayuda mensual para pagar el seguro médico neerlandés, obligatorio si trabajas allí.
 
 **Requisito para estudiantes de la UE:** para recibir la financiación DUO tienes que trabajar en los Países Bajos una media de al menos 32 horas al mes. La huurtoeslag (ayuda al alquiler) se concede sobre todo en estudios o pisos independientes; algunas habitaciones de residencias de estudiantes también dan derecho a ella. En la primera consulta vemos qué te corresponde a ti.
 
-Importes de 2026 publicados por [DUO](https://duo.nl/particulier/bedragen-studiefinanciering-en-tegemoetkoming.jsp) y la administración tributaria neerlandesa (Dienst Toeslagen). Son orientativos: el importe final depende de tu situación.
+Importes de 2027 publicados por [DUO](https://duo.nl/particulier/bedragen-studiefinanciering-en-tegemoetkoming.jsp) y la administración tributaria neerlandesa (Dienst Toeslagen). Son orientativos: el importe final depende de tu situación.
 
 ## Las principales universidades de los Países Bajos, ciudad a ciudad.
 
@@ -272,27 +252,15 @@ Formación práctica y profesional, con prácticas en empresa. El grado dura nor
 
 [Ver las 14 universidades en detalle](https://studexconsulting.eu/destinos.html)
 
-## Lo que cuentan quienes ya están allí.
-
-> El seguimiento constante marcó la diferencia. Cada plazo y cada documento los teníamos controlados semanas antes de la fecha límite. Nunca me sentí solo en el proceso.
-
-**Marcos T.** Ingeniería Civil, TU Delft
-
-> Me ayudaron a encontrar mi propia voz en la carta de motivación, en vez de darme una plantilla genérica.
-
-**Lucía R.** Psicología, Universiteit van Amsterdam
-
-> Llegué pensando en una ciudad y terminé eligiendo otra que encajaba mucho mejor conmigo. Su orientación fue honesta: no te venden lo que no necesitas.
-
-**Sofía N.** Negocios Internacionales, Erasmus Rotterdam
-
 ## Si eres madre, padre o tutor, esto es para ti.
 
 Enviar a un hijo a estudiar fuera es una decisión de toda la familia. Te explicamos el proceso con números claros y te mantenemos al día.
 
+[o escríbenos con el formulario](https://studexconsulting.eu/#contacto)
+
 - ### Cuánto cuesta de verdad
 
-  Matrícula de 2.694 € en 2026-27 (2.771 € en 2027-28) y un coste de vida de 900 a 1.200 € al mes, según la ciudad. Lo desglosamos en la [guía de costes](https://studexconsulting.eu/cuanto-cuesta-estudiar-en-holanda.html).
+  Matrícula de 2.771 € en 2027-28 y un coste de vida de 900 a 1.200 € al mes, según la ciudad. Lo desglosamos en la [guía de costes](https://studexconsulting.eu/cuanto-cuesta-estudiar-en-holanda.html).
 - ### Qué ayudas existen
 
   Un préstamo de DUO para pagar la matrícula y, si vuestro hijo trabaja 32 horas al mes, becas mensuales. Lo explicamos en la [guía de la beca DUO](https://studexconsulting.eu/beca-duo-holanda.html).
@@ -327,7 +295,7 @@ Enviar a un hijo a estudiar fuera es una decisión de toda la familia. Te explic
   Cómo escribir una carta de motivación que funcione
   Estructura, errores que cuestan la plaza y el proceso que recomendamos.](https://studexconsulting.eu/carta-motivacion-holanda.html)
 - [Costes
-  Cuánto cuesta estudiar en Holanda en 2026
+  Cuánto cuesta estudiar en Holanda en 2027
   Matrícula, alquiler, seguro médico y ayudas, con números reales.](https://studexconsulting.eu/cuanto-cuesta-estudiar-en-holanda.html)
 - [Plazos
   Plazos de Studielink para septiembre de 2027
@@ -353,7 +321,7 @@ Lo ideal es empezar entre 9 y 12 meses antes del inicio del curso. Los grados co
 
 ### ¿Cuánto cuesta estudiar en Holanda?
 
-La matrícula oficial para estudiantes de la UE es de 2.694 € en el curso 2026-27 y de 2.771 € en el 2027-28. A eso se suma el coste de vida, que suele estar entre 900 y 1.200 € al mes según la ciudad y que la financiación DUO y la zorgtoeslag pueden reducir. Lo tienes desglosado en nuestra [guía de costes](https://studexconsulting.eu/cuanto-cuesta-estudiar-en-holanda.html).
+La matrícula oficial para estudiantes de la UE es de 2.771 € en el curso 2027-28 (en el 2026-27 es de 2.694 €). A eso se suma el coste de vida, que suele estar entre 900 y 1.200 € al mes según la ciudad y que la financiación DUO y la zorgtoeslag pueden reducir. Lo tienes desglosado en nuestra [guía de costes](https://studexconsulting.eu/cuanto-cuesta-estudiar-en-holanda.html).
 
 ### ¿Se puede estudiar en Holanda en inglés?
 

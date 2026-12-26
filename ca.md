@@ -1,13 +1,13 @@
 # Estudiar als Països Baixos, *amb qui ja ho ha fet.*
 
-> Assessoria per estudiar a Holanda: tria d'universitat, sol·licitud a Studielink, carta de motivació, beques DUO i allotjament. Primera consulta gratuïta.
+> Agència per estudiar als Països Baixos (Holanda): tria d'universitat, Studielink, carta de motivació, beques DUO i allotjament. Primera consulta gratuïta.
 
 - Font: https://studexconsulting.eu/ca.html
 - Idioma: ca
 
 Som estudiants i graduats d'universitats neerlandeses. T'acompanyem en tot el procés per estudiar als Països Baixos: triar carrera i universitat, la sol·licitud a Studielink, la carta de motivació, les beques DUO i l'allotjament.
 
-**Ja vius als Països Baixos?** [T'ajudem amb la zorgtoeslag i la huurtoeslag](https://studexconsulting.eu/ca-ajuts-paisos-baixos.html)
+[o escriu-nos amb el formulari](https://studexconsulting.eu/ca.html#contacte)
 
 8 ciutats universitàries
 
@@ -32,7 +32,7 @@ Els Països Baixos combinen universitats amb prestigi internacional, docència e
 
 - ### Matrícula regulada
 
-  Un estudiant de la UE paga en una universitat pública la mateixa taxa oficial que un estudiant neerlandès: **2.694 € per curs** el 2026-27.
+  Un estudiant de la UE paga en una universitat pública la mateixa taxa oficial que un estudiant neerlandès: **2.771 € per curs** el 2027-28.
 - ### Graus i màsters en anglès
 
   Centenars de programes s'imparteixen íntegrament en anglès, de Psicologia o Economia a Enginyeria. No cal parlar neerlandès per començar.
@@ -47,7 +47,7 @@ Qui som
 
 ## Hem fet el teu mateix camí. Ara t'acompanyem en el teu.
 
-Som estudiants i graduats d'universitats neerlandeses. Coneixem els dubtes, els terminis i la recerca de pis perquè els hem viscut, i et guiem perquè no hagis de descobrir-ho sol.
+Som una agència per estudiar als Països Baixos formada per estudiants i graduats d'universitats neerlandeses. Coneixem els dubtes, els terminis i la recerca de pis perquè els hem viscut, i et guiem perquè no hagis de descobrir-ho sol.
 
 By students, for students.
 
@@ -58,6 +58,8 @@ By students, for students.
 ## T'acompanyem del primer dubte al primer dia de classe.
 
 Un mateix assessor segueix el teu cas de principi a fi: sap en quin punt ets, què falta i quin termini ve després.
+
+[o escriu-nos amb el formulari](https://studexconsulting.eu/ca.html#contacte)
 
 1. ### Anàlisi de perfil
 
@@ -105,28 +107,6 @@ Un mateix assessor segueix el teu cas de principi a fi: sap en quin punt ets, qu
    - BSN
    - Primers tràmits
 
-## Ja vius als Països Baixos? T'ajudem amb la zorgtoeslag i la huurtoeslag.
-
-Són dos ajuts del Govern neerlandès: un per a l'assegurança mèdica i un altre per al lloguer. Els pots demanar pel teu compte, gratis. Si t'estimes més no fer-ho, ens n'ocupem nosaltres per un preu fix, sigui quina sigui la teva nacionalitat.
-
-- ### Zorgtoeslag
-
-  45 €
-
-  Ajuda a pagar l'assegurança mèdica neerlandesa, obligatòria tan bon punt tens una feina. [Qui la pot demanar](https://studexconsulting.eu/ca-zorgtoeslag-estudiants-holanda.html)
-- ### Huurtoeslag
-
-  45 €
-
-  Ajuda a pagar el lloguer, normalment d'un estudi o pis amb entrada, cuina i bany propis. [Quins habitatges hi entren](https://studexconsulting.eu/ca-huurtoeslag-estudiants-holanda.html)
-- ### Tots dos junts
-
-  75 €
-
-  Mai ens quedem un percentatge del teu ajut.
-
-També t'ajudem amb la beca DUO i la declaració de la renda neerlandesa. [Veure tots els preus](https://studexconsulting.eu/ca-ajuts-paisos-baixos.html#prices)
-
 ## Preus clars, sense sorpreses.
 
 Comença amb una consulta gratuïta. Si decideixes continuar, tries el pla que necessites i saps des del principi què pagaràs.
@@ -140,6 +120,8 @@ Per resoldre els teus dubtes i veure si els Països Baixos encaixen amb tu.
 - Trucada de 30 minuts
 - Anàlisi ràpida del teu perfil
 - Et diem quin pla necessites (o si no en necessites cap)
+
+[o escriu-nos amb el formulari](https://studexconsulting.eu/ca.html#contacte)
 
 ### Sessió exprés
 
@@ -181,8 +163,6 @@ Per arribar amb plaça, pis i papers resolts.
 
 **Sense promeses impossibles:** L'admissió i l'allotjament depenen d'universitats i propietaris. Nosaltres hi posem tot de la nostra part perquè arribis preparat.
 
-**Ja vius als Països Baixos?** També t'[ajudem amb la zorgtoeslag i la huurtoeslag](https://studexconsulting.eu/ca-ajuts-paisos-baixos.html).
-
 ## Un procés clar, en quatre passos.
 
 1. ### Consulta gratuïta
@@ -217,35 +197,35 @@ Dates generals de Studielink per a graus. Cada programa pot tenir terminis propi
 
 ## El que costa estudiar als Països Baixos, i les ajudes que ho compensen.
 
-Com a estudiant europeu pagues la matrícula oficial i, si compleixes els requisits, pots optar a les mateixes ajudes públiques que un estudiant neerlandès. Aquests són els imports del 2026.
+Com a estudiant europeu pagues la matrícula oficial i, si compleixes els requisits, pots optar a les mateixes ajudes públiques que un estudiant neerlandès. Aquests són els imports del 2027.
 
 Matrícula
 
-2.694 €/ curs
+2.771 €/ curs
 
-Taxa oficial (wettelijk collegegeld) per a estudiants de la UE el curs 2026-27.
+Taxa oficial (wettelijk collegegeld) per a estudiants de la UE el curs 2027-28.
 
 Beca bàsica DUO
 
-uns 325 €/ mes
+uns 335 €/ mes
 
 Si vius fora de casa dels teus pares. Passa a ser una donació si acabes els estudis en un termini de 10 anys.
 
 Beca complementària DUO
 
-fins a 491 €/ mes
+fins a 507 €/ mes
 
 Segons els ingressos dels teus pares, i amb les mateixes condicions que la beca bàsica.
 
 Zorgtoeslag
 
-fins a 129 €/ mes
+fins a 140 €/ mes
 
 Ajuda mensual per pagar l'assegurança mèdica neerlandesa, obligatòria si hi treballes.
 
 **Requisit per als estudiants de la UE:** per rebre el finançament DUO has de treballar als Països Baixos una mitjana d'almenys 32 hores al mes. La huurtoeslag (ajuda al lloguer) es concedeix sobretot en estudis o pisos independents; algunes habitacions de residències d'estudiants també hi donen dret. A la primera consulta mirem què et correspon a tu.
 
-Imports del 2026 publicats per [DUO](https://duo.nl/particulier/bedragen-studiefinanciering-en-tegemoetkoming.jsp) i l'administració tributària neerlandesa (Dienst Toeslagen). Són orientatius: l'import final depèn de la teva situació.
+Imports del 2027 publicats per [DUO](https://duo.nl/particulier/bedragen-studiefinanciering-en-tegemoetkoming.jsp) i l'administració tributària neerlandesa (Dienst Toeslagen). Són orientatius: l'import final depèn de la teva situació.
 
 ## Les principals universitats dels Països Baixos, ciutat a ciutat.
 
@@ -272,27 +252,15 @@ Formació pràctica i professional, amb pràctiques en empresa. El grau dura nor
 
 [Veure les 14 universitats en detall](https://studexconsulting.eu/ca-destinos.html)
 
-## El que expliquen els qui ja hi són.
-
-> El seguiment constant va marcar la diferència. Cada termini i cada document els teníem controlats setmanes abans de la data límit. Mai em vaig sentir sol en el procés.
-
-**Marcos T.** Enginyeria Civil, TU Delft
-
-> Em van ajudar a trobar la meva pròpia veu a la carta de motivació, en lloc de donar-me una plantilla genèrica.
-
-**Lucía R.** Psicologia, Universiteit van Amsterdam
-
-> Vaig arribar pensant en una ciutat i vaig acabar triant-ne una altra que encaixava molt millor amb mi. La seva orientació va ser honesta: no et venen el que no necessites.
-
-**Sofía N.** Negocis Internacionals, Erasmus Rotterdam
-
 ## Si ets mare, pare o tutor, això és per a tu.
 
 Enviar un fill a estudiar fora és una decisió de tota la família. T’expliquem el procés amb números clars i et mantenim al dia.
 
+[o escriu-nos amb el formulari](https://studexconsulting.eu/ca.html#contacte)
+
 - ### Quant costa de debò
 
-  Matrícula de 2.694 € el 2026-27 (2.771 € el 2027-28) i un cost de vida de 900 a 1.200 € al mes, segons la ciutat. Ho desglossem a la [guia de costos](https://studexconsulting.eu/ca-quant-costa-estudiar-a-holanda.html).
+  Matrícula de 2.771 € el 2027-28 i un cost de vida de 900 a 1.200 € al mes, segons la ciutat. Ho desglossem a la [guia de costos](https://studexconsulting.eu/ca-quant-costa-estudiar-a-holanda.html).
 - ### Quines ajudes hi ha
 
   Un préstec de DUO per pagar la matrícula i, si el vostre fill treballa 32 hores al mes, beques mensuals. Ho expliquem a la [guia de la beca DUO](https://studexconsulting.eu/ca-beca-duo-holanda.html).
@@ -324,7 +292,7 @@ Enviar un fill a estudiar fora és una decisió de tota la família. T’expliqu
   Com escriure una carta de motivació que funcioni
   Estructura, errors que costen la plaça i el procés que recomanem.](https://studexconsulting.eu/ca-carta-motivacio-holanda.html)
 - [Costos
-  Quant costa estudiar a Holanda el 2026
+  Quant costa estudiar a Holanda el 2027
   Matrícula, lloguer, assegurança mèdica i ajudes, amb números reals.](https://studexconsulting.eu/ca-quant-costa-estudiar-a-holanda.html)
 - [Terminis
   Terminis de Studielink per al setembre de 2027
@@ -350,7 +318,7 @@ L'ideal és començar entre 9 i 12 mesos abans de l'inici del curs. Els graus am
 
 ### Quant costa estudiar a Holanda?
 
-La matrícula oficial per a estudiants de la UE és de 2.694 € el curs 2026-27 i de 2.771 € el 2027-28. A això s'hi suma el cost de vida, que sol estar entre 900 i 1.200 € al mes segons la ciutat i que el finançament DUO i la zorgtoeslag poden reduir. Ho tens desglossat a la nostra [guia de costos](https://studexconsulting.eu/ca-quant-costa-estudiar-a-holanda.html).
+La matrícula oficial per a estudiants de la UE és de 2.771 € el curs 2027-28 (el 2026-27 és de 2.694 €). A això s'hi suma el cost de vida, que sol estar entre 900 i 1.200 € al mes segons la ciutat i que el finançament DUO i la zorgtoeslag poden reduir. Ho tens desglossat a la nostra [guia de costos](https://studexconsulting.eu/ca-quant-costa-estudiar-a-holanda.html).
 
 ### Es pot estudiar a Holanda en anglès?
 

@@ -1,10 +1,10 @@
 # La beca DUO en Holanda, paso a paso
 
-> Beca DUO en Holanda: quién puede pedirla siendo español, cuánto se cobra en 2026, la regla de las 32 horas de trabajo y los pasos para solicitarla.
+> Beca DUO en Holanda: quién puede pedirla siendo español, cuánto se cobra en 2027, la regla de las 32 horas de trabajo y los pasos para solicitarla.
 
 - Fuente: https://studexconsulting.eu/beca-duo-holanda.html
 - Idioma: es
-- Actualizado: 2026-12-23
+- Actualizado: 2026-12-26
 
 Como estudiante de la UE puedes recibir la misma financiación pública que un estudiante neerlandés. La condición clave es trabajar en los Países Bajos. Te explicamos cómo funciona y cuánto se cobra.
 
@@ -14,12 +14,12 @@ Ayudas · Actualizado en diciembre de 2026 · 3 min de lectura
 
 DUO es el organismo del gobierno neerlandés que gestiona la financiación de los estudiantes (*studiefinanciering*). Para grados en universidades y *hogescholen* tiene cuatro partes:
 
-| Ayuda | Al mes (sept.–dic. 2026) | Cómo funciona |
+| Ayuda | Al mes (2027) | Cómo funciona |
 | --- | --- | --- |
-| Beca básica (*basisbeurs*) | 324,52 € fuera de casa; 130,21 € con tus padres | Pasa a ser una donación si terminas el título en 10 años. |
-| Beca complementaria (*aanvullende beurs*) | hasta 491,08 € | Depende de los ingresos de tus padres. Misma condición de los 10 años. |
-| Préstamo (*lening*) | hasta 315,17 € | Se devuelve después, con un interés bajo. |
-| Préstamo para la matrícula (*collegegeldkrediet*) | 224,50 € | Cubre la matrícula. Puedes pedirlo aunque no trabajes. |
+| Beca básica (*basisbeurs*) | 335,10 € fuera de casa; 134,45 € con tus padres | Pasa a ser una donación si terminas el título en 10 años. |
+| Beca complementaria (*aanvullende beurs*) | hasta 507,10 € | Depende de los ingresos de tus padres. Misma condición de los 10 años. |
+| Préstamo (*lening*) | hasta 325,44 € | Se devuelve después, con un interés bajo. |
+| Préstamo para la matrícula (*collegegeldkrediet*) | 224,50 € hasta agosto; 230,92 € desde septiembre | Cubre la matrícula. Puedes pedirlo aunque no trabajes. |
 
 Además, con las mismas condiciones, puedes pedir el *studentenreisproduct*: transporte público gratis entre semana o el fin de semana, a elegir.
 
@@ -49,7 +49,7 @@ Si trabajas una media de 32 horas, puedes no trabajar un mes por año natural si
 
 Tienes que empezar a recibir la financiación antes de los 30 años, y no puedes cobrar a la vez financiación de estudios de otro gobierno para estudiar en una universidad o *hogeschool*.
 
-Fuentes: DUO, [condiciones para ciudadanos de la UE](https://duo.nl/particulier/studiefinanciering-burgers-eu-eer-zwitserland-of-vk/voorwaarden.jsp) e [importes de 2026](https://duo.nl/particulier/studiefinanciering/bedragen.jsp). Los importes cambian cada año; compruébalos antes de solicitar.
+Fuentes: DUO, [condiciones para ciudadanos de la UE](https://duo.nl/particulier/studiefinanciering-burgers-eu-eer-zwitserland-of-vk/voorwaarden.jsp) e [importes de 2027](https://duo.nl/particulier/studiefinanciering/bedragen.jsp). Los importes cambian cada año; compruébalos antes de solicitar.
 
 Para saber cuánto cubre de tus gastos, compárala con lo que [cuesta estudiar en Holanda](https://studexconsulting.eu/cuanto-cuesta-estudiar-en-holanda.html). Y recuerda que para empadronarte necesitas antes [una habitación](https://studexconsulting.eu/alojamiento-estudiantes-holanda.html). ¿Ya vives allí? También te [ayudamos a pedir la zorgtoeslag y la huurtoeslag](https://studexconsulting.eu/ayudas-paises-bajos.html).
 

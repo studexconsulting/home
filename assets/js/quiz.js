@@ -217,7 +217,10 @@
     send().then(function () { return true; }, function () { return false; }).then(function (sent) {
       next.disabled = false;
       if (attempt !== from || step !== questions.length) return; /* ha vuelto a las preguntas mientras se enviaba */
-      if (sent) return go(steps.length);
+      if (sent) {
+        document.dispatchEvent(new Event('studex:sent'));
+        return go(steps.length);
+      }
       next.textContent = next.getAttribute('data-last');
       say(form.getAttribute('data-failed'));
     });

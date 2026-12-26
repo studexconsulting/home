@@ -4,7 +4,7 @@
 
 - Font: https://studexconsulting.eu/ca-allotjament-estudiants-holanda.html
 - Idioma: ca
-- Actualitzat: 2026-10-31
+- Actualitzat: 2026-12-26
 
 Trobar pis és la part més difícil d'anar a estudiar als Països Baixos. Amb un bon calendari i una mica de mètode, s'aconsegueix. Això és el que fem amb els nostres estudiants.
 

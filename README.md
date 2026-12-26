@@ -43,8 +43,12 @@ The app reads the words for those emails from the published `data/quiz.json`, so
 
 ## Free PDF guides
 
-`guias-gratis.html` asks for an email (Formspree) and then shows the links to the PDFs in `assets/guias`. The field `contacto_servicios` only arrives when the visitor ticked the box: write about the services only to those people. Check the figures in the PDFs every January and October.
+`guias-gratis.html` sends the request to the Studex app (`data-send`), which keeps it and emails the links, and then shows the links to the PDFs in `assets/guias` on the page. If the app doesn't answer within 15 seconds, the request goes to Formspree instead and no email goes out. The field `contacto_servicios` only arrives when the visitor ticked the box: write about the services only to those people. Its value is the text next to the box, word for word, because the app keeps it as the record of what they agreed to: change both together. The app has the file names of the PDFs, so renaming one means changing it there too. Check the figures in the PDFs every January and October.
+
+## Visits
+
+`assets/js/site.js` adds one to the day's totals in the Studex app (`/api/visits`) for each page view, WhatsApp click, form sent and guide request. No cookies, nothing stored in the browser, no IP address or identifier kept. It only runs on studexconsulting.eu, and nothing changes for the visitor when the app is down. The totals are on the app's Website page. The privacy and cookie pages describe exactly what is counted: update them if that changes.
 
 ## Fonts and photos
 
-They are served from `assets/fonts` and `assets/img/photos`, so visitors' browsers contact no third party. The cookie policy says so: do not load fonts, images, analytics or embeds from another host without updating `cookies.html`, `privacidad.html` and their translations.
+They are served from `assets/fonts` and `assets/img/photos`, so visitors' browsers contact no third party to show the pages. The cookie policy says so: do not load fonts, images, other analytics or embeds from another host without updating `cookies.html`, `privacidad.html` and their translations.

@@ -4,7 +4,7 @@
 
 - Source: https://studexconsulting.eu/en-huurtoeslag-students-netherlands.html
 - Language: en
-- Updated: 2026-12-24
+- Updated: 2026-12-26
 
 Huurtoeslag is the Dutch rent allowance. It's meant for self-contained homes, so most student rooms are left out. These are the cases that qualify.
 
@@ -44,6 +44,7 @@ Sharing the building's entrance, hallway, stairs or lift is fine.
 - There's no maximum rent any more. A high rent no longer rules you out, although the allowance is worked out with a capped rent.
 - Only the basic rent (*kale huur*) counts, without service costs, gas, water or electricity. If you pay one all-in price, ask your landlord to split it.
 - The lower cap for young people now applies until you turn 21, not 23.
+- In 2027 the rent caps used to work out the allowance are €959.71 a month, or €517.14 if everyone in the home is under 21 ([Dienst Toeslagen](https://www.belastingdienst.nl/wps/wcm/connect/nl/huurtoeslag/content/hoeveel-huurtoeslag)).
 
 ## How to apply, step by step
 

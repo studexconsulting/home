@@ -334,7 +334,43 @@
     });
   }
 
-  /* Formulario: envío sin recargar (si falla, se envía de forma normal) */
+  /* Visitas: suma uno a los totales del día en el programa de Studex. Sin cookies, sin guardar nada en el
+     navegador y sin identificar a nadie. Si el programa no responde, no pasa nada. Lo explican las políticas. */
+  var query = window.location.search;
+  function count(event) {
+    try {
+      if (window.location.hostname !== 'studexconsulting.eu' || navigator.webdriver) return;
+      var tags = new URLSearchParams(query);
+      var path = window.location.pathname.split('/').pop().replace(/\.html$/, '');
+      fetch('https://studex-os.vercel.app/api/visits', {
+        method: 'POST', mode: 'no-cors', credentials: 'omit', keepalive: true,
+        body: JSON.stringify({
+          event: event,
+          page: document.querySelector('link[rel="canonical"]') ? path || 'index' : '404',
+          lang: doc.lang,
+          source: document.referrer ? new URL(document.referrer).hostname : '',
+          utmSource: tags.get('utm_source') || '',
+          utmMedium: tags.get('utm_medium') || '',
+          utmCampaign: tags.get('utm_campaign') || ''
+        })
+      }).catch(function () {});
+    } catch (e) { /* un navegador antiguo: no se cuenta */ }
+  }
+  window.addEventListener('load', function () { count('view'); });
+  document.addEventListener('click', function (e) {
+    if (e.target.closest && e.target.closest('a[href^="https://wa.me/"]')) count('whatsapp');
+  });
+  document.addEventListener('studex:sent', function () { count('form'); }); /* el test, desde quiz.js */
+
+  /* Formulario: envío sin recargar (si falla, se envía de forma normal). Con data-send va primero al programa
+     de Studex y, si no contesta en 15 segundos, a Formspree. */
+  function post(url, body, wait) {
+    var sent = fetch(url, { method: 'POST', body: body, headers: { Accept: 'application/json' } }).then(function (res) {
+      if (!res.ok) throw new Error(res.status);
+    });
+    if (!wait) return sent;
+    return Promise.race([sent, new Promise(function (resolve, reject) { setTimeout(reject, wait); })]);
+  }
   slice(document.querySelectorAll('form[data-ajax]')).forEach(function (form) {
     var status = form.querySelector('.form-status');
     var button = form.querySelector('button[type="submit"]');
@@ -343,13 +379,17 @@
       e.preventDefault();
       if (button) button.disabled = true;
       if (status) { status.removeAttribute('data-state'); status.textContent = form.getAttribute('data-sending') || ''; }
-      fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
-        .then(function (res) {
-          if (!res.ok) throw new Error(res.status);
+      var app = form.getAttribute('data-send');
+      var fields = new FormData(form);
+      var success = form.getAttribute('data-success');
+      (app ? post(app, fields, 15000).then(function () { success = form.getAttribute('data-sent'); }, function () { return post(form.action, fields); })
+           : post(form.action, fields))
+        .then(function () {
+          count(app ? 'guides' : 'form');
           form.reset();
           if (status) {
             status.setAttribute('data-state', 'ok');
-            status.textContent = form.getAttribute('data-success');
+            status.textContent = success;
             var link = form.getAttribute('data-success-link');
             if (link) {
               var a = document.createElement('a');
@@ -376,6 +416,9 @@
       if (!select) return;
       var value = btn.getAttribute('data-plan');
       slice(select.options).forEach(function (o) { if (o.value === value) select.value = value; });
+      /* El plan está dentro de «Añadir más detalles»: se abre para que se vea lo elegido */
+      var more = select.closest('details');
+      if (more && value !== 'consulta') more.open = true;
     });
   });
 

@@ -4,7 +4,7 @@
 
 - Font: https://studexconsulting.eu/ca-carta-motivacio-holanda.html
 - Idioma: ca
-- Actualitzat: 2026-12-23
+- Actualitzat: 2026-12-26
 
 En molts programes, la carta de motivació és el que més pesa després de les notes, sobretot als graus amb places limitades. Així se n'escriu una que destaqui de debò.
 

@@ -4,7 +4,7 @@
 
 - Source: https://studexconsulting.eu/en-zorgtoeslag-students-netherlands.html
 - Language: en
-- Updated: 2026-12-24
+- Updated: 2026-12-26
 
 Zorgtoeslag is the Dutch healthcare allowance: money from the government to help pay for Dutch health insurance. Whether you can get it depends mostly on one thing: having a paid job.
 

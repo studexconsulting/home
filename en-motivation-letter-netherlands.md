@@ -4,7 +4,7 @@
 
 - Source: https://studexconsulting.eu/en-motivation-letter-netherlands.html
 - Language: en
-- Updated: 2026-12-23
+- Updated: 2026-12-26
 
 For many programmes, the motivation letter is the most important part of your application after your grades, especially for degrees with limited places. Here's how to write one that really stands out.
 

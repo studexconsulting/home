@@ -4,7 +4,7 @@
 
 - Source: https://studexconsulting.eu/en-student-housing-netherlands.html
 - Language: en
-- Updated: 2026-10-31
+- Updated: 2026-12-26
 
 Finding a room is the hardest part of moving to the Netherlands to study. With the right timeline and a bit of method, it can be done. This is how we approach it with our students.
 

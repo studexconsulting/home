@@ -4,7 +4,7 @@
 
 - Fuente: https://studexconsulting.eu/huurtoeslag-estudiantes-holanda.html
 - Idioma: es
-- Actualizado: 2026-12-24
+- Actualizado: 2026-12-26
 
 La huurtoeslag es la ayuda neerlandesa para pagar el alquiler. Está pensada para viviendas independientes, así que la mayoría de las habitaciones se queda fuera. Estos son los casos que sí entran.
 
@@ -44,6 +44,7 @@ Compartir el portal, el pasillo, la escalera o el ascensor del edificio no es un
 - Ya no hay un alquiler máximo. Un alquiler alto no te deja fuera, aunque la ayuda se calcula con un tope.
 - Solo cuenta el alquiler base (*kale huur*), sin gastos de servicio, gas, agua ni luz. Si pagas un precio con todo incluido, pide a tu casero que lo desglose.
 - El tope más bajo para jóvenes se aplica ahora hasta los 21 años, no hasta los 23.
+- En 2027, los topes de alquiler para calcular la ayuda son 959,71 € al mes o 517,14 € si todos en casa tenéis menos de 21 años ([Dienst Toeslagen](https://www.belastingdienst.nl/wps/wcm/connect/nl/huurtoeslag/content/hoeveel-huurtoeslag)).
 
 ## Cómo solicitarla, paso a paso
 

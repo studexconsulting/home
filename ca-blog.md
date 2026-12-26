@@ -1,11 +1,11 @@
 # Guies per estudiar als Països Baixos
 
-> Guies per estudiar a Holanda: com escriure la carta de motivació, quant costa viure-hi el 2026 i els terminis de Studielink per al 2027.
+> Guies per estudiar a Holanda: com escriure la carta de motivació, quant costa viure-hi el 2027 i els terminis de Studielink per al 2027.
 
 - Font: https://studexconsulting.eu/ca-blog.html
 - Idioma: ca
 
-El que ens hauria agradat saber abans de demanar plaça, escrit per estudiants que ja han passat pel procés i actualitzat amb les dades del 2026.
+El que ens hauria agradat saber abans de demanar plaça, escrit per estudiants que ja han passat pel procés i actualitzat amb les dades del 2027.
 
 - [Sol·licitud:
   Numerus fixus 2027: places, selecció i terminis:
@@ -44,7 +44,7 @@ El que ens hauria agradat saber abans de demanar plaça, escrit per estudiants q
   Estructura, errors que costen la plaça i el procés que recomanem.
   2 min de lectura](https://studexconsulting.eu/ca-carta-motivacio-holanda.html)
 - [Costos:
-  Quant costa estudiar a Holanda el 2026:
+  Quant costa estudiar a Holanda el 2027:
   Matrícula, lloguer, assegurança mèdica i ajudes, amb números reals.
   2 min de lectura](https://studexconsulting.eu/ca-quant-costa-estudiar-a-holanda.html)
 - [Terminis:
